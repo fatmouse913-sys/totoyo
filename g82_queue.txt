@@ -1,0 +1,8 @@
+# G82 Termux 앱전용 이벤트 큐 (개인정보 없음, 공개 이벤트 링크만)
+# 형식: insta|URL|마감|제목  또는  naver|URL|마감|제목
+naver|https://form.naver.com/response/6K1aQejsXoF|12/21|별쿵과 함께하는 미로 속 합천 여행
+naver|https://form.naver.com/response/L4RCi44Qtmd|12/20|기후변화와 탄소중립 32호
+naver|https://form.naver.com/response/EcllPrDWowB|12/20|블로그 댓글 5개 이상 작성 이벤트
+naver|https://form.naver.com/response/EBjpd7nubty|12/20|가족친화경영 우수사례 콘텐츠 만족도
+naver|https://form.naver.com/response/9vuJX8DTjtw|12/20|2026 공연 톺아보기
+naver|https://blog.naver.com/bbclinic5423100/224491542482|12/20|성수로운 닥터 리뉴비온 3총사
