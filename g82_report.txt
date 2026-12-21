@@ -1,13 +1,16 @@
-started=2026-12-21 21:48:50
-ended=2026-12-21 21:49:19
+started=2026-12-21 22:09:29
+ended=2026-12-21 22:11:03
 queue_lines=414
 ok=0
-fail=0
+fail=3
 skipped=0
 no_spec=0
 total_done=391
-error=[Errno 2] No such file or directory: 'termux-clipboard-set'
+error=
 --- item_results (latest 40) ---
+[PARTIAL/MISS] insta 하이트진로음료 - [하이트제로] 연말 파티  | https://www.instagram.com/p/DhFcWTXSWAS/ | req=follow,comment | follow=skip(already_following_profile) comment=miss(clipboard_precopy_failed)
+[PARTIAL/MISS] insta 더 감로 - THE GAMRO FOLLOW  | https://www.instagram.com/p/Dg9ZxzqNwX7/ | req=follow,comment | follow=ok(profile_tap(257,786)) comment=miss(clipboard_precopy_failed)
+[PARTIAL/MISS] insta 푸코초코 - [푸코초코] 재정비 기념 팔로우 | https://www.instagram.com/p/DhFTr80szZO/ | req=follow,like,comment | follow=miss(profile_not_found(n=118)) like=miss(like_not_found(n=142)) comment=miss(clipboard_precopy_failed)
 --- log_tail (latest 30) ---
 [OPEN] com.instagram.android -> https://www.instagram.com/p/DgAgyYWNQr9/
 [MISS] ['팔로우', 'Follow']
