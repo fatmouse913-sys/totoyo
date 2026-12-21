@@ -1,6 +1,20 @@
 # G82 Termux 앱전용 이벤트 큐 (개인정보 없음, 공개 이벤트 링크만)
 # 형식: insta|URL|마감|제목  또는  naver|URL|마감|제목
-# 최종 갱신: 2026-12-21 09:00 (인스타 375건 신규 · 마감 빠른 순)
+# 최종 갱신: 2026-12-21 18:00 (인스타 38건 신규 추가 · 총 414줄 · insta 413 · naver 1 · 마감 빠른 순)
+insta|https://www.instagram.com/p/Dgd2bS2IxKT|1/3|갤럭시아원 - [갤럭시아원] 앱 리뷰와 친구초대로 상품권 5만원 노리자 이벤트
+insta|https://www.instagram.com/p/Dg_eKZUjwxH/|1/3|개나리벽지 - [개나리벽지] 2027 우리 집 버킷리스트 댓글 이벤트
+insta|https://www.instagram.com/p/DhFcWTXSWAS/|1/3|하이트진로음료 - [하이트제로] 연말 파티 메뉴 댓글 이벤트
+insta|https://www.instagram.com/p/DhCfg-IvQjZ/|1/3|김해국제공항 - 김해공항 취항지 퀴즈
+insta|https://www.instagram.com/p/DhCcEughEa3/|1/3|포인트앤 - 띠리리리 릿띠 띠리리리릿-띠 이벤트
+insta|https://www.instagram.com/p/Dg9ZxzqNwX7/|1/3|더 감로 - THE GAMRO FOLLOW EVENT
+insta|https://www.instagram.com/reel/Dg_X-Lpx5IN/|1/3|행복황촌 마을호텔 (@hwangchon_hotel) - 행복황촌 마을호텔 숙박권 + 식사비 5만 원 이벤트
+insta|https://www.instagram.com/p/DgoYhPZEuNj/|1/4|국립창원대 남해캠퍼스 - 글로컬대학 협력의 연결고리를 찾아라! 퀴즈
+insta|https://www.instagram.com/p/DhEZIL1BbKP/|1/8|현대자동차 - 유용한가 이벤트
+insta|https://www.instagram.com/p/DhEdrswE9wZ/|1/8|사랑의달팽이 - 다시 돌아온 시즌 2! 이벤트
+insta|https://www.instagram.com/p/DgttzC2kr5t/|1/9|헤이데이 매거진 - [헤이데이 매거진] 르메메 퍼 자켓 선물 댓글 이벤트
+insta|https://www.instagram.com/p/Dgy4y6aEhw2/|1/9|스타크루즈·드림크루즈 - 스타크루즈·드림크루즈 새해 여행 선물 이벤트
+insta|https://www.instagram.com/p/DhFTr80szZO/|1/18|푸코초코 - [푸코초코] 재정비 기념 팔로우 이벤트
+insta|https://www.instagram.com/p/Dg7QscShup9/|1/31|바비톡 - 바비톡 이기적 캐스팅 챌린지: 썸남 편
 naver|https://form.naver.com/response/6K1aQejsXoF|12/21|별쿵과 함께하는 미로 속 합천 여행
 insta|https://www.instagram.com/p/DgXCaNQE4nB|12/21|남원시 - [남원시] 남원 맛과 멋 뽑고 네이버페이 2만 받자 이벤트
 insta|https://www.instagram.com/p/Dg8zGBtouni/|12/21|한국전기안전공사 - [한국전기안전공사] 팔로우 댓글 이벤트-네페5천~2만 총115명
@@ -102,6 +116,11 @@ insta|https://www.instagram.com/p/DhFYrZ4E9Xp/|12/23|코페르 - 코페르 크�
 insta|https://www.instagram.com/p/DhKyN-XNodl/|12/23|KREAM - KREAM USED 론칭 기념 이벤트
 insta|https://www.instagram.com/p/DhCE_1jEi32/|12/23|하이모 - 하이모 겨울 스포츠 댓글 이벤트
 insta|https://www.instagram.com/p/DhKHMYvE_6j/|12/23|고메스퀘어 - 고메스퀘어 왕구슬 아이스크림 팔로우 이벤트
+insta|https://www.instagram.com/p/DhO3lHAI-wS/|12/23|한국외대 EU - 한국외대 EU 새해 소망 댓글 이벤트
+insta|https://www.instagram.com/p/DhCTiMhAV5X/|12/23|엘모멘토 - 엘모멘토 낱말퍼즐 이벤트
+insta|https://www.instagram.com/p/DhMYYDYvkwK/|12/23|영등포농협 - 영등포농협 산타의 크리스마스 퀴즈
+insta|https://www.instagram.com/p/DhMP40ikq9X/|12/23|aT KATI - KATI 소원 댓글 이벤트
+insta|https://www.instagram.com/p/DhMdU1DhKsR/|12/23|봄날엔 - 봄날엔 크리스마스 선물 상자 맞히기 이벤트
 insta|https://www.instagram.com/p/Dgg4YPrGFvG|12/24|신세계V - [신세계V] 신세계V 엘프 인증하고 상품권 3만원 받자 이벤트
 insta|https://www.instagram.com/p/DghdsO0G7Ay/|12/24|- sidagar 크리스마스 선물 이벤트
 insta|https://www.instagram.com/p/DhDBVbrBnDd/|12/24|안양시 - 2026년 올해 내가 가장 잘한 일 이벤트
@@ -152,6 +171,7 @@ insta|https://www.instagram.com/p/DhHW5Z0CAPL|12/24|마나스테이(MANASTAY) - 
 insta|https://www.instagram.com/p/DhEam06qn06|12/24|이마트24 - 12월 3주차 신상 댓글 이벤트
 insta|https://www.instagram.com/p/DhFYafnH7fL|12/24|비그룸 - 겨울 남자 향수 원픽 댓글 이벤트
 insta|https://www.instagram.com/p/DhFKjJUIzdt|12/24|오리온 - 오!그래놀라 미쯔 스모어 대형백 선물 이벤트
+insta|https://www.instagram.com/p/DhMCIaBkmIO/|12/24|올리브영 - 올리브영 12월 올영신상 댓글 이벤트
 insta|https://www.instagram.com/p/DgXG1Laj5I0|12/25|KTX매거진 - [KTX매거진] KTX매거진 독자 설문하고 호텔숙박권 노리자 이벤트
 insta|https://www.instagram.com/p/DgGvnTOmG-3|12/25|삼성금거래소 - [삼성금거래소] 크리스마스 소원 댓글로 순금 골드바 받자 이벤트
 insta|https://www.instagram.com/p/DhEhdkAn1V5/|12/25|만다리나덕 - [만다리나덕] 온라인 익스클루시브 출시 기념 퀴즈
@@ -190,6 +210,10 @@ insta|https://www.instagram.com/p/Dg9dInXn30Q|12/25|온리오 - 첫 선물 GIVEA
 insta|https://www.instagram.com/p/DhFZUoCsk7E|12/25|잇샌드 - ITSAND CHRISTMAS EVENT
 insta|https://www.instagram.com/p/DhFQ9zjEein|12/25|만화카페 몽글 - 만화카페 몽글에서 크리스마스를 보낸다면?
 insta|https://www.instagram.com/p/DhEhd-mD_Zn|12/25|국립스포츠박물관 - 공식 SNS 팔로우 이벤트
+insta|https://www.instagram.com/p/DhMTTuMh8JJ/|12/25|써모스 - 써모스 나만의 차 타임 댓글 이벤트
+insta|https://www.instagram.com/p/DhMTSkWiUZE/|12/25|건강보험심사평가원 - 건강보험심사평가원 2027 운세 댓글 이벤트
+insta|https://www.instagram.com/p/DhMI_yAH7g9/|12/25|대교어린이TV - 대교어린이TV 메리 어워즈 댓글 이벤트
+insta|https://www.instagram.com/p/DhMeVlWhXwn/|12/25|마이비 - 마이비 크리스마스 선물 댓글 이벤트
 insta|https://www.instagram.com/p/DhHPdpkCJ0p/|12/26|온뉴 매거진 - 온뉴×바닐라코 2-STEP 모닝 프렙 루틴 댓글 이벤트
 insta|https://www.instagram.com/p/DhCf_TDR6cD/|12/26|엑셀비프 - 엑셀비프 20k 팔로워 달성 기념 이벤트
 insta|https://www.instagram.com/p/Dg_7dPuyIjB/|12/26|크리스피프레시 - 크리스피프레시 저당덮밥 네 글자 기대평 이벤트
@@ -273,6 +297,26 @@ insta|https://www.instagram.com/p/DhFTj1_E7lu|12/27|런던다다 - HOLIDAY GIFT 
 insta|https://www.instagram.com/p/Dg_evlrlnRT|12/27|아산스파포레 더 빌라 - 공식 인스타그램 오픈 기념 팔로우 이벤트
 insta|https://www.instagram.com/p/DhFMYK3JmZl|12/27|BMW 코리아 미래재단 - 미래재단 인스타그램 댓글 이벤트
 insta|https://www.instagram.com/p/DhEhkNmkz1M|12/27|클라 - 클라 주방세제 센시티브 출시 기념 '주방세제' 4행시 이벤트
+insta|https://www.instagram.com/p/DhMCITLh0eX/|12/27|서경방송 - 서경방송 연말결산 댓글 이벤트
+insta|https://www.instagram.com/p/DhMYaffgzg1/|12/27|경북 앵커U 온동네 초등돌봄·교육 - 경북 앵커 U 관심 분야 투표
+insta|https://www.instagram.com/p/DhMySVKARFD/|12/27|부산 프리미엄 아울렛 - 부산 프리미엄 아울렛 크리스마스 소원 댓글 이벤트
+insta|https://www.instagram.com/p/DhKo8coH-Vk/|12/27|쉘니스 - 쉘니스 샤브올데이 식사권 댓글 이벤트
+insta|https://www.instagram.com/p/DhMZLVpkufd/|12/27|인천경제자유구역청(IFEZ) - IFEZ 산타의 크리스마스 주문서 댓글 이벤트
+insta|https://www.instagram.com/p/DhMXKeLxLRI/|12/27|사이버진로교육센터 - 사이버진로교육센터 빈칸 퀴즈
+insta|https://www.instagram.com/p/DhMXHdrSkyU/|12/27|고용노동부 - 고용노동부 한 해를 마무리하는 마음 댓글 이벤트
+insta|https://www.instagram.com/p/DhMRA8CmPv_/|12/27|이시카와현 - 이시카와현 겨울 여행 테마 댓글 이벤트
+insta|https://www.instagram.com/p/DhMO2dQI0ZC/|12/27|덕화명란 - 덕화명란 크리스마스 메뉴 댓글 이벤트
+insta|https://www.instagram.com/p/DhMQXYgxQp1/|12/27|퀴즈노스 - 퀴즈노스 2026 연말결산 댓글 이벤트
+insta|https://www.instagram.com/p/DhMPt8esVpa/|12/27|큐미르 - 큐미르 산타 촤락이를 찾아라 댓글 이벤트
+insta|https://www.instagram.com/p/DhMM8dbqGBN/|12/27|돈치킨 - 돈치킨 2027 새해 소원 댓글 이벤트
+insta|https://www.instagram.com/p/DhMM_5fy2jg/|12/27|국토발전전시관 - 국토발전전시관 2026 국토이야기 어워즈 댓글 이벤트
+insta|https://www.instagram.com/p/DhMLZIfvi4P/|12/27|하나카드 - 하나카드 햄버거 사이드 메뉴 댓글 이벤트
+insta|https://www.instagram.com/reel/DhMJA8_IbF5/|12/27|MINI 동성모터스 - MINI 동성모터스 크리스마스 에디션 이름 맞히기 이벤트
+insta|https://www.instagram.com/p/DhMI_CXyAsH/|12/27|광주과학기술원(GIST) - GIST 2026 연말결산 팔로우 인증 이벤트
+insta|https://www.instagram.com/p/DhMI_uKDEoI/|12/27|JST공유대학 - JST공유대학 블로그 이웃추가 & OX 퀴즈
+insta|https://www.instagram.com/p/DhMX74DS-Sx/|12/27|부산경제진흥원 - 부산경제진흥원 BEST 지원사업 투표
+insta|https://www.instagram.com/p/DhMtc3tKVVt/|12/27|G마켓 - G마켓 Merry G-MAS 댓글 이벤트
+insta|https://www.instagram.com/p/DhIjAi2zIh0/|12/27|요뽀끼 - 요뽀끼 크리스마스 이모지 댓글 이벤트
 insta|https://www.instagram.com/p/Dgod42PjWbi/|12/28|서울시교육청 - 내 알고리즘에 서울교육 ON! 인스타그램 팔로우 이벤트
 insta|https://www.instagram.com/p/DgwbqAKxU02/|12/28|겨울공주 군밤축제 - 제10회 겨울공주 군밤축제 날짜 맞히기 이벤트
 insta|https://www.instagram.com/p/Df9DyRwktBY/|12/28|경상일보 - 경상일보 미리 메리 크리스마스 팔로우 이벤트
@@ -297,6 +341,7 @@ insta|https://www.instagram.com/p/DhEcsvlCG6A|12/28|브라보키즈 - 극장판 
 insta|https://www.instagram.com/p/DhCEAE9jgWD|12/28|부암김밥 - 우리 동네에도 부암김밥 생기면 좋겠다 이벤트
 insta|https://www.instagram.com/p/Dg9e9ipEkBP|12/28|한국스포츠과학원 - 스포츠 현안과 진단 카카오톡 채널 친구 추가 이벤트
 insta|https://www.instagram.com/p/Dg_NpYpAVXn|12/28|한국몬테소리 - 아이힘국어 (가)단계 크리스마스 퀴즈
+insta|https://www.instagram.com/p/DhMyNXcC2vy/|12/28|하이뮨 - 하이뮨 이모지 제품 맞히기 댓글 이벤트
 insta|https://www.instagram.com/p/DhErOWwBoLr/|12/29|이올리 - [이올리] 12월 31일 눈 예측 댓글 이벤트
 insta|https://www.instagram.com/p/DhFS2Dmkml0/|12/29|아이레시피 - [아이레시피] 연말 홀리데이 기프트 이벤트
 insta|https://www.instagram.com/p/DgtsdHCpxRs/|12/29|켄델라 코리아 - 켄델라 GLX 검색 인증 이벤트
@@ -368,12 +413,5 @@ insta|https://www.instagram.com/p/DhCye0Kzybl|12/31|엔카 - 겨울 차박 루�
 insta|https://www.instagram.com/p/DhEqNZTk5k9/|12/31|풋마트 - 그때 우리 집 산타는 엄마 아빠였어요 이벤트
 insta|https://www.instagram.com/p/DgJhqVogfGM/|12/31|샤오미 - 당신의 시선으로 담아낸 사진 한 장 이벤트
 insta|https://www.instagram.com/p/DhFKOuKByPq/|12/31|에스아이세이퍼 - 안전 파트너 시오의 MBTI 맞히고 스벅 1만원 받자! 이벤트
-insta|https://www.instagram.com/p/Dgd2bS2IxKT|1/3|갤럭시아원 - [갤럭시아원] 앱 리뷰와 친구초대로 상품권 5만원 노리자 이벤트
-insta|https://www.instagram.com/p/Dg_eKZUjwxH/|1/3|개나리벽지 - [개나리벽지] 2027 우리 집 버킷리스트 댓글 이벤트
-insta|https://www.instagram.com/p/DhFcWTXSWAS/|1/3|하이트진로음료 - [하이트제로] 연말 파티 메뉴 댓글 이벤트
-insta|https://www.instagram.com/p/DhCfg-IvQjZ/|1/3|김해국제공항 - 김해공항 취항지 퀴즈
-insta|https://www.instagram.com/p/DgoYhPZEuNj/|1/4|국립창원대 남해캠퍼스 - 글로컬대학 협력의 연결고리를 찾아라! 퀴즈
-insta|https://www.instagram.com/p/DgttzC2kr5t/|1/9|헤이데이 매거진 - [헤이데이 매거진] 르메메 퍼 자켓 선물 댓글 이벤트
-insta|https://www.instagram.com/p/Dgy4y6aEhw2/|1/9|스타크루즈·드림크루즈 - 스타크루즈·드림크루즈 새해 여행 선물 이벤트
-insta|https://www.instagram.com/p/DhFTr80szZO/|1/18|푸코초코 - [푸코초코] 재정비 기념 팔로우 이벤트
-insta|https://www.instagram.com/p/Dg7QscShup9/|1/31|바비톡 - 바비톡 이기적 캐스팅 챌린지: 썸남 편
+insta|https://www.instagram.com/p/DgyjXBjOc_n/|12/31|고기본연 - 고기본연 초성퀴즈 EVENT
+insta|https://www.instagram.com/p/DhNG131H3pQ/|12/31|젠스파크 - 젠스파크 포트폴리오 댓글 크레딧 이벤트
