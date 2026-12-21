@@ -2,6 +2,7 @@ import os, re, sys, time, json, html, base64, subprocess
 
 UI_XML = "/sdcard/ui.xml"
 ADB_IME = "com.android.adbkeyboard/.AdbIME"
+DM_KEYWORDS = ["당첨", "축하", "선정", "기프티콘", "경품", "발송", "쿠폰", "수령", "winner", "congrat"]
 
 def log(msg):
     print(f"[bot] {msg}", flush=True)
@@ -17,7 +18,7 @@ def get_default_ime():
     return (r.stdout or "").strip()
 
 def ime_input_text(text):
-    """ADBKeyboard의 ADB_INPUT_B64로 한글·이모지·띄어쓰기까지 100% 정확하게 입력 후 원래 키보드 복구."""
+    """ADBKeyboard의 ADB_INPUT_B64로 한글·이모지·띄어쓰기까지 입력 후 원래 키보드 복구."""
     prev = get_default_ime()
     if prev != ADB_IME:
         shell(f"ime enable {ADB_IME}")
@@ -190,6 +191,27 @@ def do_comment(nodes, comment_text):
     key(4, 1.0)
     return "ok", f"posted({comment_text[:20]})"
 
+def check_dm_wins():
+    """인스타 DM 인박스를 열어 당첨 의심 키워드가 있는 줄만 최대 10줄 반환."""
+    hits = []
+    seen = set()
+    open_url("https://www.instagram.com/direct/inbox/", "com.instagram.android", wait=5)
+    nodes = dump_nodes()
+    for nd in nodes:
+        for raw in ((nd.get("text") or ""), (nd.get("content-desc") or "")):
+            s = raw.replace("\n", " ").strip()
+            if not s or len(s) < 3:
+                continue
+            low = s.lower()
+            if any(k in low for k in DM_KEYWORDS):
+                s_short = s[:120]
+                if s_short not in seen:
+                    seen.add(s_short)
+                    hits.append(s_short)
+                    if len(hits) >= 10:
+                        return hits
+    return hits
+
 def run_insta_event(url, actions, comment_text=""):
     open_url(url, "com.instagram.android", wait=6)
     res = {}
@@ -211,7 +233,11 @@ def run_naver_open(url):
     return {"open": ("ok", "opened") if ok else ("miss", "open_failed")}
 
 if __name__ == "__main__":
-    if len(sys.argv) >= 3 and sys.argv[1] == "test_insta":
+    if len(sys.argv) >= 2 and sys.argv[1] == "check_dm":
+        res = check_dm_wins()
+        back_to_termux()
+        print("[DM]", json.dumps(res, ensure_ascii=False))
+    elif len(sys.argv) >= 3 and sys.argv[1] == "test_insta":
         url = sys.argv[2]
         acts = [x.strip() for x in (sys.argv[3] if len(sys.argv) > 3 else "like").split(",") if x.strip()]
         txt = sys.argv[4] if len(sys.argv) > 4 else ""
