@@ -1,0 +1,214 @@
+import os, re, sys, time, json, html, subprocess
+
+UI_XML = "/sdcard/ui.xml"
+
+def log(msg):
+    print(f"[bot] {msg}", flush=True)
+
+def adb(args, timeout=20):
+    return subprocess.run(["adb"] + args, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=timeout)
+
+def shell(cmd, timeout=20):
+    return adb(["shell", cmd], timeout=timeout)
+
+def set_clipboard(text):
+    """Termux가 화면 앞에 있을 때 coreutils timeout으로 강제 4초 제한하여 절대 hang 안 나게 함."""
+    try:
+        r = subprocess.run(["timeout", "4", "termux-clipboard-set", text], capture_output=True, text=True, timeout=6)
+        ok = (r.returncode == 0)
+        log(f"clipboard={ok} rc={r.returncode}")
+        return ok
+    except Exception as e:
+        log(f"clipboard err={e}")
+        return False
+
+def open_url(url, pkg="com.instagram.android", wait=6):
+    log(f"open {url}")
+    r = shell(f"am start -W -a android.intent.action.VIEW -d '{url}'")
+    if r.returncode != 0:
+        r = shell(f"am start -W -a android.intent.action.VIEW -p {pkg} -d '{url}'")
+    time.sleep(wait)
+    return r.returncode == 0
+
+def get_focus():
+    r = shell("dumpsys window | grep -E 'mCurrentFocus|mFocusedApp' | head -n 2")
+    return (r.stdout or "").replace("\n", " ").strip()[:100]
+
+def back_to_termux():
+    shell("am start -n com.termux/.app.TermuxActivity")
+
+def key(code, wait=1.0):
+    shell(f"input keyevent {code}")
+    time.sleep(wait)
+
+def tap(x, y, wait=1.2):
+    shell(f"input tap {int(x)} {int(y)}")
+    time.sleep(wait)
+
+def center(bounds):
+    m = re.match(r"\[(\d+),(\d+)\]\[(\d+),(\d+)\]", bounds or "")
+    if not m:
+        return None
+    x1, y1, x2, y2 = map(int, m.groups())
+    return ((x1 + x2) // 2, (y1 + y2) // 2)
+
+def dump_nodes():
+    shell(f"rm -f {UI_XML}")
+    shell(f"uiautomator dump {UI_XML}")
+    r = shell(f"cat {UI_XML}")
+    raw = r.stdout or ""
+    if "<hierarchy" not in raw:
+        return []
+    nodes = []
+    for attr_str in re.findall(r"<node\b([^>]+?)/?>", raw):
+        d = {}
+        for k, v in re.findall(r'([\w-]+)="([^"]*)"', attr_str):
+            d[k] = html.unescape(v)
+        nodes.append(d)
+    return nodes
+
+def find_by_rid(nodes, rids):
+    for n in nodes:
+        rid = n.get("resource-id") or ""
+        if rid in rids:
+            c = center(n.get("bounds"))
+            if c:
+                return n, c
+    return None, None
+
+def find_exact_label(nodes, labels):
+    low = {x.lower() for x in labels}
+    for n in nodes:
+        t = (n.get("text") or "").strip().lower()
+        d = (n.get("content-desc") or "").strip().lower()
+        if (t in low) or (d in low):
+            c = center(n.get("bounds"))
+            if c:
+                return n, c
+    return None, None
+
+def do_like(nodes):
+    n, c = find_by_rid(nodes, ["com.instagram.android:id/row_feed_button_like"])
+    if not n:
+        n, c = find_exact_label(nodes, ["좋아요", "like", "좋아요 취소", "unlike"])
+    if not n or not c:
+        return "miss", f"like_not_found(n={len(nodes)})"
+    desc = (n.get("content-desc") or "").strip()
+    if "취소" in desc or desc.lower() == "unlike" or n.get("selected") == "true":
+        return "skip", "already_liked"
+    tap(c[0], c[1], 1.0)
+    return "ok", f"tap({c[0]},{c[1]})"
+
+def do_follow(nodes):
+    n, c = find_exact_label(nodes, ["팔로우", "follow"])
+    if n and c:
+        tap(c[0], c[1], 1.2)
+        return "ok", f"post_tap({c[0]},{c[1]})"
+    n_already, _ = find_exact_label(nodes, ["팔로잉", "following"])
+    if n_already:
+        return "skip", "already_following"
+
+    prof, pc = find_by_rid(nodes, [
+        "com.instagram.android:id/row_feed_photo_profile_name",
+        "com.instagram.android:id/row_feed_photo_profile_imageview",
+    ])
+    if not prof or not pc:
+        for nd in nodes:
+            rid = nd.get("resource-id") or ""
+            if "profile" in rid or "username" in rid:
+                pc = center(nd.get("bounds"))
+                if pc and pc[1] < 600:
+                    prof = nd
+                    break
+    if not prof or not pc:
+        return "miss", f"profile_not_found(n={len(nodes)})"
+
+    tap(pc[0], pc[1], 2.5)
+    pnodes = dump_nodes()
+    fn, fc = find_exact_label(pnodes, ["팔로우", "follow"])
+    if fn and fc:
+        tap(fc[0], fc[1], 1.2)
+        key(4, 1.5)
+        return "ok", f"profile_tap({fc[0]},{fc[1]})"
+    fa, _ = find_exact_label(pnodes, ["팔로잉", "following", "메시지", "message"])
+    key(4, 1.5)
+    if fa:
+        return "skip", "already_following_profile"
+    return "miss", f"follow_btn_not_found_on_profile(pn={len(pnodes)})"
+
+def do_comment(nodes, comment_text, clip_ok):
+    if not comment_text:
+        return "skip", "empty_text"
+    if not clip_ok:
+        return "miss", "clipboard_precopy_failed"
+    n, c = find_by_rid(nodes, ["com.instagram.android:id/row_feed_button_comment"])
+    if not n:
+        n, c = find_exact_label(nodes, ["댓글 달기", "comment"])
+    if not n or not c:
+        return "miss", f"comment_btn_not_found(n={len(nodes)})"
+    tap(c[0], c[1], 2.0)
+
+    cnodes = dump_nodes()
+    box, bc = find_by_rid(cnodes, ["com.instagram.android:id/layout_comment_thread_edittext"])
+    if not box:
+        for nd in cnodes:
+            if (nd.get("class") or "") == "android.widget.EditText":
+                bc = center(nd.get("bounds"))
+                if bc:
+                    box = nd
+                    break
+    if not box or not bc:
+        key(4, 1.0)
+        return "miss", f"comment_input_not_found(cn={len(cnodes)})"
+    tap(bc[0], bc[1], 1.0)
+    log("paste KEYCODE_PASTE")
+    key(279, 1.5)
+
+    pnodes = dump_nodes()
+    post_btn, pbc = find_by_rid(pnodes, [
+        "com.instagram.android:id/layout_comment_thread_post_button_icon",
+        "com.instagram.android:id/layout_comment_thread_post_button",
+    ])
+    if not post_btn:
+        post_btn, pbc = find_exact_label(pnodes, ["게시", "post"])
+    if not post_btn or not pbc:
+        key(4, 1.0)
+        key(4, 1.0)
+        return "miss", f"post_btn_not_found(pn={len(pnodes)})"
+    tap(pbc[0], pbc[1], 2.0)
+    key(4, 1.0)
+    return "ok", f"posted({comment_text[:20]})"
+
+def run_insta_event(url, actions, comment_text=""):
+    clip_ok = False
+    if "comment" in actions and comment_text:
+        back_to_termux()
+        time.sleep(0.8)
+        clip_ok = set_clipboard(comment_text)
+    open_url(url, "com.instagram.android", wait=6)
+    res = {}
+    nodes = dump_nodes()
+    if not nodes:
+        focus = get_focus()
+        return {"dump": ("miss", f"0_nodes focus={focus}")}
+    if "follow" in actions:
+        res["follow"] = do_follow(nodes)
+        nodes = dump_nodes()
+    if "like" in actions:
+        res["like"] = do_like(nodes)
+    if "comment" in actions:
+        res["comment"] = do_comment(nodes, comment_text, clip_ok)
+    return res
+
+def run_naver_open(url):
+    ok = open_url(url, "com.nhn.android.search", wait=5)
+    return {"open": ("ok", "opened") if ok else ("miss", "open_failed")}
+
+if __name__ == "__main__":
+    if len(sys.argv) >= 3 and sys.argv[1] == "test_insta":
+        url = sys.argv[2]
+        acts = [x.strip() for x in (sys.argv[3] if len(sys.argv) > 3 else "like").split(",") if x.strip()]
+        txt = sys.argv[4] if len(sys.argv) > 4 else ""
+        out = run_insta_event(url, acts, txt)
+        back_to_termux()
+        print("[TEST]", json.dumps(out, ensure_ascii=False))
