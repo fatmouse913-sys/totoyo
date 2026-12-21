@@ -1,0 +1,41 @@
+started=2026-12-21 21:43:01
+ended=2026-12-21 21:43:01
+queue_lines=414
+ok=0
+fail=0
+skipped=394
+no_spec=20
+total_done=394
+error=
+--- item_results (latest 40) ---
+--- log_tail (latest 30) ---
+[OPEN] com.instagram.android -> https://www.instagram.com/p/DgAgyYWNQr9/
+[MISS] ['팔로우', 'Follow']
+[MISS] ['좋아요', 'Like']
+[insta] 코블스포츠 - 코블스포츠 전시제품 나눔 이벤트 -> https://www.instagram.com/p/DgZZDUQiX4f/
+[OPEN] com.instagram.android -> https://www.instagram.com/p/DgZZDUQiX4f/
+[MISS] ['팔로우', 'Follow']
+[MISS] ['좋아요', 'Like']
+[insta] 필립스코리아 - 필립스 i9000 프레스티지 울트라 숨은 칸 찾기 댓글 이벤트 -> https://www.instagram.com/reel/DgoZdRpy4NG/
+[OPEN] com.instagram.android -> https://www.instagram.com/reel/DgoZdRpy4NG/
+[MISS] ['팔로우', 'Follow']
+[MISS] ['좋아요', 'Like']
+[insta] 강뚝양꼬치 - 강뚝양꼬치 12월 팔로우 이벤트 -> https://www.instagram.com/p/DgbyrUGH_-d/
+[OPEN] com.instagram.android -> https://www.instagram.com/p/DgbyrUGH_-d/
+[MISS] ['팔로우', 'Follow']
+[MISS] ['좋아요', 'Like']
+[insta] 브릿지에이전시 - 브릿지 인스타그램 팔로워 이벤트 -> https://www.instagram.com/p/DgwUi7fJu_1/
+[OPEN] com.instagram.android -> https://www.instagram.com/p/DgwUi7fJu_1/
+[MISS] ['팔로우', 'Follow']
+[TAP] like -> (60,1332) [좋아요]
+[insta] 브로트아트 - 브로트아트 연말 기브어웨이 이벤트 -> https://www.instagram.com/p/Dg1s925BFTt/
+[OPEN] com.instagram.android -> https://www.instagram.com/p/Dg1s925BFTt/
+[DUMP ERR] [Errno 2] No such file or directory: 'ui.xml'
+[MISS] ['팔로우', 'Follow']
+[MISS] ['좋아요', 'Like']
+[insta] 디어데이클래스 - 2027 디어데이 초대 명사 추천 이벤트 -> https://www.instagram.com/p/DgglKtxiTAt/
+[OPEN] com.instagram.android -> https://www.instagram.com/p/DgglKtxiTAt/
+[MISS] ['팔로우', 'Follow']
+[TAP] like -> (60,1826) [좋아요]
+[insta] 지호한방삼계탕 - 연말 모임, 지호에서 뭐 먹지? 이벤트 -> https://www.instagram.com/p/Dgy7X1DPzi1/
+[OPEN] com.instagram.android -> https://www.instagram.com/p/Dgy7X1DPzi1/
