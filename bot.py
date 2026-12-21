@@ -18,7 +18,6 @@ def get_default_ime():
     return (r.stdout or "").strip()
 
 def ime_input_text(text):
-    """ADBKeyboard의 ADB_INPUT_B64로 한글·이모지·띄어쓰기까지 입력 후 원래 키보드 복구."""
     prev = get_default_ime()
     if prev != ADB_IME:
         shell(f"ime enable {ADB_IME}")
@@ -35,9 +34,9 @@ def ime_input_text(text):
 
 def open_url(url, pkg="com.instagram.android", wait=6):
     log(f"open {url}")
-    r = shell(f"am start -W -a android.intent.action.VIEW -d '{url}'")
+    r = shell(f"am start -W -a android.intent.action.VIEW -p {pkg} -d '{url}'")
     if r.returncode != 0:
-        r = shell(f"am start -W -a android.intent.action.VIEW -p {pkg} -d '{url}'")
+        r = shell(f"am start -W -a android.intent.action.VIEW -d '{url}'")
     time.sleep(wait)
     return r.returncode == 0
 
@@ -81,7 +80,7 @@ def dump_nodes():
 def find_by_rid(nodes, rids):
     for n in nodes:
         rid = n.get("resource-id") or ""
-        if rid in rids:
+        if rid in rids or any(rid.endswith(x) for x in rids):
             c = center(n.get("bounds"))
             if c:
                 return n, c
@@ -192,7 +191,6 @@ def do_comment(nodes, comment_text):
     return "ok", f"posted({comment_text[:20]})"
 
 def check_dm_wins():
-    """인스타 DM 인박스를 열어 당첨 의심 키워드가 있는 줄만 최대 10줄 반환."""
     hits = []
     seen = set()
     open_url("https://www.instagram.com/direct/inbox/", "com.instagram.android", wait=5)
@@ -217,8 +215,7 @@ def run_insta_event(url, actions, comment_text=""):
     res = {}
     nodes = dump_nodes()
     if not nodes:
-        focus = get_focus()
-        return {"dump": ("miss", f"0_nodes focus={focus}")}
+        return {"dump": ("miss", f"0_nodes focus={get_focus()}")}
     if "follow" in actions:
         res["follow"] = do_follow(nodes)
         nodes = dump_nodes()
@@ -226,6 +223,87 @@ def run_insta_event(url, actions, comment_text=""):
         res["like"] = do_like(nodes)
     if "comment" in actions:
         res["comment"] = do_comment(nodes, comment_text)
+    return res
+
+def run_threads_event(url, actions, comment_text=""):
+    open_url(url, "com.instagram.barcelona", wait=6)
+    res = {}
+    nodes = dump_nodes()
+    if not nodes:
+        return {"dump": ("miss", f"0_nodes focus={get_focus()}")}
+
+    if "follow" in actions:
+        fn, fc = find_exact_label(nodes, ["팔로우", "follow"])
+        if fn and fc:
+            tap(fc[0], fc[1], 1.2)
+            res["follow"] = ("ok", f"tap({fc[0]},{fc[1]})")
+            nodes = dump_nodes()
+        else:
+            fa, _ = find_exact_label(nodes, ["팔로잉", "following"])
+            res["follow"] = ("skip", "already_following") if fa else ("miss", f"follow_not_found(n={len(nodes)})")
+
+    if "like" in actions:
+        ln, lc = find_by_rid(nodes, ["feed_post_ufi_like_button"])
+        if ln and lc:
+            desc = (ln.get("content-desc") or "").strip()
+            if "취소" in desc or "unlike" in desc.lower() or ln.get("selected") == "true":
+                res["like"] = ("skip", "already_liked")
+            else:
+                tap(lc[0], lc[1], 1.0)
+                res["like"] = ("ok", f"tap({lc[0]},{lc[1]})")
+        else:
+            res["like"] = ("miss", f"like_not_found(n={len(nodes)})")
+
+    if "repost" in actions:
+        rn, rc = find_by_rid(nodes, ["feed_post_ufi_repost_button"])
+        if rn and rc:
+            tap(rc[0], rc[1], 1.5)
+            snodes = dump_nodes()
+            confirm, cc = find_exact_label(snodes, ["리포스트", "repost"])
+            if confirm and cc:
+                tap(cc[0], cc[1], 1.2)
+                res["repost"] = ("ok", f"tap({cc[0]},{cc[1]})")
+            else:
+                key(4, 0.8)
+                res["repost"] = ("miss", "repost_confirm_not_found")
+        else:
+            res["repost"] = ("miss", "repost_btn_not_found")
+
+    if "comment" in actions:
+        if not comment_text:
+            res["comment"] = ("skip", "empty_text")
+        else:
+            cn, cc = find_by_rid(nodes, ["feed_post_ufi_reply_button"])
+            if not cn or not cc:
+                res["comment"] = ("miss", f"reply_btn_not_found(n={len(nodes)})")
+            else:
+                tap(cc[0], cc[1], 2.0)
+                cnodes = dump_nodes()
+                box = bc = None
+                for nd in cnodes:
+                    if (nd.get("class") or "") == "android.widget.EditText":
+                        bc = center(nd.get("bounds"))
+                        if bc:
+                            box = nd
+                            break
+                if not box or not bc:
+                    key(4, 1.0)
+                    res["comment"] = ("miss", f"reply_input_not_found(cn={len(cnodes)})")
+                else:
+                    tap(bc[0], bc[1], 1.0)
+                    if not ime_input_text(comment_text):
+                        key(4, 1.0); key(4, 1.0)
+                        res["comment"] = ("miss", "adb_ime_input_failed")
+                    else:
+                        pnodes = dump_nodes()
+                        pb, pbc = find_exact_label(pnodes, ["게시", "post", "답글 달기"])
+                        if not pb or not pbc:
+                            key(4, 1.0); key(4, 1.0)
+                            res["comment"] = ("miss", f"post_btn_not_found(pn={len(pnodes)})")
+                        else:
+                            tap(pbc[0], pbc[1], 2.0)
+                            key(4, 1.0)
+                            res["comment"] = ("ok", f"posted({comment_text[:20]})")
     return res
 
 def run_naver_open(url):
@@ -242,5 +320,12 @@ if __name__ == "__main__":
         acts = [x.strip() for x in (sys.argv[3] if len(sys.argv) > 3 else "like").split(",") if x.strip()]
         txt = sys.argv[4] if len(sys.argv) > 4 else ""
         out = run_insta_event(url, acts, txt)
+        back_to_termux()
+        print("[TEST]", json.dumps(out, ensure_ascii=False))
+    elif len(sys.argv) >= 3 and sys.argv[1] == "test_threads":
+        url = sys.argv[2]
+        acts = [x.strip() for x in (sys.argv[3] if len(sys.argv) > 3 else "like").split(",") if x.strip()]
+        txt = sys.argv[4] if len(sys.argv) > 4 else ""
+        out = run_threads_event(url, acts, txt)
         back_to_termux()
         print("[TEST]", json.dumps(out, ensure_ascii=False))
