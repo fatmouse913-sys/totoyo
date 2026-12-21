@@ -1,19 +1,19 @@
 # G82 Termux 앱전용 이벤트 큐 (개인정보 없음, 공개 이벤트 링크만)
-# 형식: insta|URL|마감|제목  또는  naver|URL|마감|제목
-# 최종 갱신: 2026-12-21 18:00 (인스타 38건 신규 추가 · 총 414줄 · insta 413 · naver 1 · 마감 빠른 순)
+# 형식: insta|URL|마감|제목|actions|comment_text  또는  naver|URL|마감|제목||
+# 최종 갱신: 2026-12-21 21:45 (실전 테스트 3건 상단 반영)
+insta|https://www.instagram.com/p/DhFcWTXSWAS/|1/3|하이트진로음료 - [하이트제로] 연말 파티 메뉴 댓글 이벤트|follow,comment|뿌링클치킨이요! 연말 파티에 하이트제로랑 딱 잘 어울릴 것 같아요
+insta|https://www.instagram.com/p/Dg9ZxzqNwX7/|1/3|더 감로 - THE GAMRO FOLLOW EVENT|follow,comment|2027년에는 가족 모두 건강하고 행복한 한 해가 되길 바랍니다!
+insta|https://www.instagram.com/p/DhFTr80szZO/|1/18|푸코초코 - [푸코초코] 재정비 기념 팔로우 이벤트|follow,like,comment|A세트 참여합니다! 재정비 축하드려요
 insta|https://www.instagram.com/p/Dgd2bS2IxKT|1/3|갤럭시아원 - [갤럭시아원] 앱 리뷰와 친구초대로 상품권 5만원 노리자 이벤트
 insta|https://www.instagram.com/p/Dg_eKZUjwxH/|1/3|개나리벽지 - [개나리벽지] 2027 우리 집 버킷리스트 댓글 이벤트
-insta|https://www.instagram.com/p/DhFcWTXSWAS/|1/3|하이트진로음료 - [하이트제로] 연말 파티 메뉴 댓글 이벤트
 insta|https://www.instagram.com/p/DhCfg-IvQjZ/|1/3|김해국제공항 - 김해공항 취항지 퀴즈
 insta|https://www.instagram.com/p/DhCcEughEa3/|1/3|포인트앤 - 띠리리리 릿띠 띠리리리릿-띠 이벤트
-insta|https://www.instagram.com/p/Dg9ZxzqNwX7/|1/3|더 감로 - THE GAMRO FOLLOW EVENT
 insta|https://www.instagram.com/reel/Dg_X-Lpx5IN/|1/3|행복황촌 마을호텔 (@hwangchon_hotel) - 행복황촌 마을호텔 숙박권 + 식사비 5만 원 이벤트
 insta|https://www.instagram.com/p/DgoYhPZEuNj/|1/4|국립창원대 남해캠퍼스 - 글로컬대학 협력의 연결고리를 찾아라! 퀴즈
 insta|https://www.instagram.com/p/DhEZIL1BbKP/|1/8|현대자동차 - 유용한가 이벤트
 insta|https://www.instagram.com/p/DhEdrswE9wZ/|1/8|사랑의달팽이 - 다시 돌아온 시즌 2! 이벤트
 insta|https://www.instagram.com/p/DgttzC2kr5t/|1/9|헤이데이 매거진 - [헤이데이 매거진] 르메메 퍼 자켓 선물 댓글 이벤트
 insta|https://www.instagram.com/p/Dgy4y6aEhw2/|1/9|스타크루즈·드림크루즈 - 스타크루즈·드림크루즈 새해 여행 선물 이벤트
-insta|https://www.instagram.com/p/DhFTr80szZO/|1/18|푸코초코 - [푸코초코] 재정비 기념 팔로우 이벤트
 insta|https://www.instagram.com/p/Dg7QscShup9/|1/31|바비톡 - 바비톡 이기적 캐스팅 챌린지: 썸남 편
 naver|https://form.naver.com/response/6K1aQejsXoF|12/21|별쿵과 함께하는 미로 속 합천 여행
 insta|https://www.instagram.com/p/DgXCaNQE4nB|12/21|남원시 - [남원시] 남원 맛과 멋 뽑고 네이버페이 2만 받자 이벤트
