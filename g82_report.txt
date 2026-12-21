@@ -1,11 +1,11 @@
-started=2026-12-21 21:43:01
-ended=2026-12-21 21:43:01
+started=2026-12-21 21:45:10
+ended=2026-12-21 21:45:10
 queue_lines=414
 ok=0
 fail=0
-skipped=394
-no_spec=20
-total_done=394
+skipped=391
+no_spec=23
+total_done=391
 error=
 --- item_results (latest 40) ---
 --- log_tail (latest 30) ---
