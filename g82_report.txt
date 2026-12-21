@@ -1,16 +1,16 @@
-started=2026-12-21 22:09:29
-ended=2026-12-21 22:11:03
+started=2026-12-21 22:15:04
+ended=2026-12-21 22:17:14
 queue_lines=414
-ok=0
-fail=3
+ok=3
+fail=0
 skipped=0
 no_spec=0
-total_done=391
+total_done=394
 error=
 --- item_results (latest 40) ---
-[PARTIAL/MISS] insta 하이트진로음료 - [하이트제로] 연말 파티  | https://www.instagram.com/p/DhFcWTXSWAS/ | req=follow,comment | follow=skip(already_following_profile) comment=miss(clipboard_precopy_failed)
-[PARTIAL/MISS] insta 더 감로 - THE GAMRO FOLLOW  | https://www.instagram.com/p/Dg9ZxzqNwX7/ | req=follow,comment | follow=ok(profile_tap(257,786)) comment=miss(clipboard_precopy_failed)
-[PARTIAL/MISS] insta 푸코초코 - [푸코초코] 재정비 기념 팔로우 | https://www.instagram.com/p/DhFTr80szZO/ | req=follow,like,comment | follow=miss(profile_not_found(n=118)) like=miss(like_not_found(n=142)) comment=miss(clipboard_precopy_failed)
+[OK] insta 하이트진로음료 - [하이트제로] 연말 파티  | https://www.instagram.com/p/DhFcWTXSWAS/ | req=follow,comment | follow=skip(already_following_profile) comment=ok(posted(뿌링클치킨이요! 연말 파티에 하이트제))
+[OK] insta 더 감로 - THE GAMRO FOLLOW  | https://www.instagram.com/p/Dg9ZxzqNwX7/ | req=follow,comment | follow=skip(already_following_profile) comment=ok(posted(2027년에는 가족 모두 건강하고 행))
+[OK] insta 푸코초코 - [푸코초코] 재정비 기념 팔로우 | https://www.instagram.com/p/DhFTr80szZO/ | req=follow,like,comment | follow=ok(profile_tap(257,786)) like=ok(tap(60,1777)) comment=ok(posted(A세트 참여합니다! 재정비 축하드려요))
 --- log_tail (latest 30) ---
 [OPEN] com.instagram.android -> https://www.instagram.com/p/DgAgyYWNQr9/
 [MISS] ['팔로우', 'Follow']
