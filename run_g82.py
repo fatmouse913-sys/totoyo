@@ -7,7 +7,7 @@ LOG_FILE = os.path.expanduser("~/g82.log")
 TOKEN_FILE = os.path.expanduser("~/.gh_token")
 REPO = "fatmouse913-sys/totoyo"
 REPORT_PATH = "g82_report.txt"
-DEFAULT_MAX_PER_RUN = 10  # 안전 상한: 회차당 최대 10건 (하루 2회 10~20건)
+DEFAULT_MAX_PER_RUN = 10  # 인스타+스레드 합산 회차당 최대 10건
 
 def log(msg):
     line = f"[{datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S')}] {msg}"
@@ -122,11 +122,12 @@ def main():
             if url in done:
                 skipped += 1
                 continue
-            if kind == "insta":
+            if kind in ("insta", "threads"):
                 if not actions:
                     no_spec += 1
                     continue
-                res = bot.run_insta_event(url, actions, comment_text)
+                fn = bot.run_insta_event if kind == "insta" else bot.run_threads_event
+                res = fn(url, actions, comment_text)
                 statuses = [v[0] for v in res.values()]
                 if any(s == "miss" for s in statuses):
                     fail += 1
@@ -137,7 +138,7 @@ def main():
                     save_done(url)
                     done.add(url)
                 summary = " ".join(f"{k}={v[0]}({v[1]})" for k, v in res.items())
-                line_out = f"[{tag}] insta {title[:24]} | {url} | req={','.join(actions)} | {summary}"
+                line_out = f"[{tag}] {kind} {title[:24]} | {url} | req={','.join(actions)} | {summary}"
                 log(line_out)
                 details.append(line_out)
                 ran += 1
@@ -159,7 +160,6 @@ def main():
                 ran += 1
                 time.sleep(random.uniform(3, 6))
 
-        # 실행 끝마다 인스타 DM 인박스에서 당첨 의심 키워드 확인
         log("checking dm inbox for win keywords...")
         dm_hits = bot.check_dm_wins()
         log(f"dm_hits={len(dm_hits)}")
