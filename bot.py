@@ -1,6 +1,7 @@
-import os, re, sys, time, json, html, subprocess
+import os, re, sys, time, json, html, base64, subprocess
 
 UI_XML = "/sdcard/ui.xml"
+ADB_IME = "com.android.adbkeyboard/.AdbIME"
 
 def log(msg):
     print(f"[bot] {msg}", flush=True)
@@ -11,16 +12,25 @@ def adb(args, timeout=20):
 def shell(cmd, timeout=20):
     return adb(["shell", cmd], timeout=timeout)
 
-def set_clipboard(text):
-    """Termux가 화면 앞에 있을 때 coreutils timeout으로 강제 4초 제한하여 절대 hang 안 나게 함."""
-    try:
-        r = subprocess.run(["timeout", "4", "termux-clipboard-set", text], capture_output=True, text=True, timeout=6)
-        ok = (r.returncode == 0)
-        log(f"clipboard={ok} rc={r.returncode}")
-        return ok
-    except Exception as e:
-        log(f"clipboard err={e}")
-        return False
+def get_default_ime():
+    r = shell("settings get secure default_input_method")
+    return (r.stdout or "").strip()
+
+def ime_input_text(text):
+    """ADBKeyboard의 ADB_INPUT_B64로 한글·이모지·띄어쓰기까지 100% 정확하게 입력 후 원래 키보드 복구."""
+    prev = get_default_ime()
+    if prev != ADB_IME:
+        shell(f"ime enable {ADB_IME}")
+        shell(f"ime set {ADB_IME}")
+        time.sleep(0.5)
+    b64 = base64.b64encode(text.encode("utf-8")).decode("ascii")
+    r = shell(f"am broadcast -a ADB_INPUT_B64 --es msg '{b64}'")
+    ok = (r.returncode == 0 and "Broadcast completed" in (r.stdout or ""))
+    log(f"adb_ime_input ok={ok} out={(r.stdout or '').strip()[:60]}")
+    time.sleep(0.8)
+    if prev and prev != ADB_IME and prev != "null":
+        shell(f"ime set {prev}")
+    return ok
 
 def open_url(url, pkg="com.instagram.android", wait=6):
     log(f"open {url}")
@@ -136,11 +146,9 @@ def do_follow(nodes):
         return "skip", "already_following_profile"
     return "miss", f"follow_btn_not_found_on_profile(pn={len(pnodes)})"
 
-def do_comment(nodes, comment_text, clip_ok):
+def do_comment(nodes, comment_text):
     if not comment_text:
         return "skip", "empty_text"
-    if not clip_ok:
-        return "miss", "clipboard_precopy_failed"
     n, c = find_by_rid(nodes, ["com.instagram.android:id/row_feed_button_comment"])
     if not n:
         n, c = find_exact_label(nodes, ["댓글 달기", "comment"])
@@ -161,8 +169,11 @@ def do_comment(nodes, comment_text, clip_ok):
         key(4, 1.0)
         return "miss", f"comment_input_not_found(cn={len(cnodes)})"
     tap(bc[0], bc[1], 1.0)
-    log("paste KEYCODE_PASTE")
-    key(279, 1.5)
+
+    if not ime_input_text(comment_text):
+        key(4, 1.0)
+        key(4, 1.0)
+        return "miss", "adb_ime_input_failed"
 
     pnodes = dump_nodes()
     post_btn, pbc = find_by_rid(pnodes, [
@@ -180,11 +191,6 @@ def do_comment(nodes, comment_text, clip_ok):
     return "ok", f"posted({comment_text[:20]})"
 
 def run_insta_event(url, actions, comment_text=""):
-    clip_ok = False
-    if "comment" in actions and comment_text:
-        back_to_termux()
-        time.sleep(0.8)
-        clip_ok = set_clipboard(comment_text)
     open_url(url, "com.instagram.android", wait=6)
     res = {}
     nodes = dump_nodes()
@@ -197,7 +203,7 @@ def run_insta_event(url, actions, comment_text=""):
     if "like" in actions:
         res["like"] = do_like(nodes)
     if "comment" in actions:
-        res["comment"] = do_comment(nodes, comment_text, clip_ok)
+        res["comment"] = do_comment(nodes, comment_text)
     return res
 
 def run_naver_open(url):
