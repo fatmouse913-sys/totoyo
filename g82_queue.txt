@@ -1,6 +1,16 @@
 # G82 Termux 앱전용 이벤트 큐 (개인정보 없음, 공개 이벤트 링크만)
 # 형식: insta|URL|마감|제목|actions|comment_text  또는  naver|URL|마감|제목||
-# 최종 갱신: 2026-12-22 09:55 (신규 10건 상단 반영)
+# 최종 갱신: 2026-12-22 18:35 (저녁 신규 10건 상단 반영)
+insta|https://www.instagram.com/p/DhNJYPlHZe4/|12/24|파나소닉 - 전동칫솔 양치 타이밍 댓글 이벤트|follow,like,comment|저는 저녁에 양치할 때 특히 꼼꼼하게 닦아요! 하루 동안 쌓인 음식물 찌꺼기 때문인데, 가장 꼼꼼하게 양치하는 순간은 자기 전 2분 동안 구석구석 닦는 때예요. 파나소닉 전동칫솔 기대됩니다!
+insta|https://www.instagram.com/p/DhMdqhqE67v/|12/27|여행이지 - 효도여행 밸런스 댓글 이벤트|comment|찍사
+insta|https://www.instagram.com/p/DhM7h77ypkZ/|12/27|동원샘물 - 2027 환승 댓글 이벤트|follow,like,comment|동원샘물과 2027년에도 함께하고 싶어요! 깨끗한 물과 함께 새해에도 건강하게 환승해요!
+insta|https://www.instagram.com/p/DhNGyzEhocn/|12/27|IBK기업은행 - 지원 오늘 뭐함? EP.6 칭찬 댓글 이벤트|follow,comment|지원이의 오늘 모습도 너무 귀엽고 기대돼요! IBK기업은행 채널 팔로우하고 응원합니다!
+insta|https://www.instagram.com/p/DhM4w9iGMzJ/|12/27|젠트리 - 같은 카드, 내 취향의 AI 광고는? 댓글 이벤트|follow,comment|A
+insta|https://www.instagram.com/p/DhMbI-GOpOx/|12/28|유한클로락스 - 연말 댓글 기부 이벤트|follow,like,comment|양산 지역아동센터를 추천합니다. 방과 후에도 아이들이 늦게까지 머무르며 공부하고 급식도 먹는 공간이라 화장실과 주방 위생용품이 꼭 필요한데, 유한락스 폼스프레이가 넉넉히 전달되면 좋겠어요!
+insta|https://www.instagram.com/reel/DhMJboqT4xJ/|12/28|한독 모터스 - BMW 세단 댓글 이벤트|follow,like,comment|BMW 5시리즈요! 세단 특유의 안정감 있는 주행감이 가장 매력적이라고 생각합니다.
+insta|https://www.instagram.com/p/DhFQnPrEfpY/|12/31|용자라이브 - 연말 감사 댓글 이벤트|follow,like,comment|참여완료
+insta|https://www.instagram.com/p/DhFLsTjEV0L/|12/31|메종드구르메 - 이즈니 생메르 갈레트 데 루아 기대평 이벤트|follow,comment|성수베이킹스튜디오의 갈레트 데 루아를 가장 맛보고 싶어요! 겹겹이 살아있는 푀이타주와 진한 버터 풍미가 기대됩니다.
+insta|https://www.instagram.com/p/DhAD44ov_Qg/|12/31|론지 - 모공꿀보습세트 팔로우 이벤트|follow,comment|론지 공식 계정 팔로우 완료했습니다! 핑크애플퓨어 토너와 마누카 허니 마스크팩 모공꿀보습세트 기대됩니다.
 insta|https://www.instagram.com/p/DhFcWTXSWAS/|1/3|하이트진로음료 - [하이트제로] 연말 파티 메뉴 댓글 이벤트|follow,comment|뿌링클치킨이요! 연말 파티에 하이트제로랑 딱 잘 어울릴 것 같아요
 insta|https://www.instagram.com/p/Dg9ZxzqNwX7/|1/3|더 감로 - THE GAMRO FOLLOW EVENT|follow,comment|2027년에는 가족 모두 건강하고 행복한 한 해가 되길 바랍니다!
 insta|https://www.instagram.com/p/DhFTr80szZO/|1/18|푸코초코 - [푸코초코] 재정비 기념 팔로우 이벤트|follow,like,comment|A세트 참여합니다! 재정비 축하드려요
