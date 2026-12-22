@@ -113,6 +113,7 @@ def main():
         lines = fetch_queue()
         items = [p for p in (parse_line(l) for l in lines) if p]
         queue_lines = len(items)
+        bot.ensure_awake()
         log(f"start queue={queue_lines} done={len(done)} limit={limit}")
 
         ran = 0
