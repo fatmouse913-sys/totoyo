@@ -32,7 +32,23 @@ def ime_input_text(text):
         shell(f"ime set {prev}")
     return ok
 
+def ensure_awake():
+    r = shell("dumpsys power | grep -E 'Display Power: state=' | head -n 1")
+    pwr = (r.stdout or "").strip()
+    if "OFF" in pwr or not pwr:
+        shell("input keyevent 224")
+        time.sleep(0.8)
+    rk = shell("dumpsys window | grep -E 'isStatusBarKeyguard=|mDreamingLockscreen=|mShowingLockscreen=' | head -n 3")
+    ks = (rk.stdout or "")
+    if "true" in ks.lower():
+        shell("wm dismiss-keyguard")
+        time.sleep(0.5)
+        shell("input swipe 540 1900 540 600 250")
+        time.sleep(0.8)
+    log(f"awake pwr={pwr[:40]}")
+
 def open_url(url, pkg="com.instagram.android", wait=6):
+    ensure_awake()
     log(f"open {url}")
     r = shell(f"am start -W -a android.intent.action.VIEW -p {pkg} -d '{url}'")
     if r.returncode != 0:
