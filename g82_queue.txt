@@ -1,9 +1,19 @@
 # G82 Termux 앱전용 이벤트 큐 (개인정보 없음, 공개 이벤트 링크만)
 # 형식: insta|URL|마감|제목|actions|comment_text  또는  naver|URL|마감|제목||
-# 최종 갱신: 2026-12-21 21:45 (실전 테스트 3건 상단 반영)
+# 최종 갱신: 2026-12-22 09:55 (신규 10건 상단 반영)
 insta|https://www.instagram.com/p/DhFcWTXSWAS/|1/3|하이트진로음료 - [하이트제로] 연말 파티 메뉴 댓글 이벤트|follow,comment|뿌링클치킨이요! 연말 파티에 하이트제로랑 딱 잘 어울릴 것 같아요
 insta|https://www.instagram.com/p/Dg9ZxzqNwX7/|1/3|더 감로 - THE GAMRO FOLLOW EVENT|follow,comment|2027년에는 가족 모두 건강하고 행복한 한 해가 되길 바랍니다!
 insta|https://www.instagram.com/p/DhFTr80szZO/|1/18|푸코초코 - [푸코초코] 재정비 기념 팔로우 이벤트|follow,like,comment|A세트 참여합니다! 재정비 축하드려요
+insta|https://www.instagram.com/p/DhNGwB_yqPS/|12/23|씨스터앤 - 홀리데이 OPEN 댓글 이벤트|follow,like,comment|올리브영 기프트카드로 가족과 함께 연말 선물 준비하고 싶어요!
+insta|https://www.instagram.com/p/DhNG0NnGMdG/|12/24|해커스일본어 - 크리스마스 선물 댓글 이벤트|follow,comment|1
+insta|https://www.instagram.com/p/DhNXeJABdp2/|12/27|한국해양교통안전공단 - 겨울철 해양안전 퀴즈 이벤트|follow,comment|정답 2번: 조업 전 해상 기상정보 확인하기
+insta|https://www.instagram.com/p/DhMcrzSEvCr/|12/27|방송미디어통신위원회 - 포근한 연말 팔로우 이벤트|follow,like,comment|연말 따뜻하게 보내세요! 방미통위의 한 해 노고에 감사드립니다.
+insta|https://www.instagram.com/p/DhNHkRzgrXL/|12/27|스트라이덱스 - 버블 댓글 이벤트|comment|버블 클렌징폼으로 건조한 겨울 피부를 산뜻하게 케어해보고 싶어요!
+insta|https://www.instagram.com/p/DhNVRsInSXA/|12/28|온뉴 x 에틀리에 - 겨울 향수 기대평 댓글 이벤트|follow,like,comment|겨울에는 포근하고 잔향 깊은 우디 계열 향이 잘 어울릴 것 같아요. 기대됩니다!
+insta|https://www.instagram.com/p/DhMHZadknpu/|12/28|사회적가치연구원 - 2027 기대하는 사회 댓글 이벤트|comment|2027년에는 사회적 약자에게 더 많은 기회가 열리는 따뜻한 사회가 되었으면 좋겠습니다.
+insta|https://www.instagram.com/p/DhMCHywpb9V/|12/28|CU - get커피 기상 유형 댓글 이벤트|comment|추운 겨울 아침, 따뜻한 get커피 한 잔으로 기분 좋게 기상하는 타입이에요!
+insta|https://www.instagram.com/p/DhNSIxsCaDZ/|12/28|매일유업 - 매일두유 X 박진영 데일리 루틴팩 완판 기념 댓글 이벤트|comment|매일두유 데일리 루틴팩 완판 축하합니다! 아침마다 두유 한 팩으로 든든한 루틴 챙기고 싶어요.
+insta|https://www.instagram.com/p/DhMZGoRDhlg/|12/31|하나카드 - 나라사랑카드 특별 혜택 댓글 이벤트|comment|나라사랑카드 특별 혜택으로 연말을 더 알차게 보내고 싶습니다!
 insta|https://www.instagram.com/p/Dgd2bS2IxKT|1/3|갤럭시아원 - [갤럭시아원] 앱 리뷰와 친구초대로 상품권 5만원 노리자 이벤트
 insta|https://www.instagram.com/p/Dg_eKZUjwxH/|1/3|개나리벽지 - [개나리벽지] 2027 우리 집 버킷리스트 댓글 이벤트
 insta|https://www.instagram.com/p/DhCfg-IvQjZ/|1/3|김해국제공항 - 김해공항 취항지 퀴즈
@@ -15,34 +25,6 @@ insta|https://www.instagram.com/p/DhEdrswE9wZ/|1/8|사랑의달팽이 - 다시 �
 insta|https://www.instagram.com/p/DgttzC2kr5t/|1/9|헤이데이 매거진 - [헤이데이 매거진] 르메메 퍼 자켓 선물 댓글 이벤트
 insta|https://www.instagram.com/p/Dgy4y6aEhw2/|1/9|스타크루즈·드림크루즈 - 스타크루즈·드림크루즈 새해 여행 선물 이벤트
 insta|https://www.instagram.com/p/Dg7QscShup9/|1/31|바비톡 - 바비톡 이기적 캐스팅 챌린지: 썸남 편
-naver|https://form.naver.com/response/6K1aQejsXoF|12/21|별쿵과 함께하는 미로 속 합천 여행
-insta|https://www.instagram.com/p/DgXCaNQE4nB|12/21|남원시 - [남원시] 남원 맛과 멋 뽑고 네이버페이 2만 받자 이벤트
-insta|https://www.instagram.com/p/Dg8zGBtouni/|12/21|한국전기안전공사 - [한국전기안전공사] 팔로우 댓글 이벤트-네페5천~2만 총115명
-insta|https://www.instagram.com/p/Dgw1a9Ln5jZ/|12/21|교육부 함께학교 - 2026 함께학교 이용자 만족도 조사
-insta|https://www.instagram.com/p/Dge33xESr8P/|12/21|써마지 FLX - 써마지 FLX 유튜브 영상 댓글 이벤트
-insta|https://www.instagram.com/busan_film_commission/p/Dg9GoMaj-E2/|12/21|부산영상위원회 - [부산영상위원회] 크리스마스 어드벤트 캘린더 퀴즈
-insta|https://www.instagram.com/goodday_busan/p/DhB8q7XBayW/|12/21|굿데이부산 - 톡소다 NEW 플레이버 정답 댓글 이벤트
-insta|https://www.instagram.com/p/Dg64fBMk0RI/|12/21|인구보건복지협회 - [인구보건복지협회] 「참 잘했어요」 최애캐 댓글 이벤트
-insta|https://www.instagram.com/p/DgzU3kNE-Uz/|12/21|모이몰른 - [모이몰른] 연말 선물 세트 댓글 이벤트
-insta|https://www.instagram.com/p/DgnIbbtE0dx/|12/21|아이엠에그 - [아이엠에그] 올해도 수고한 나에게 한마디 댓글 이벤트
-insta|https://www.instagram.com/p/DgnHzI0k4B6/|12/21|아이엠에그 - [아이엠에그] 2026년 리뷰 결산 댓글 이벤트
-insta|https://www.instagram.com/p/Dg6OSwVBGDJ/|12/21|하이뮨 액티브 - [하이뮨 액티브] 프로틴 쉐이크 다이어트 루틴 댓글 이벤트
-insta|https://www.instagram.com/p/Dg6OSjlBVxl/|12/21|소중한습관 - [소중한습관] 크리스마스 선물 주머니 댓글 이벤트
-insta|https://www.instagram.com/p/Dg6OSUrjTfc/|12/21|kt M모바일 - [kt M모바일] 크리스마스 팔로우 이벤트
-insta|https://www.instagram.com/p/Dg6x6A0iHr4/|12/21|루메아카이브 - [루메아카이브] 초성 퀴즈 댓글 이벤트
-insta|https://www.instagram.com/p/DgO2q2JEu3p/|12/21|안동 월영호텔 - [월영호텔] 크리스마스 위시 트리 댓글 이벤트
-insta|https://www.instagram.com/p/DgpEI1xGJkv/|12/21|분당올림픽스포츠센터 - [분당올림픽스포츠센터] 홍보효과성 설문조사
-insta|https://www.instagram.com/p/Dg6THhFGBN_/|12/21|삼척 대이동굴지대 - [대이동굴지대] K-로컬 글로벌 캠프 쇼츠 투표
-insta|https://www.instagram.com/p/DgpEsCREjS9/|12/21|울주군 - [울주군] 간절곶 야간경관전시 초성 퀴즈
-insta|https://www.instagram.com/p/Dg6RD_GuB2k/|12/21|한국서부발전 - [한국서부발전] 인스타그램 팔로우 이벤트
-insta|https://www.instagram.com/p/DgnISQVkzOf/|12/21|아이엠에그 - [아이엠에그] 소비기한 퀴즈
-insta|https://www.instagram.com/p/DhC5oWvyC1u/|12/21|G마켓 - [G마켓] 동지 팥죽 취향 댓글 이벤트
-insta|https://www.instagram.com/p/DhEd4hdSEz4/|12/21|참소스 - [참소스] 참트리 크리스마스 소원 댓글 이벤트
-insta|https://www.instagram.com/p/DhHUAo1Exot/|12/21|힌스(hince) - 힌스 홀리데이 기프트 댓글 이벤트
-insta|https://www.instagram.com/p/DguGFxeGHyV/|12/21|춘천함소아한의원 - 포포의 겨울 필수품 퀴즈
-insta|https://www.instagram.com/p/DgrhkmoASCW/|12/21|한일전기 - 느린 우체통에 보내는 편지 이벤트
-insta|https://www.instagram.com/p/DhFYb_SDh-s/|12/21|위즈덤하우스 - 위즈덤하우스 크리스마스 소원 댓글 이벤트
-insta|https://www.instagram.com/p/Df6synLu4QZ/|12/21|머큐어 서울 마곡 - 머큐어 서울 마곡 2주년 댓글 이벤트
 insta|https://www.instagram.com/p/DgeP6m3hEqG|12/22|국가유산돌봄 - [국가유산돌봄] SNS 만족도 설문하고 교촌치킨 챙기자 이벤트
 insta|https://www.instagram.com/p/DgromY4kUTk|12/22|한국어촌어항공단 - [한국어촌어항공단] 수산부산물 영상퀴즈 풀고 커피 5천원 받자 이벤트
 insta|https://www.instagram.com/reel/Dg19xUJgVZS/|12/22|의정부문화관광재단 - [의정부문화관광재단] 인스타그램 팔로우 이벤트
