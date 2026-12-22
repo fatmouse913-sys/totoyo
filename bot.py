@@ -162,6 +162,30 @@ def do_follow(nodes):
         return "skip", "already_following_profile"
     return "miss", f"follow_btn_not_found_on_profile(pn={len(pnodes)})"
 
+def _find_comment_box(cnodes):
+    box, bc = find_by_rid(cnodes, [
+        "com.instagram.android:id/layout_comment_thread_edittext",
+        "layout_comment_thread_edittext",
+        "comment_composer_edittext",
+        "comment_edittext",
+    ])
+    if box and bc:
+        return box, bc, "rid"
+    for nd in cnodes:
+        cls = (nd.get("class") or "")
+        if "EditText" in cls or "AutoCompleteTextView" in cls:
+            c = center(nd.get("bounds"))
+            if c:
+                return nd, c, f"cls({cls.split('.')[-1]})"
+    for nd in cnodes:
+        txt = ((nd.get("text") or "") + " " + (nd.get("content-desc") or "")).lower()
+        if any(k in txt for k in ["댓글 추가", "댓글을 추가", "댓글 입력", "댓글 달기", "add a comment", "대화 시작", "comment as"]):
+            c = center(nd.get("bounds"))
+            # Pick bottom-area composer (avoid top header or post icon)
+            if c and c[1] > 1000:
+                return nd, c, "hint"
+    return None, None, ""
+
 def do_comment(nodes, comment_text):
     if not comment_text:
         return "skip", "empty_text"
@@ -170,21 +194,32 @@ def do_comment(nodes, comment_text):
         n, c = find_exact_label(nodes, ["댓글 달기", "comment"])
     if not n or not c:
         return "miss", f"comment_btn_not_found(n={len(nodes)})"
-    tap(c[0], c[1], 2.0)
+    tap(c[0], c[1], 3.0)
 
-    cnodes = dump_nodes()
-    box, bc = find_by_rid(cnodes, ["com.instagram.android:id/layout_comment_thread_edittext"])
-    if not box:
-        for nd in cnodes:
-            if (nd.get("class") or "") == "android.widget.EditText":
-                bc = center(nd.get("bounds"))
-                if bc:
-                    box = nd
-                    break
+    box = bc = None
+    how = ""
+    cnodes = []
+    for attempt in range(3):
+        cnodes = dump_nodes()
+        box, bc, how = _find_comment_box(cnodes)
+        if box and bc:
+            break
+        time.sleep(1.5)
     if not box or not bc:
+        hints = []
+        for nd in cnodes:
+            rid = (nd.get("resource-id") or "").split("/")[-1]
+            t = (nd.get("text") or "").strip()[:18]
+            d = (nd.get("content-desc") or "").strip()[:18]
+            cls = (nd.get("class") or "").split(".")[-1]
+            if any(w in (rid + t + d + cls).lower() for w in ["edit", "comment", "댓글", "input", "post", "게시"]):
+                hints.append(f"{cls}:{rid}:{t}:{d}")
+        log(f"comment_box_miss cn={len(cnodes)} hints={hints[:6]}")
         key(4, 1.0)
         return "miss", f"comment_input_not_found(cn={len(cnodes)})"
-    tap(bc[0], bc[1], 1.0)
+
+    log(f"comment_box_found via={how} at={bc}")
+    tap(bc[0], bc[1], 1.2)
 
     if not ime_input_text(comment_text):
         key(4, 1.0)
@@ -195,6 +230,8 @@ def do_comment(nodes, comment_text):
     post_btn, pbc = find_by_rid(pnodes, [
         "com.instagram.android:id/layout_comment_thread_post_button_icon",
         "com.instagram.android:id/layout_comment_thread_post_button",
+        "layout_comment_thread_post_button_icon",
+        "layout_comment_thread_post_button",
     ])
     if not post_btn:
         post_btn, pbc = find_exact_label(pnodes, ["게시", "post"])
