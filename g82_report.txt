@@ -1,5 +1,5 @@
-started=2026-12-22 09:25:01
-ended=2026-12-22 09:29:02
+started=2026-12-22 11:01:26
+ended=2026-12-22 11:06:37
 queue_lines=396
 ok=0
 fail=10
@@ -11,18 +11,17 @@ error=
 --- dm_check ---
 (none)
 --- item_results (latest 40) ---
-[PARTIAL/MISS] insta 씨스터앤 - 홀리데이 OPEN 댓글 이벤트 | https://www.instagram.com/p/DhNGwB_yqPS/ | req=follow,like,comment | follow=miss(profile_not_found(n=1)) like=miss(like_not_found(n=1)) comment=miss(comment_btn_not_found(n=1))
-[PARTIAL/MISS] insta 해커스일본어 - 크리스마스 선물 댓글 이벤트 | https://www.instagram.com/p/DhNG0NnGMdG/ | req=follow,comment | follow=miss(profile_not_found(n=1)) comment=miss(comment_btn_not_found(n=1))
-[PARTIAL/MISS] insta 한국해양교통안전공단 - 겨울철 해양안전 퀴즈 | https://www.instagram.com/p/DhNXeJABdp2/ | req=follow,comment | follow=miss(profile_not_found(n=1)) comment=miss(comment_btn_not_found(n=1))
-[PARTIAL/MISS] insta 방송미디어통신위원회 - 포근한 연말 팔로우  | https://www.instagram.com/p/DhMcrzSEvCr/ | req=follow,like,comment | follow=miss(profile_not_found(n=1)) like=miss(like_not_found(n=1)) comment=miss(comment_btn_not_found(n=1))
-[PARTIAL/MISS] insta 스트라이덱스 - 버블 댓글 이벤트 | https://www.instagram.com/p/DhNHkRzgrXL/ | req=comment | comment=miss(comment_btn_not_found(n=1))
-[PARTIAL/MISS] insta 온뉴 x 에틀리에 - 겨울 향수 기대평 댓글 | https://www.instagram.com/p/DhNVRsInSXA/ | req=follow,like,comment | follow=miss(profile_not_found(n=1)) like=miss(like_not_found(n=1)) comment=miss(comment_btn_not_found(n=1))
-[PARTIAL/MISS] insta 사회적가치연구원 - 2027 기대하는 사회  | https://www.instagram.com/p/DhMHZadknpu/ | req=comment | comment=miss(comment_btn_not_found(n=1))
-[PARTIAL/MISS] insta CU - get커피 기상 유형 댓글 이벤트 | https://www.instagram.com/p/DhMCHywpb9V/ | req=comment | comment=miss(comment_btn_not_found(n=1))
-[PARTIAL/MISS] insta 매일유업 - 매일두유 X 박진영 데일리 루틴 | https://www.instagram.com/p/DhNSIxsCaDZ/ | req=comment | comment=miss(comment_btn_not_found(n=1))
-[PARTIAL/MISS] insta 하나카드 - 나라사랑카드 특별 혜택 댓글 이 | https://www.instagram.com/p/DhMZGoRDhlg/ | req=comment | comment=miss(comment_btn_not_found(n=1))
+[PARTIAL/MISS] insta 씨스터앤 - 홀리데이 OPEN 댓글 이벤트 | https://www.instagram.com/p/DhNGwB_yqPS/ | req=follow,like,comment | follow=ok(profile_tap(179,717)) like=ok(tap(60,1777)) comment=miss(comment_input_not_found(cn=198))
+[PARTIAL/MISS] insta 해커스일본어 - 크리스마스 선물 댓글 이벤트 | https://www.instagram.com/p/DhNG0NnGMdG/ | req=follow,comment | follow=ok(profile_tap(257,941)) comment=miss(comment_input_not_found(cn=166))
+[PARTIAL/MISS] insta 한국해양교통안전공단 - 겨울철 해양안전 퀴즈 | https://www.instagram.com/p/DhNXeJABdp2/ | req=follow,comment | follow=miss(profile_not_found(n=118)) comment=miss(comment_btn_not_found(n=118))
+[PARTIAL/MISS] insta 방송미디어통신위원회 - 포근한 연말 팔로우  | https://www.instagram.com/p/DhMcrzSEvCr/ | req=follow,like,comment | follow=ok(profile_tap(257,737)) like=ok(tap(60,1777)) comment=miss(comment_input_not_found(cn=176))
+[PARTIAL/MISS] insta 스트라이덱스 - 버블 댓글 이벤트 | https://www.instagram.com/p/DhNHkRzgrXL/ | req=comment | comment=miss(comment_btn_not_found(n=119))
+[PARTIAL/MISS] insta 온뉴 x 에틀리에 - 겨울 향수 기대평 댓글 | https://www.instagram.com/p/DhNVRsInSXA/ | req=follow,like,comment | follow=ok(profile_tap(179,759)) like=ok(tap(60,1917)) comment=miss(comment_input_not_found(cn=159))
+[PARTIAL/MISS] insta 사회적가치연구원 - 2027 기대하는 사회  | https://www.instagram.com/p/DhMHZadknpu/ | req=comment | comment=miss(comment_btn_not_found(n=28))
+[PARTIAL/MISS] insta CU - get커피 기상 유형 댓글 이벤트 | https://www.instagram.com/p/DhMCHywpb9V/ | req=comment | comment=miss(comment_input_not_found(cn=183))
+[PARTIAL/MISS] insta 매일유업 - 매일두유 X 박진영 데일리 루틴 | https://www.instagram.com/p/DhNSIxsCaDZ/ | req=comment | comment=miss(comment_input_not_found(cn=160))
+[PARTIAL/MISS] insta 하나카드 - 나라사랑카드 특별 혜택 댓글 이 | https://www.instagram.com/p/DhMZGoRDhlg/ | req=comment | comment=miss(comment_input_not_found(cn=154))
 --- log_tail (latest 30) ---
-[OPEN] com.instagram.android -> https://www.instagram.com/p/DgglKtxiTAt/
 [MISS] ['팔로우', 'Follow']
 [TAP] like -> (60,1826) [좋아요]
 [insta] 지호한방삼계탕 - 연말 모임, 지호에서 뭐 먹지? 이벤트 -> https://www.instagram.com/p/Dgy7X1DPzi1/
@@ -52,3 +51,4 @@ error=
 [bot] open https://www.instagram.com/direct/inbox/
 [2026-12-22 09:29:02] dm_hits=0
 [2026-12-22 09:29:02] end ok=0 fail=10 skip=3 no_spec=0 dm_hits=0 total_done=394
+[2026-12-22 09:29:04] [report] uploaded HTTP 200
