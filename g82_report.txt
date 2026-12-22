@@ -1,26 +1,26 @@
-started=2026-12-22 11:01:26
-ended=2026-12-22 11:06:37
+started=2026-12-22 11:07:23
+ended=2026-12-22 11:14:17
 queue_lines=396
-ok=0
-fail=10
+ok=10
+fail=0
 skipped=3
 no_spec=0
 dm_hits=0
-total_done=394
+total_done=404
 error=
 --- dm_check ---
 (none)
 --- item_results (latest 40) ---
-[PARTIAL/MISS] insta 씨스터앤 - 홀리데이 OPEN 댓글 이벤트 | https://www.instagram.com/p/DhNGwB_yqPS/ | req=follow,like,comment | follow=ok(profile_tap(179,717)) like=ok(tap(60,1777)) comment=miss(comment_input_not_found(cn=198))
-[PARTIAL/MISS] insta 해커스일본어 - 크리스마스 선물 댓글 이벤트 | https://www.instagram.com/p/DhNG0NnGMdG/ | req=follow,comment | follow=ok(profile_tap(257,941)) comment=miss(comment_input_not_found(cn=166))
-[PARTIAL/MISS] insta 한국해양교통안전공단 - 겨울철 해양안전 퀴즈 | https://www.instagram.com/p/DhNXeJABdp2/ | req=follow,comment | follow=miss(profile_not_found(n=118)) comment=miss(comment_btn_not_found(n=118))
-[PARTIAL/MISS] insta 방송미디어통신위원회 - 포근한 연말 팔로우  | https://www.instagram.com/p/DhMcrzSEvCr/ | req=follow,like,comment | follow=ok(profile_tap(257,737)) like=ok(tap(60,1777)) comment=miss(comment_input_not_found(cn=176))
-[PARTIAL/MISS] insta 스트라이덱스 - 버블 댓글 이벤트 | https://www.instagram.com/p/DhNHkRzgrXL/ | req=comment | comment=miss(comment_btn_not_found(n=119))
-[PARTIAL/MISS] insta 온뉴 x 에틀리에 - 겨울 향수 기대평 댓글 | https://www.instagram.com/p/DhNVRsInSXA/ | req=follow,like,comment | follow=ok(profile_tap(179,759)) like=ok(tap(60,1917)) comment=miss(comment_input_not_found(cn=159))
-[PARTIAL/MISS] insta 사회적가치연구원 - 2027 기대하는 사회  | https://www.instagram.com/p/DhMHZadknpu/ | req=comment | comment=miss(comment_btn_not_found(n=28))
-[PARTIAL/MISS] insta CU - get커피 기상 유형 댓글 이벤트 | https://www.instagram.com/p/DhMCHywpb9V/ | req=comment | comment=miss(comment_input_not_found(cn=183))
-[PARTIAL/MISS] insta 매일유업 - 매일두유 X 박진영 데일리 루틴 | https://www.instagram.com/p/DhNSIxsCaDZ/ | req=comment | comment=miss(comment_input_not_found(cn=160))
-[PARTIAL/MISS] insta 하나카드 - 나라사랑카드 특별 혜택 댓글 이 | https://www.instagram.com/p/DhMZGoRDhlg/ | req=comment | comment=miss(comment_input_not_found(cn=154))
+[OK] insta 씨스터앤 - 홀리데이 OPEN 댓글 이벤트 | https://www.instagram.com/p/DhNGwB_yqPS/ | req=follow,like,comment | follow=skip(already_following_profile) like=skip(already_liked) comment=ok(posted(올리브영 기프트카드로 가족과 함께 연))
+[OK] insta 해커스일본어 - 크리스마스 선물 댓글 이벤트 | https://www.instagram.com/p/DhNG0NnGMdG/ | req=follow,comment | follow=skip(already_following_profile) comment=ok(posted(1))
+[OK] insta 한국해양교통안전공단 - 겨울철 해양안전 퀴즈 | https://www.instagram.com/p/DhNXeJABdp2/ | req=follow,comment | follow=ok(profile_tap(179,733)) comment=ok(posted(정답 2번: 조업 전 해상 기상정보 ))
+[OK] insta 방송미디어통신위원회 - 포근한 연말 팔로우  | https://www.instagram.com/p/DhMcrzSEvCr/ | req=follow,like,comment | follow=skip(already_following_profile) like=skip(already_liked) comment=ok(posted(연말 따뜻하게 보내세요! 방미통위의 ))
+[OK] insta 스트라이덱스 - 버블 댓글 이벤트 | https://www.instagram.com/p/DhNHkRzgrXL/ | req=comment | comment=ok(posted(버블 클렌징폼으로 건조한 겨울 피부를))
+[OK] insta 온뉴 x 에틀리에 - 겨울 향수 기대평 댓글 | https://www.instagram.com/p/DhNVRsInSXA/ | req=follow,like,comment | follow=skip(already_following_profile) like=skip(already_liked) comment=ok(posted(겨울에는 포근하고 잔향 깊은 우디 계))
+[OK] insta 사회적가치연구원 - 2027 기대하는 사회  | https://www.instagram.com/p/DhMHZadknpu/ | req=comment | comment=ok(posted(2027년에는 사회적 약자에게 더 많))
+[OK] insta CU - get커피 기상 유형 댓글 이벤트 | https://www.instagram.com/p/DhMCHywpb9V/ | req=comment | comment=ok(posted(추운 겨울 아침, 따뜻한 get커피 ))
+[OK] insta 매일유업 - 매일두유 X 박진영 데일리 루틴 | https://www.instagram.com/p/DhNSIxsCaDZ/ | req=comment | comment=ok(posted(매일두유 데일리 루틴팩 완판 축하합니))
+[OK] insta 하나카드 - 나라사랑카드 특별 혜택 댓글 이 | https://www.instagram.com/p/DhMZGoRDhlg/ | req=comment | comment=ok(posted(나라사랑카드 특별 혜택으로 연말을 더))
 --- log_tail (latest 30) ---
 [MISS] ['팔로우', 'Follow']
 [TAP] like -> (60,1826) [좋아요]
