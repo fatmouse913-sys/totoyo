@@ -1,54 +1,54 @@
-started=2026-12-22 11:07:23
-ended=2026-12-22 11:14:17
-queue_lines=396
+started=2026-12-22 18:25:01
+ended=2026-12-22 18:33:07
+queue_lines=406
 ok=10
 fail=0
-skipped=3
+skipped=0
 no_spec=0
 dm_hits=0
-total_done=404
+total_done=414
 error=
 --- dm_check ---
 (none)
 --- item_results (latest 40) ---
-[OK] insta 씨스터앤 - 홀리데이 OPEN 댓글 이벤트 | https://www.instagram.com/p/DhNGwB_yqPS/ | req=follow,like,comment | follow=skip(already_following_profile) like=skip(already_liked) comment=ok(posted(올리브영 기프트카드로 가족과 함께 연))
-[OK] insta 해커스일본어 - 크리스마스 선물 댓글 이벤트 | https://www.instagram.com/p/DhNG0NnGMdG/ | req=follow,comment | follow=skip(already_following_profile) comment=ok(posted(1))
-[OK] insta 한국해양교통안전공단 - 겨울철 해양안전 퀴즈 | https://www.instagram.com/p/DhNXeJABdp2/ | req=follow,comment | follow=ok(profile_tap(179,733)) comment=ok(posted(정답 2번: 조업 전 해상 기상정보 ))
-[OK] insta 방송미디어통신위원회 - 포근한 연말 팔로우  | https://www.instagram.com/p/DhMcrzSEvCr/ | req=follow,like,comment | follow=skip(already_following_profile) like=skip(already_liked) comment=ok(posted(연말 따뜻하게 보내세요! 방미통위의 ))
-[OK] insta 스트라이덱스 - 버블 댓글 이벤트 | https://www.instagram.com/p/DhNHkRzgrXL/ | req=comment | comment=ok(posted(버블 클렌징폼으로 건조한 겨울 피부를))
-[OK] insta 온뉴 x 에틀리에 - 겨울 향수 기대평 댓글 | https://www.instagram.com/p/DhNVRsInSXA/ | req=follow,like,comment | follow=skip(already_following_profile) like=skip(already_liked) comment=ok(posted(겨울에는 포근하고 잔향 깊은 우디 계))
-[OK] insta 사회적가치연구원 - 2027 기대하는 사회  | https://www.instagram.com/p/DhMHZadknpu/ | req=comment | comment=ok(posted(2027년에는 사회적 약자에게 더 많))
-[OK] insta CU - get커피 기상 유형 댓글 이벤트 | https://www.instagram.com/p/DhMCHywpb9V/ | req=comment | comment=ok(posted(추운 겨울 아침, 따뜻한 get커피 ))
-[OK] insta 매일유업 - 매일두유 X 박진영 데일리 루틴 | https://www.instagram.com/p/DhNSIxsCaDZ/ | req=comment | comment=ok(posted(매일두유 데일리 루틴팩 완판 축하합니))
-[OK] insta 하나카드 - 나라사랑카드 특별 혜택 댓글 이 | https://www.instagram.com/p/DhMZGoRDhlg/ | req=comment | comment=ok(posted(나라사랑카드 특별 혜택으로 연말을 더))
+[OK] insta 파나소닉 - 전동칫솔 양치 타이밍 댓글 이벤 | https://www.instagram.com/p/DhNJYPlHZe4/ | req=follow,like,comment | follow=ok(profile_tap(179,727)) like=ok(tap(60,1777)) comment=ok(posted(저는 저녁에 양치할 때 특히 꼼꼼하게))
+[OK] insta 여행이지 - 효도여행 밸런스 댓글 이벤트 | https://www.instagram.com/p/DhMdqhqE67v/ | req=comment | comment=ok(posted(찍사))
+[OK] insta 동원샘물 - 2027 환승 댓글 이벤트 | https://www.instagram.com/p/DhM7h77ypkZ/ | req=follow,like,comment | follow=ok(profile_tap(179,796)) like=ok(tap(60,1867)) comment=ok(posted(동원샘물과 2027년에도 함께하고 싶))
+[OK] insta IBK기업은행 - 지원 오늘 뭐함? EP.6 | https://www.instagram.com/p/DhNGyzEhocn/ | req=follow,comment | follow=ok(profile_tap(179,771)) comment=ok(posted(지원이의 오늘 모습도 너무 귀엽고 기))
+[OK] insta 젠트리 - 같은 카드, 내 취향의 AI 광고 | https://www.instagram.com/p/DhM4w9iGMzJ/ | req=follow,comment | follow=ok(profile_tap(257,926)) comment=ok(posted(A))
+[OK] insta 유한클로락스 - 연말 댓글 기부 이벤트 | https://www.instagram.com/p/DhMbI-GOpOx/ | req=follow,like,comment | follow=ok(profile_tap(257,761)) like=ok(tap(60,1769)) comment=ok(posted(양산 지역아동센터를 추천합니다. 방과))
+[OK] insta 한독 모터스 - BMW 세단 댓글 이벤트 | https://www.instagram.com/reel/DhMJboqT4xJ/ | req=follow,like,comment | follow=ok(post_tap(518,1938)) like=ok(tap(1005,1185)) comment=ok(posted(BMW 5시리즈요! 세단 특유의 안정))
+[OK] insta 용자라이브 - 연말 감사 댓글 이벤트 | https://www.instagram.com/p/DhFQnPrEfpY/ | req=follow,like,comment | follow=ok(profile_tap(257,890)) like=ok(tap(60,1827)) comment=ok(posted(참여완료))
+[OK] insta 메종드구르메 - 이즈니 생메르 갈레트 데 루 | https://www.instagram.com/p/DhFLsTjEV0L/ | req=follow,comment | follow=ok(profile_tap(179,886)) comment=ok(posted(성수베이킹스튜디오의 갈레트 데 루아를))
+[OK] insta 론지 - 모공꿀보습세트 팔로우 이벤트 | https://www.instagram.com/p/DhAD44ov_Qg/ | req=follow,comment | follow=ok(profile_tap(179,782)) comment=ok(posted(론지 공식 계정 팔로우 완료했습니다!))
 --- log_tail (latest 30) ---
-[MISS] ['팔로우', 'Follow']
-[TAP] like -> (60,1826) [좋아요]
-[insta] 지호한방삼계탕 - 연말 모임, 지호에서 뭐 먹지? 이벤트 -> https://www.instagram.com/p/Dgy7X1DPzi1/
-[OPEN] com.instagram.android -> https://www.instagram.com/p/Dgy7X1DPzi1/
-[2026-12-22 09:25:01] start queue=396 done=394 limit=10
-[bot] open https://www.instagram.com/p/DhNGwB_yqPS/
-[2026-12-22 09:25:15] [PARTIAL/MISS] insta 씨스터앤 - 홀리데이 OPEN 댓글 이벤트 | https://www.instagram.com/p/DhNGwB_yqPS/ | req=follow,like,comment | follow=miss(profile_not_found(n=1)) like=miss(like_not_found(n=1)) comment=miss(comment_btn_not_found(n=1))
-[bot] open https://www.instagram.com/p/DhNG0NnGMdG/
-[2026-12-22 09:25:38] [PARTIAL/MISS] insta 해커스일본어 - 크리스마스 선물 댓글 이벤트 | https://www.instagram.com/p/DhNG0NnGMdG/ | req=follow,comment | follow=miss(profile_not_found(n=1)) comment=miss(comment_btn_not_found(n=1))
-[bot] open https://www.instagram.com/p/DhNXeJABdp2/
-[2026-12-22 09:26:03] [PARTIAL/MISS] insta 한국해양교통안전공단 - 겨울철 해양안전 퀴즈 | https://www.instagram.com/p/DhNXeJABdp2/ | req=follow,comment | follow=miss(profile_not_found(n=1)) comment=miss(comment_btn_not_found(n=1))
-[bot] open https://www.instagram.com/p/DhMcrzSEvCr/
-[2026-12-22 09:26:29] [PARTIAL/MISS] insta 방송미디어통신위원회 - 포근한 연말 팔로우  | https://www.instagram.com/p/DhMcrzSEvCr/ | req=follow,like,comment | follow=miss(profile_not_found(n=1)) like=miss(like_not_found(n=1)) comment=miss(comment_btn_not_found(n=1))
-[bot] open https://www.instagram.com/p/DhNHkRzgrXL/
-[2026-12-22 09:26:50] [PARTIAL/MISS] insta 스트라이덱스 - 버블 댓글 이벤트 | https://www.instagram.com/p/DhNHkRzgrXL/ | req=comment | comment=miss(comment_btn_not_found(n=1))
-[bot] open https://www.instagram.com/p/DhNVRsInSXA/
-[2026-12-22 09:27:11] [PARTIAL/MISS] insta 온뉴 x 에틀리에 - 겨울 향수 기대평 댓글 | https://www.instagram.com/p/DhNVRsInSXA/ | req=follow,like,comment | follow=miss(profile_not_found(n=1)) like=miss(like_not_found(n=1)) comment=miss(comment_btn_not_found(n=1))
-[bot] open https://www.instagram.com/p/DhMHZadknpu/
-[2026-12-22 09:27:34] [PARTIAL/MISS] insta 사회적가치연구원 - 2027 기대하는 사회  | https://www.instagram.com/p/DhMHZadknpu/ | req=comment | comment=miss(comment_btn_not_found(n=1))
-[bot] open https://www.instagram.com/p/DhMCHywpb9V/
-[2026-12-22 09:27:58] [PARTIAL/MISS] insta CU - get커피 기상 유형 댓글 이벤트 | https://www.instagram.com/p/DhMCHywpb9V/ | req=comment | comment=miss(comment_btn_not_found(n=1))
-[bot] open https://www.instagram.com/p/DhNSIxsCaDZ/
-[2026-12-22 09:28:20] [PARTIAL/MISS] insta 매일유업 - 매일두유 X 박진영 데일리 루틴 | https://www.instagram.com/p/DhNSIxsCaDZ/ | req=comment | comment=miss(comment_btn_not_found(n=1))
-[bot] open https://www.instagram.com/p/DhMZGoRDhlg/
-[2026-12-22 09:28:39] [PARTIAL/MISS] insta 하나카드 - 나라사랑카드 특별 혜택 댓글 이 | https://www.instagram.com/p/DhMZGoRDhlg/ | req=comment | comment=miss(comment_btn_not_found(n=1))
-[2026-12-22 09:28:52] checking dm inbox for win keywords...
+[bot] awake pwr=
+[bot] open https://www.instagram.com/p/DhMbI-GOpOx/
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
+[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
+[2026-12-22 18:29:35] [OK] insta 유한클로락스 - 연말 댓글 기부 이벤트 | https://www.instagram.com/p/DhMbI-GOpOx/ | req=follow,like,comment | follow=ok(profile_tap(257,761)) like=ok(tap(60,1769)) comment=ok(posted(양산 지역아동센터를 추천합니다. 방과))
+[bot] awake pwr=
+[bot] open https://www.instagram.com/reel/DhMJboqT4xJ/
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
+[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
+[2026-12-22 18:30:22] [OK] insta 한독 모터스 - BMW 세단 댓글 이벤트 | https://www.instagram.com/reel/DhMJboqT4xJ/ | req=follow,like,comment | follow=ok(post_tap(518,1938)) like=ok(tap(1005,1185)) comment=ok(posted(BMW 5시리즈요! 세단 특유의 안정))
+[bot] awake pwr=
+[bot] open https://www.instagram.com/p/DhFQnPrEfpY/
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
+[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
+[2026-12-22 18:31:08] [OK] insta 용자라이브 - 연말 감사 댓글 이벤트 | https://www.instagram.com/p/DhFQnPrEfpY/ | req=follow,like,comment | follow=ok(profile_tap(257,890)) like=ok(tap(60,1827)) comment=ok(posted(참여완료))
+[bot] awake pwr=
+[bot] open https://www.instagram.com/p/DhFLsTjEV0L/
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
+[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
+[2026-12-22 18:32:00] [OK] insta 메종드구르메 - 이즈니 생메르 갈레트 데 루 | https://www.instagram.com/p/DhFLsTjEV0L/ | req=follow,comment | follow=ok(profile_tap(179,886)) comment=ok(posted(성수베이킹스튜디오의 갈레트 데 루아를))
+[bot] awake pwr=
+[bot] open https://www.instagram.com/p/DhAD44ov_Qg/
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
+[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
+[2026-12-22 18:32:49] [OK] insta 론지 - 모공꿀보습세트 팔로우 이벤트 | https://www.instagram.com/p/DhAD44ov_Qg/ | req=follow,comment | follow=ok(profile_tap(179,782)) comment=ok(posted(론지 공식 계정 팔로우 완료했습니다!))
+[2026-12-22 18:32:57] checking dm inbox for win keywords...
+[bot] awake pwr=
 [bot] open https://www.instagram.com/direct/inbox/
-[2026-12-22 09:29:02] dm_hits=0
-[2026-12-22 09:29:02] end ok=0 fail=10 skip=3 no_spec=0 dm_hits=0 total_done=394
-[2026-12-22 09:29:04] [report] uploaded HTTP 200
+[2026-12-22 18:33:07] dm_hits=0
+[2026-12-22 18:33:07] end ok=10 fail=0 skip=0 no_spec=0 dm_hits=0 total_done=414
