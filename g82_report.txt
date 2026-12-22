@@ -1,44 +1,54 @@
-started=2026-12-21 22:15:04
-ended=2026-12-21 22:17:14
-queue_lines=414
-ok=3
-fail=0
-skipped=0
+started=2026-12-22 09:25:01
+ended=2026-12-22 09:29:02
+queue_lines=396
+ok=0
+fail=10
+skipped=3
 no_spec=0
+dm_hits=0
 total_done=394
 error=
+--- dm_check ---
+(none)
 --- item_results (latest 40) ---
-[OK] insta 하이트진로음료 - [하이트제로] 연말 파티  | https://www.instagram.com/p/DhFcWTXSWAS/ | req=follow,comment | follow=skip(already_following_profile) comment=ok(posted(뿌링클치킨이요! 연말 파티에 하이트제))
-[OK] insta 더 감로 - THE GAMRO FOLLOW  | https://www.instagram.com/p/Dg9ZxzqNwX7/ | req=follow,comment | follow=skip(already_following_profile) comment=ok(posted(2027년에는 가족 모두 건강하고 행))
-[OK] insta 푸코초코 - [푸코초코] 재정비 기념 팔로우 | https://www.instagram.com/p/DhFTr80szZO/ | req=follow,like,comment | follow=ok(profile_tap(257,786)) like=ok(tap(60,1777)) comment=ok(posted(A세트 참여합니다! 재정비 축하드려요))
+[PARTIAL/MISS] insta 씨스터앤 - 홀리데이 OPEN 댓글 이벤트 | https://www.instagram.com/p/DhNGwB_yqPS/ | req=follow,like,comment | follow=miss(profile_not_found(n=1)) like=miss(like_not_found(n=1)) comment=miss(comment_btn_not_found(n=1))
+[PARTIAL/MISS] insta 해커스일본어 - 크리스마스 선물 댓글 이벤트 | https://www.instagram.com/p/DhNG0NnGMdG/ | req=follow,comment | follow=miss(profile_not_found(n=1)) comment=miss(comment_btn_not_found(n=1))
+[PARTIAL/MISS] insta 한국해양교통안전공단 - 겨울철 해양안전 퀴즈 | https://www.instagram.com/p/DhNXeJABdp2/ | req=follow,comment | follow=miss(profile_not_found(n=1)) comment=miss(comment_btn_not_found(n=1))
+[PARTIAL/MISS] insta 방송미디어통신위원회 - 포근한 연말 팔로우  | https://www.instagram.com/p/DhMcrzSEvCr/ | req=follow,like,comment | follow=miss(profile_not_found(n=1)) like=miss(like_not_found(n=1)) comment=miss(comment_btn_not_found(n=1))
+[PARTIAL/MISS] insta 스트라이덱스 - 버블 댓글 이벤트 | https://www.instagram.com/p/DhNHkRzgrXL/ | req=comment | comment=miss(comment_btn_not_found(n=1))
+[PARTIAL/MISS] insta 온뉴 x 에틀리에 - 겨울 향수 기대평 댓글 | https://www.instagram.com/p/DhNVRsInSXA/ | req=follow,like,comment | follow=miss(profile_not_found(n=1)) like=miss(like_not_found(n=1)) comment=miss(comment_btn_not_found(n=1))
+[PARTIAL/MISS] insta 사회적가치연구원 - 2027 기대하는 사회  | https://www.instagram.com/p/DhMHZadknpu/ | req=comment | comment=miss(comment_btn_not_found(n=1))
+[PARTIAL/MISS] insta CU - get커피 기상 유형 댓글 이벤트 | https://www.instagram.com/p/DhMCHywpb9V/ | req=comment | comment=miss(comment_btn_not_found(n=1))
+[PARTIAL/MISS] insta 매일유업 - 매일두유 X 박진영 데일리 루틴 | https://www.instagram.com/p/DhNSIxsCaDZ/ | req=comment | comment=miss(comment_btn_not_found(n=1))
+[PARTIAL/MISS] insta 하나카드 - 나라사랑카드 특별 혜택 댓글 이 | https://www.instagram.com/p/DhMZGoRDhlg/ | req=comment | comment=miss(comment_btn_not_found(n=1))
 --- log_tail (latest 30) ---
-[OPEN] com.instagram.android -> https://www.instagram.com/p/DgAgyYWNQr9/
-[MISS] ['팔로우', 'Follow']
-[MISS] ['좋아요', 'Like']
-[insta] 코블스포츠 - 코블스포츠 전시제품 나눔 이벤트 -> https://www.instagram.com/p/DgZZDUQiX4f/
-[OPEN] com.instagram.android -> https://www.instagram.com/p/DgZZDUQiX4f/
-[MISS] ['팔로우', 'Follow']
-[MISS] ['좋아요', 'Like']
-[insta] 필립스코리아 - 필립스 i9000 프레스티지 울트라 숨은 칸 찾기 댓글 이벤트 -> https://www.instagram.com/reel/DgoZdRpy4NG/
-[OPEN] com.instagram.android -> https://www.instagram.com/reel/DgoZdRpy4NG/
-[MISS] ['팔로우', 'Follow']
-[MISS] ['좋아요', 'Like']
-[insta] 강뚝양꼬치 - 강뚝양꼬치 12월 팔로우 이벤트 -> https://www.instagram.com/p/DgbyrUGH_-d/
-[OPEN] com.instagram.android -> https://www.instagram.com/p/DgbyrUGH_-d/
-[MISS] ['팔로우', 'Follow']
-[MISS] ['좋아요', 'Like']
-[insta] 브릿지에이전시 - 브릿지 인스타그램 팔로워 이벤트 -> https://www.instagram.com/p/DgwUi7fJu_1/
-[OPEN] com.instagram.android -> https://www.instagram.com/p/DgwUi7fJu_1/
-[MISS] ['팔로우', 'Follow']
-[TAP] like -> (60,1332) [좋아요]
-[insta] 브로트아트 - 브로트아트 연말 기브어웨이 이벤트 -> https://www.instagram.com/p/Dg1s925BFTt/
-[OPEN] com.instagram.android -> https://www.instagram.com/p/Dg1s925BFTt/
-[DUMP ERR] [Errno 2] No such file or directory: 'ui.xml'
-[MISS] ['팔로우', 'Follow']
-[MISS] ['좋아요', 'Like']
-[insta] 디어데이클래스 - 2027 디어데이 초대 명사 추천 이벤트 -> https://www.instagram.com/p/DgglKtxiTAt/
 [OPEN] com.instagram.android -> https://www.instagram.com/p/DgglKtxiTAt/
 [MISS] ['팔로우', 'Follow']
 [TAP] like -> (60,1826) [좋아요]
 [insta] 지호한방삼계탕 - 연말 모임, 지호에서 뭐 먹지? 이벤트 -> https://www.instagram.com/p/Dgy7X1DPzi1/
 [OPEN] com.instagram.android -> https://www.instagram.com/p/Dgy7X1DPzi1/
+[2026-12-22 09:25:01] start queue=396 done=394 limit=10
+[bot] open https://www.instagram.com/p/DhNGwB_yqPS/
+[2026-12-22 09:25:15] [PARTIAL/MISS] insta 씨스터앤 - 홀리데이 OPEN 댓글 이벤트 | https://www.instagram.com/p/DhNGwB_yqPS/ | req=follow,like,comment | follow=miss(profile_not_found(n=1)) like=miss(like_not_found(n=1)) comment=miss(comment_btn_not_found(n=1))
+[bot] open https://www.instagram.com/p/DhNG0NnGMdG/
+[2026-12-22 09:25:38] [PARTIAL/MISS] insta 해커스일본어 - 크리스마스 선물 댓글 이벤트 | https://www.instagram.com/p/DhNG0NnGMdG/ | req=follow,comment | follow=miss(profile_not_found(n=1)) comment=miss(comment_btn_not_found(n=1))
+[bot] open https://www.instagram.com/p/DhNXeJABdp2/
+[2026-12-22 09:26:03] [PARTIAL/MISS] insta 한국해양교통안전공단 - 겨울철 해양안전 퀴즈 | https://www.instagram.com/p/DhNXeJABdp2/ | req=follow,comment | follow=miss(profile_not_found(n=1)) comment=miss(comment_btn_not_found(n=1))
+[bot] open https://www.instagram.com/p/DhMcrzSEvCr/
+[2026-12-22 09:26:29] [PARTIAL/MISS] insta 방송미디어통신위원회 - 포근한 연말 팔로우  | https://www.instagram.com/p/DhMcrzSEvCr/ | req=follow,like,comment | follow=miss(profile_not_found(n=1)) like=miss(like_not_found(n=1)) comment=miss(comment_btn_not_found(n=1))
+[bot] open https://www.instagram.com/p/DhNHkRzgrXL/
+[2026-12-22 09:26:50] [PARTIAL/MISS] insta 스트라이덱스 - 버블 댓글 이벤트 | https://www.instagram.com/p/DhNHkRzgrXL/ | req=comment | comment=miss(comment_btn_not_found(n=1))
+[bot] open https://www.instagram.com/p/DhNVRsInSXA/
+[2026-12-22 09:27:11] [PARTIAL/MISS] insta 온뉴 x 에틀리에 - 겨울 향수 기대평 댓글 | https://www.instagram.com/p/DhNVRsInSXA/ | req=follow,like,comment | follow=miss(profile_not_found(n=1)) like=miss(like_not_found(n=1)) comment=miss(comment_btn_not_found(n=1))
+[bot] open https://www.instagram.com/p/DhMHZadknpu/
+[2026-12-22 09:27:34] [PARTIAL/MISS] insta 사회적가치연구원 - 2027 기대하는 사회  | https://www.instagram.com/p/DhMHZadknpu/ | req=comment | comment=miss(comment_btn_not_found(n=1))
+[bot] open https://www.instagram.com/p/DhMCHywpb9V/
+[2026-12-22 09:27:58] [PARTIAL/MISS] insta CU - get커피 기상 유형 댓글 이벤트 | https://www.instagram.com/p/DhMCHywpb9V/ | req=comment | comment=miss(comment_btn_not_found(n=1))
+[bot] open https://www.instagram.com/p/DhNSIxsCaDZ/
+[2026-12-22 09:28:20] [PARTIAL/MISS] insta 매일유업 - 매일두유 X 박진영 데일리 루틴 | https://www.instagram.com/p/DhNSIxsCaDZ/ | req=comment | comment=miss(comment_btn_not_found(n=1))
+[bot] open https://www.instagram.com/p/DhMZGoRDhlg/
+[2026-12-22 09:28:39] [PARTIAL/MISS] insta 하나카드 - 나라사랑카드 특별 혜택 댓글 이 | https://www.instagram.com/p/DhMZGoRDhlg/ | req=comment | comment=miss(comment_btn_not_found(n=1))
+[2026-12-22 09:28:52] checking dm inbox for win keywords...
+[bot] open https://www.instagram.com/direct/inbox/
+[2026-12-22 09:29:02] dm_hits=0
+[2026-12-22 09:29:02] end ok=0 fail=10 skip=3 no_spec=0 dm_hits=0 total_done=394
