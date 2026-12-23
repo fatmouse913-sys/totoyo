@@ -1,6 +1,16 @@
 # G82 Termux 앱전용 이벤트 큐 (개인정보 없음, 공개 이벤트 링크만)
 # 형식: insta|URL|마감|제목|actions|comment_text  또는  naver|URL|마감|제목||
-# 최종 갱신: 2026-12-22 18:35 (저녁 신규 10건 상단 반영)
+# 최종 갱신: 2026-12-23 09:20 (아침 신규 10건 상단 반영 · 만료 40건 정리)
+insta|https://www.instagram.com/p/DhPz2qfJ8xD/|12/24|로레타 - 게릴라 댓글 이벤트|follow,like,comment|로레타 하드젤리 기대돼요! ❤️❤️❤️
+insta|https://www.instagram.com/p/DhM6oqXkxmV|12/27|23YEARSOLD - GOOD BYE 2026 컨실러 이벤트|follow,like,comment|완료🩵
+insta|https://www.instagram.com/p/DgXrYVdmZEL/|12/27|베네투스 - 12월 크리스마스 연말 계획 댓글 이벤트|follow,like,comment|이번 크리스마스에는 가족들과 맛있는 음식 만들어 먹고 따뜻한 영화 한 편 보면서 보내고 싶어요🎄
+threads|https://www.threads.com/@everydaze_korea/post/DhOvmgijPO9|12/28|에브리데이즈 - 곤약젤리 연말 선물 이벤트|follow,like,comment|올해 가장 기억에 남는 순간은 가족과 함께한 연말 여행이었어요. 새해에는 모두 건강하고 행복하게 지내고 싶어요!
+insta|https://www.instagram.com/p/DhPWrteT_z0|12/28|그라운드테크 - 산타 이장님 커피 기프티콘 이벤트|follow,like,comment|🎅
+insta|https://www.instagram.com/p/DhMLnwIyQPv/|12/31|신한벽지 - 소원을 말해봐 팔로우 이벤트|follow,like,comment|2027년에는 우리 가족 모두 건강하고 행복했으면 좋겠어요! 💕
+insta|https://www.instagram.com/p/DhMTqwqEmkM/|1/3|린클 - 환경표지 인증 획득 축하 댓글 이벤트|follow,comment|미생물 음식물처리기 최초 환경표지 인증 획득을 진심으로 축하드립니다! 린클의 친환경 기술이 더 널리 퍼지길 바라요 💚
+insta|https://www.instagram.com/p/DhNGZJyyKEs/|1/3|오방도감 - 새해엔 잘될거양 이벤트|follow,comment|2027년에는 가족 모두 건강하고 하고 싶은 일 다 이루고 싶어요!
+insta|https://www.instagram.com/p/DhNLyqaSy1s/|1/14|바디랩 - 2027 새해 소원 댓글 이벤트|follow,comment|2027년에는 꾸준히 운동해서 건강한 한 해를 보내고 싶어요!
+insta|https://www.instagram.com/p/DhNMCEVyYuA/|1/14|홀라이프 - 2027 첫 건강 루틴 댓글 이벤트|follow,comment|⑤ 비타몬스터샷 마그네슘+B
 insta|https://www.instagram.com/p/DhNJYPlHZe4/|12/24|파나소닉 - 전동칫솔 양치 타이밍 댓글 이벤트|follow,like,comment|저는 저녁에 양치할 때 특히 꼼꼼하게 닦아요! 하루 동안 쌓인 음식물 찌꺼기 때문인데, 가장 꼼꼼하게 양치하는 순간은 자기 전 2분 동안 구석구석 닦는 때예요. 파나소닉 전동칫솔 기대됩니다!
 insta|https://www.instagram.com/p/DhMdqhqE67v/|12/27|여행이지 - 효도여행 밸런스 댓글 이벤트|comment|찍사
 insta|https://www.instagram.com/p/DhM7h77ypkZ/|12/27|동원샘물 - 2027 환승 댓글 이벤트|follow,like,comment|동원샘물과 2027년에도 함께하고 싶어요! 깨끗한 물과 함께 새해에도 건강하게 환승해요!
@@ -35,46 +45,6 @@ insta|https://www.instagram.com/p/DhEdrswE9wZ/|1/8|사랑의달팽이 - 다시 �
 insta|https://www.instagram.com/p/DgttzC2kr5t/|1/9|헤이데이 매거진 - [헤이데이 매거진] 르메메 퍼 자켓 선물 댓글 이벤트
 insta|https://www.instagram.com/p/Dgy4y6aEhw2/|1/9|스타크루즈·드림크루즈 - 스타크루즈·드림크루즈 새해 여행 선물 이벤트
 insta|https://www.instagram.com/p/Dg7QscShup9/|1/31|바비톡 - 바비톡 이기적 캐스팅 챌린지: 썸남 편
-insta|https://www.instagram.com/p/DgeP6m3hEqG|12/22|국가유산돌봄 - [국가유산돌봄] SNS 만족도 설문하고 교촌치킨 챙기자 이벤트
-insta|https://www.instagram.com/p/DgromY4kUTk|12/22|한국어촌어항공단 - [한국어촌어항공단] 수산부산물 영상퀴즈 풀고 커피 5천원 받자 이벤트
-insta|https://www.instagram.com/reel/Dg19xUJgVZS/|12/22|의정부문화관광재단 - [의정부문화관광재단] 인스타그램 팔로우 이벤트
-insta|https://www.instagram.com/reel/Dgev3h-SJRr/|12/22|비플레인 - 1등을 찾습니다 올해 내가 1등이었던 순간 댓글 이벤트
-insta|https://www.instagram.com/p/Dg9pdCut1IU/|12/22|세븐일레븐 - [세븐일레븐] 글로벌 디저트 행사 댓글 이벤트
-insta|https://www.instagram.com/p/DhCvwDaklB4/|12/22|경기도자원봉사센터 - 2026 경기도자원봉사센터 홍보영상 만족도 조사 EVENT
-insta|https://www.instagram.com/p/Dg6LLoNEgVb/|12/22|고성군 - [고성군] 독수리에게 보내는 응원 댓글 이벤트
-insta|https://www.instagram.com/p/Dg6cC6yhgd1/|12/22|쿼츠 - [쿼츠] 컵 셔플 정답 맞히기 팔로우 이벤트
-insta|https://www.instagram.com/p/Dgytsu8NGKR/|12/22|화성시 청년정책협의체 - [화성시 청년정책협의체] 2차 팔로우 이벤트
-insta|https://www.instagram.com/p/Dg67wPLEslT/|12/22|평창관광문화재단 - [평창관광문화재단] 평창팔로 내 마음속 원픽 댓글 이벤트
-insta|https://www.instagram.com/p/Dgwle69GIZR/|12/22|밀크T아이 - [밀크T아이] 크리스마스 선물 위시리스트 댓글 이벤트
-insta|https://www.instagram.com/p/Dg61gwxgCXR/|12/22|지진안전 누리집 - [지진안전 누리집] 2026 12월 지진 행동요령 퀴즈
-insta|https://www.instagram.com/p/Dgei6gyNvr1/|12/22|스모프양념통닭 - [스모프양념통닭] 2026 연말 이벤트
-insta|https://www.instagram.com/p/Dg6FmP-SqdY/|12/22|무주군 - [무주군] 크리스마스 소원 댓글 이벤트
-insta|https://www.instagram.com/reel/Dgo8U-zgpON/|12/22|게이트맨 - [게이트맨] 선물 상자 속 신제품을 찾아라
-insta|https://www.instagram.com/p/DgoMuQCsyBy/|12/22|용인문화재단 - [용인문화재단] 2026 5대사업 투표
-insta|https://www.instagram.com/p/DhDF7nKhPkw/|12/22|베베타임 - [베베타임] 이유식 매트·스푼포크 나눔 댓글 이벤트
-insta|https://www.instagram.com/p/DhFGTlYFvz3/|12/22|서울관광재단 - [서울관광재단] STO INSIDE 서울빛초롱축제&광화문 마켓 편 소문내기 이벤트
-insta|https://www.instagram.com/p/DhE59svzRhY/|12/22|한국세라믹기술원 - [한국세라믹기술원] 인스타그램 만족도 조사 이벤트
-insta|https://www.instagram.com/p/DhCbLRyjzd9/|12/22|공기마트 - [공기마트] 크리스마스 퀴즈
-insta|https://www.instagram.com/p/DhFXtC-lbjN/|12/22|아누아 - [아누아] 글로우 밤 추구미 댓글 이벤트
-insta|https://www.instagram.com/p/DhEk5gPmR3Q/|12/22|써모스 - [써모스] 듀라코어 논스틱 프라이팬 댓글 이벤트
-insta|https://www.instagram.com/p/DhElTs8nc6a/|12/22|비비고 - [비비고] 눈 만두 스노우볼 메이커 댓글 이벤트
-insta|https://www.instagram.com/p/Dg9uC-kScx8/|12/22|- 우지커피 겨울 신메뉴 출시 기념 댓글 이벤트
-insta|https://www.instagram.com/p/Dgt3bljmCaE/|12/22|한국사회보장정보원 - 복지멤버십 퀴즈
-insta|https://www.instagram.com/p/Dgt4YwJGGbG/|12/22|모아 - MOA 4주년 OTT 이용자 설문
-insta|https://www.instagram.com/p/DhEmU8WOPwH/|12/22|닥터피엘 - 닥터피엘 행복 다락방 STAGE 01 퀴즈
-insta|https://www.instagram.com/p/DhCoh3FDWXE/|12/22|오엘라 - 오엘라 연말 감사 댓글 이벤트
-insta|https://www.instagram.com/reel/DhCzp87hr-u/|12/22|SK텔레콤 - SK텔레콤 울산 AIDC 플레이리스트 댓글 이벤트
-insta|https://www.instagram.com/p/DhCRR77iU-u/|12/22|맥스웰하우스 - 맥스웰하우스 눈사람 응원 댓글 이벤트
-insta|https://www.instagram.com/p/DhARyrrP-y4/|12/22|이마트24 - 이마트24 온샐러드 원픽 댓글 이벤트
-insta|https://www.instagram.com/reel/DhAHLOXxWdv/|12/22|네츄럴코어 - 네츄럴코어 댕댕이 크리스마스 위시리스트 이벤트
-insta|https://www.instagram.com/reel/DhAO3xDsc4H/|12/22|한율 - 한율 포토부스 캐릭터 기대평 이벤트
-insta|https://www.instagram.com/p/DhACGwHvHuW/|12/22|L7 강남 바이 롯데호텔 - L7 강남 크리스마스 순간 댓글 이벤트
-insta|https://www.instagram.com/p/Dg_fEQBspLy/|12/22|오라코드 - 갈색 알갱이 퀴즈 이벤트
-insta|https://www.instagram.com/p/Dg_slrsmOkM/|12/22|울산큰애기 - 크리스마스 마을 속 산타 울산큰애기 8명을 찾아라!
-insta|https://www.instagram.com/p/Dg_bLcqiHfZ/|12/22|리리앤코 - 리리앤코 리리 산타 댓글 이벤트
-insta|https://www.instagram.com/p/DgWPee1t-w9/|12/22|한국영유아보육·교육진흥원 - 2024년 개정 어린이집 평가제 관련 2026년 대국민 의견조사 참여 안내
-insta|https://www.instagram.com/p/DhFNXbyB0eL/|12/22|쿠팡 - 쿠팡 미리 크리스마스 잼컨 댓글 이벤트
-insta|https://www.instagram.com/p/DhEhe3nFkkS/|12/22|스윗밸런스 - 스윗밸런스 에잇볼 최애 맛 댓글 이벤트
 insta|https://www.instagram.com/p/DgtPc2lHnWC|12/23|정책소통K - [정책소통K] 정책소통 우수사례 투표하고 갤럭시워치 타자 이벤트
 insta|https://www.instagram.com/p/Dg6-M__k4N3/|12/23|안산도시공사 - 안산 눈썰매장 개장 기념 QUIZ 이벤트
 insta|https://www.instagram.com/p/DgrRH8EEsTB/|12/23|파리바게뜨 - 생크림샤르르 사전예약 소식 공유 이벤트
