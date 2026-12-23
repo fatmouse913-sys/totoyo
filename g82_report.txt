@@ -1,54 +1,54 @@
-started=2026-12-22 18:25:01
-ended=2026-12-22 18:33:07
-queue_lines=406
-ok=10
-fail=0
+started=2026-12-23 09:25:00
+ended=2026-12-23 09:33:11
+queue_lines=376
+ok=9
+fail=1
 skipped=0
 no_spec=0
 dm_hits=0
-total_done=414
+total_done=423
 error=
 --- dm_check ---
 (none)
 --- item_results (latest 40) ---
-[OK] insta 파나소닉 - 전동칫솔 양치 타이밍 댓글 이벤 | https://www.instagram.com/p/DhNJYPlHZe4/ | req=follow,like,comment | follow=ok(profile_tap(179,727)) like=ok(tap(60,1777)) comment=ok(posted(저는 저녁에 양치할 때 특히 꼼꼼하게))
-[OK] insta 여행이지 - 효도여행 밸런스 댓글 이벤트 | https://www.instagram.com/p/DhMdqhqE67v/ | req=comment | comment=ok(posted(찍사))
-[OK] insta 동원샘물 - 2027 환승 댓글 이벤트 | https://www.instagram.com/p/DhM7h77ypkZ/ | req=follow,like,comment | follow=ok(profile_tap(179,796)) like=ok(tap(60,1867)) comment=ok(posted(동원샘물과 2027년에도 함께하고 싶))
-[OK] insta IBK기업은행 - 지원 오늘 뭐함? EP.6 | https://www.instagram.com/p/DhNGyzEhocn/ | req=follow,comment | follow=ok(profile_tap(179,771)) comment=ok(posted(지원이의 오늘 모습도 너무 귀엽고 기))
-[OK] insta 젠트리 - 같은 카드, 내 취향의 AI 광고 | https://www.instagram.com/p/DhM4w9iGMzJ/ | req=follow,comment | follow=ok(profile_tap(257,926)) comment=ok(posted(A))
-[OK] insta 유한클로락스 - 연말 댓글 기부 이벤트 | https://www.instagram.com/p/DhMbI-GOpOx/ | req=follow,like,comment | follow=ok(profile_tap(257,761)) like=ok(tap(60,1769)) comment=ok(posted(양산 지역아동센터를 추천합니다. 방과))
-[OK] insta 한독 모터스 - BMW 세단 댓글 이벤트 | https://www.instagram.com/reel/DhMJboqT4xJ/ | req=follow,like,comment | follow=ok(post_tap(518,1938)) like=ok(tap(1005,1185)) comment=ok(posted(BMW 5시리즈요! 세단 특유의 안정))
-[OK] insta 용자라이브 - 연말 감사 댓글 이벤트 | https://www.instagram.com/p/DhFQnPrEfpY/ | req=follow,like,comment | follow=ok(profile_tap(257,890)) like=ok(tap(60,1827)) comment=ok(posted(참여완료))
-[OK] insta 메종드구르메 - 이즈니 생메르 갈레트 데 루 | https://www.instagram.com/p/DhFLsTjEV0L/ | req=follow,comment | follow=ok(profile_tap(179,886)) comment=ok(posted(성수베이킹스튜디오의 갈레트 데 루아를))
-[OK] insta 론지 - 모공꿀보습세트 팔로우 이벤트 | https://www.instagram.com/p/DhAD44ov_Qg/ | req=follow,comment | follow=ok(profile_tap(179,782)) comment=ok(posted(론지 공식 계정 팔로우 완료했습니다!))
+[OK] insta 로레타 - 게릴라 댓글 이벤트 | https://www.instagram.com/p/DhPz2qfJ8xD/ | req=follow,like,comment | follow=ok(profile_tap(257,801)) like=ok(tap(60,1777)) comment=ok(posted(로레타 하드젤리 기대돼요! ❤️❤️❤))
+[OK] insta 23YEARSOLD - GOOD BYE 20 | https://www.instagram.com/p/DhM6oqXkxmV | req=follow,like,comment | follow=ok(profile_tap(257,795)) like=ok(tap(60,1916)) comment=ok(posted(완료🩵))
+[OK] insta 베네투스 - 12월 크리스마스 연말 계획 댓 | https://www.instagram.com/p/DgXrYVdmZEL/ | req=follow,like,comment | follow=ok(profile_tap(257,807)) like=ok(tap(60,1827)) comment=ok(posted(이번 크리스마스에는 가족들과 맛있는 ))
+[PARTIAL/MISS] threads 에브리데이즈 - 곤약젤리 연말 선물 이벤트 | https://www.threads.com/@everydaze_korea/post/DhOvmgijPO9 | req=follow,like,comment | follow=miss(follow_not_found(n=91)) like=ok(tap(194,1559)) comment=miss(post_btn_not_found(pn=52))
+[OK] insta 그라운드테크 - 산타 이장님 커피 기프티콘  | https://www.instagram.com/p/DhPWrteT_z0 | req=follow,like,comment | follow=ok(profile_tap(179,876)) like=ok(tap(60,1777)) comment=ok(posted(🎅))
+[OK] insta 신한벽지 - 소원을 말해봐 팔로우 이벤트 | https://www.instagram.com/p/DhMLnwIyQPv/ | req=follow,like,comment | follow=ok(profile_tap(257,851)) like=ok(tap(60,1864)) comment=ok(posted(2027년에는 우리 가족 모두 건강하))
+[OK] insta 린클 - 환경표지 인증 획득 축하 댓글 이벤 | https://www.instagram.com/p/DhMTqwqEmkM/ | req=follow,comment | follow=ok(profile_tap(257,946)) comment=ok(posted(미생물 음식물처리기 최초 환경표지 인))
+[OK] insta 오방도감 - 새해엔 잘될거양 이벤트 | https://www.instagram.com/p/DhNGZJyyKEs/ | req=follow,comment | follow=ok(profile_tap(257,726)) comment=ok(posted(2027년에는 가족 모두 건강하고 하))
+[OK] insta 바디랩 - 2027 새해 소원 댓글 이벤트 | https://www.instagram.com/p/DhNLyqaSy1s/ | req=follow,comment | follow=ok(profile_tap(257,942)) comment=ok(posted(2027년에는 꾸준히 운동해서 건강한))
+[OK] insta 홀라이프 - 2027 첫 건강 루틴 댓글 이 | https://www.instagram.com/p/DhNMCEVyYuA/ | req=follow,comment | follow=ok(profile_tap(257,893)) comment=ok(posted(⑤ 비타몬스터샷 마그네슘+B))
 --- log_tail (latest 30) ---
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhMbI-GOpOx/
+[bot] open https://www.instagram.com/p/DhMLnwIyQPv/
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-22 18:29:35] [OK] insta 유한클로락스 - 연말 댓글 기부 이벤트 | https://www.instagram.com/p/DhMbI-GOpOx/ | req=follow,like,comment | follow=ok(profile_tap(257,761)) like=ok(tap(60,1769)) comment=ok(posted(양산 지역아동센터를 추천합니다. 방과))
+[2026-12-23 09:29:40] [OK] insta 신한벽지 - 소원을 말해봐 팔로우 이벤트 | https://www.instagram.com/p/DhMLnwIyQPv/ | req=follow,like,comment | follow=ok(profile_tap(257,851)) like=ok(tap(60,1864)) comment=ok(posted(2027년에는 우리 가족 모두 건강하))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/reel/DhMJboqT4xJ/
+[bot] open https://www.instagram.com/p/DhMTqwqEmkM/
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-22 18:30:22] [OK] insta 한독 모터스 - BMW 세단 댓글 이벤트 | https://www.instagram.com/reel/DhMJboqT4xJ/ | req=follow,like,comment | follow=ok(post_tap(518,1938)) like=ok(tap(1005,1185)) comment=ok(posted(BMW 5시리즈요! 세단 특유의 안정))
+[2026-12-23 09:30:31] [OK] insta 린클 - 환경표지 인증 획득 축하 댓글 이벤 | https://www.instagram.com/p/DhMTqwqEmkM/ | req=follow,comment | follow=ok(profile_tap(257,946)) comment=ok(posted(미생물 음식물처리기 최초 환경표지 인))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhFQnPrEfpY/
+[bot] open https://www.instagram.com/p/DhNGZJyyKEs/
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-22 18:31:08] [OK] insta 용자라이브 - 연말 감사 댓글 이벤트 | https://www.instagram.com/p/DhFQnPrEfpY/ | req=follow,like,comment | follow=ok(profile_tap(257,890)) like=ok(tap(60,1827)) comment=ok(posted(참여완료))
+[2026-12-23 09:31:17] [OK] insta 오방도감 - 새해엔 잘될거양 이벤트 | https://www.instagram.com/p/DhNGZJyyKEs/ | req=follow,comment | follow=ok(profile_tap(257,726)) comment=ok(posted(2027년에는 가족 모두 건강하고 하))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhFLsTjEV0L/
+[bot] open https://www.instagram.com/p/DhNLyqaSy1s/
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-22 18:32:00] [OK] insta 메종드구르메 - 이즈니 생메르 갈레트 데 루 | https://www.instagram.com/p/DhFLsTjEV0L/ | req=follow,comment | follow=ok(profile_tap(179,886)) comment=ok(posted(성수베이킹스튜디오의 갈레트 데 루아를))
+[2026-12-23 09:32:02] [OK] insta 바디랩 - 2027 새해 소원 댓글 이벤트 | https://www.instagram.com/p/DhNLyqaSy1s/ | req=follow,comment | follow=ok(profile_tap(257,942)) comment=ok(posted(2027년에는 꾸준히 운동해서 건강한))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhAD44ov_Qg/
+[bot] open https://www.instagram.com/p/DhNMCEVyYuA/
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-22 18:32:49] [OK] insta 론지 - 모공꿀보습세트 팔로우 이벤트 | https://www.instagram.com/p/DhAD44ov_Qg/ | req=follow,comment | follow=ok(profile_tap(179,782)) comment=ok(posted(론지 공식 계정 팔로우 완료했습니다!))
-[2026-12-22 18:32:57] checking dm inbox for win keywords...
+[2026-12-23 09:32:48] [OK] insta 홀라이프 - 2027 첫 건강 루틴 댓글 이 | https://www.instagram.com/p/DhNMCEVyYuA/ | req=follow,comment | follow=ok(profile_tap(257,893)) comment=ok(posted(⑤ 비타몬스터샷 마그네슘+B))
+[2026-12-23 09:33:01] checking dm inbox for win keywords...
 [bot] awake pwr=
 [bot] open https://www.instagram.com/direct/inbox/
-[2026-12-22 18:33:07] dm_hits=0
-[2026-12-22 18:33:07] end ok=10 fail=0 skip=0 no_spec=0 dm_hits=0 total_done=414
+[2026-12-23 09:33:11] dm_hits=0
+[2026-12-23 09:33:11] end ok=9 fail=1 skip=0 no_spec=0 dm_hits=0 total_done=423
