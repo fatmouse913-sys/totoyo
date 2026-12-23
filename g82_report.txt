@@ -1,54 +1,54 @@
-started=2026-12-23 14:25:00
-ended=2026-12-23 14:32:51
-queue_lines=386
-ok=10
-fail=0
-skipped=0
+started=2026-12-23 18:25:01
+ended=2026-12-23 18:32:42
+queue_lines=395
+ok=8
+fail=2
+skipped=13
 no_spec=0
 dm_hits=0
-total_done=433
+total_done=441
 error=
 --- dm_check ---
 (none)
 --- item_results (latest 40) ---
-[OK] insta 베아르시 - 크리스마스 커피쿠폰 팔로워 이벤 | https://www.instagram.com/p/DhJ-igWRD1u/ | req=follow,like,comment | follow=ok(profile_tap(179,880)) like=ok(tap(60,1510)) comment=ok(posted(모두 따뜻하고 행복한 크리스마스 되세))
-[OK] insta 바이너랩 - 모발·손톱 고민 댓글 이벤트 | https://www.instagram.com/p/Dgbh9gCH_5y/ | req=follow,comment | follow=ok(profile_tap(179,907)) comment=ok(posted(바이너랩 ♥️ 요즘 머릿결이 푸석해서))
-[OK] insta 맘스터치 - 무한도전 관상 댓글 이벤트 | https://www.instagram.com/p/DhPoJ-LP0tk/ | req=follow,like,comment | follow=ok(profile_tap(179,716)) like=ok(tap(60,1777)) comment=ok(posted(무한도전 관상 특집에서 '관상가 양반))
-[OK] insta 스파오 - 2026 리와인드 연말 댓글 이벤 | https://www.instagram.com/p/DhP4kLch1jN/ | req=comment | comment=ok(posted(L 사이즈요! 올해 스파오 푸퍼 입고))
-[OK] insta 마왕족발 - 마왕 밸런스게임 댓글 이벤트 | https://www.instagram.com/p/Dg_rXAFD-Yu/ | req=follow,comment | follow=ok(profile_tap(257,817)) comment=ok(posted(마왕! 족발+당면 걱정 없는 사장님이))
-[OK] insta 맑은물에 - 크리스마스 테이블 메뉴 댓글 이 | https://www.instagram.com/p/DhEsEv9m2UX/ | req=follow,comment | follow=ok(profile_tap(179,716)) comment=ok(posted(3번 굵은 면두부로 만든 크림파스타))
-[OK] insta 지쿠 - 2026 연말결산 댓글 이벤트 | https://www.instagram.com/p/DhMOK5fE1R5/ | req=follow,like,comment | follow=ok(profile_tap(257,852)) like=ok(tap(60,1917)) comment=ok(posted(올해 지쿠 타고 친구와 떡볶이 먹으러))
-[OK] insta 빨간펜 - 또롱이 크리스마스 깜짝 선물 이벤 | https://www.instagram.com/p/DhO5wcVEaY-/ | req=follow,comment | follow=ok(profile_tap(179,929)) comment=ok(posted(빨간펜과 함께해서 올 한 해 아이 공))
-[OK] insta 한림대학교의료원 - 2027 건강습관 빙고  | https://www.instagram.com/p/DhFKxzuifkK/ | req=follow,comment | follow=ok(profile_tap(179,706)) comment=ok(posted(123, 2027년에는 물 많이 마시))
-[OK] insta 해태제과 - 고향만두 와샤오롱 댓글 이벤트 | https://www.instagram.com/p/DhPmVlzs0xx/ | req=comment | comment=ok(posted(퇴근길에 편의점에서 와샤오롱 사 먹으))
+[OK] insta 롯데월드 어드벤처 부산 - 숨은 쿠키 찾기  | https://www.instagram.com/p/DhPoJIQpjuw/ | req=follow,comment | follow=ok(profile_tap(281,815)) comment=ok(posted(쿠키는 3명이에요!))
+[OK] insta 목우촌 멍수무강 - 2026 마지막 깜짝 댓 | https://www.instagram.com/p/DhO7MmNzcnL/ | req=follow,comment | follow=ok(profile_tap(257,891)) comment=ok(posted(올해도 곁에 있어 줘서 고마워. 내년))
+[OK] insta 크래커 출판사 - 빵도둑 다음 이야기 댓글  | https://www.instagram.com/p/DhNbb-AkieM/ | req=comment | comment=ok(posted(빵도둑이 한국에 와서 붕어빵을 만났으))
+[OK] insta 요거트월드 - 생딸기 티라미수 취향 댓글 이 | https://www.instagram.com/p/DhPirXKSN5O/ | req=comment | comment=ok(posted(생딸기 티라미수월드요! 피스타치오 아))
+[OK] insta TILTA×AVX - 새해 팔로우 이벤트 | https://www.instagram.com/p/DhPB-CqAMuW/ | req=follow,comment | follow=ok(profile_tap(257,889)) comment=ok(posted(2027년에도 하고 싶은 건 다 해보))
+[OK] insta 유베리 - 팔로워 300명 감사 선물 이벤트 | https://www.instagram.com/p/DhAuzKsz8A2/ | req=follow,like,comment | follow=ok(profile_tap(257,752)) like=ok(tap(60,1773)) comment=ok(posted(🎀))
+[OK] insta Cheese from the USA - CH | https://www.instagram.com/p/DhFVPhOswyp/ | req=follow,like,comment | follow=ok(profile_tap(257,721)) like=ok(tap(60,1777)) comment=ok(posted(고소한 체다 치즈를 크림치즈와 함께 ))
+[OK] insta S&B - 해산물 파스타 꿀조합 댓글 이벤트 | https://www.instagram.com/p/DhAH9AFR8om/ | req=follow,like,comment | follow=ok(profile_tap(257,816)) like=ok(tap(60,1827)) comment=ok(posted(A. 고소하고 매콤한 오카즈라유파요!))
+[PARTIAL/MISS] insta 두호코퍼레이션 - 팔로워 7,000명 감사  | https://www.instagram.com/p/DhNRWhzE5HU/ | req=follow,comment | follow=miss(follow_btn_not_found_on_profile(pn=70)) comment=miss(comment_input_not_found(cn=101))
+[PARTIAL/MISS] threads 에브리데이즈 - 곤약젤리 연말 선물 이벤트 | https://www.threads.com/@everydaze_korea/post/DhOvmgijPO9 | req=follow,like,comment | follow=miss(follow_not_found(n=85)) like=miss(like_not_found(n=85)) comment=miss(post_btn_not_found(pn=100))
 --- log_tail (latest 30) ---
+[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
+[2026-12-23 18:28:29] [OK] insta TILTA×AVX - 새해 팔로우 이벤트 | https://www.instagram.com/p/DhPB-CqAMuW/ | req=follow,comment | follow=ok(profile_tap(257,889)) comment=ok(posted(2027년에도 하고 싶은 건 다 해보))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhEsEv9m2UX/
+[bot] open https://www.instagram.com/p/DhAuzKsz8A2/
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-23 14:29:31] [OK] insta 맑은물에 - 크리스마스 테이블 메뉴 댓글 이 | https://www.instagram.com/p/DhEsEv9m2UX/ | req=follow,comment | follow=ok(profile_tap(179,716)) comment=ok(posted(3번 굵은 면두부로 만든 크림파스타))
+[2026-12-23 18:29:21] [OK] insta 유베리 - 팔로워 300명 감사 선물 이벤트 | https://www.instagram.com/p/DhAuzKsz8A2/ | req=follow,like,comment | follow=ok(profile_tap(257,752)) like=ok(tap(60,1773)) comment=ok(posted(🎀))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhMOK5fE1R5/
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(542, 2225)
-[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-23 14:30:21] [OK] insta 지쿠 - 2026 연말결산 댓글 이벤트 | https://www.instagram.com/p/DhMOK5fE1R5/ | req=follow,like,comment | follow=ok(profile_tap(257,852)) like=ok(tap(60,1917)) comment=ok(posted(올해 지쿠 타고 친구와 떡볶이 먹으러))
-[bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhO5wcVEaY-/
+[bot] open https://www.instagram.com/p/DhFVPhOswyp/
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-23 14:31:09] [OK] insta 빨간펜 - 또롱이 크리스마스 깜짝 선물 이벤 | https://www.instagram.com/p/DhO5wcVEaY-/ | req=follow,comment | follow=ok(profile_tap(179,929)) comment=ok(posted(빨간펜과 함께해서 올 한 해 아이 공))
+[2026-12-23 18:30:11] [OK] insta Cheese from the USA - CH | https://www.instagram.com/p/DhFVPhOswyp/ | req=follow,like,comment | follow=ok(profile_tap(257,721)) like=ok(tap(60,1777)) comment=ok(posted(고소한 체다 치즈를 크림치즈와 함께 ))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhFKxzuifkK/
+[bot] open https://www.instagram.com/p/DhAH9AFR8om/
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-23 14:31:57] [OK] insta 한림대학교의료원 - 2027 건강습관 빙고  | https://www.instagram.com/p/DhFKxzuifkK/ | req=follow,comment | follow=ok(profile_tap(179,706)) comment=ok(posted(123, 2027년에는 물 많이 마시))
+[2026-12-23 18:30:59] [OK] insta S&B - 해산물 파스타 꿀조합 댓글 이벤트 | https://www.instagram.com/p/DhAH9AFR8om/ | req=follow,like,comment | follow=ok(profile_tap(257,816)) like=ok(tap(60,1827)) comment=ok(posted(A. 고소하고 매콤한 오카즈라유파요!))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhPmVlzs0xx/
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
+[bot] open https://www.instagram.com/p/DhNRWhzE5HU/
+[bot] comment_box_miss cn=101 hints=[':profile_header_post_count_front_familiar::41게시물', 'TextView:profile_header_familiar_post_count_value:41:', 'TextView:profile_header_familiar_post_count_label:게시물:']
+[2026-12-23 18:31:49] [PARTIAL/MISS] insta 두호코퍼레이션 - 팔로워 7,000명 감사  | https://www.instagram.com/p/DhNRWhzE5HU/ | req=follow,comment | follow=miss(follow_btn_not_found_on_profile(pn=70)) comment=miss(comment_input_not_found(cn=101))
+[bot] awake pwr=
+[bot] open https://www.threads.com/@everydaze_korea/post/DhOvmgijPO9
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-23 14:32:31] [OK] insta 해태제과 - 고향만두 와샤오롱 댓글 이벤트 | https://www.instagram.com/p/DhPmVlzs0xx/ | req=comment | comment=ok(posted(퇴근길에 편의점에서 와샤오롱 사 먹으))
-[2026-12-23 14:32:41] checking dm inbox for win keywords...
+[2026-12-23 18:32:21] [PARTIAL/MISS] threads 에브리데이즈 - 곤약젤리 연말 선물 이벤트 | https://www.threads.com/@everydaze_korea/post/DhOvmgijPO9 | req=follow,like,comment | follow=miss(follow_not_found(n=85)) like=miss(like_not_found(n=85)) comment=miss(post_btn_not_found(pn=100))
+[2026-12-23 18:32:32] checking dm inbox for win keywords...
 [bot] awake pwr=
 [bot] open https://www.instagram.com/direct/inbox/
-[2026-12-23 14:32:51] dm_hits=0
-[2026-12-23 14:32:51] end ok=10 fail=0 skip=0 no_spec=0 dm_hits=0 total_done=433
+[2026-12-23 18:32:42] dm_hits=0
+[2026-12-23 18:32:42] end ok=8 fail=2 skip=13 no_spec=0 dm_hits=0 total_done=441
