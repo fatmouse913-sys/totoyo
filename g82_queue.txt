@@ -1,6 +1,15 @@
 # G82 Termux 앱전용 이벤트 큐 (개인정보 없음, 공개 이벤트 링크만)
 # 형식: insta|URL|마감|제목|actions|comment_text  또는  naver|URL|마감|제목||
-# 최종 갱신: 2026-12-23 14:25 (오후 신규 10건 상단 반영)
+# 최종 갱신: 2026-12-23 18:00 (저녁 신규 9건 상단 반영)
+insta|https://www.instagram.com/p/DhPoJIQpjuw/|12/27|롯데월드 어드벤처 부산 - 숨은 쿠키 찾기 댓글 이벤트|follow,comment|쿠키는 3명이에요!
+insta|https://www.instagram.com/p/DhO7MmNzcnL/|12/27|목우촌 멍수무강 - 2026 마지막 깜짝 댓글 이벤트|follow,comment|올해도 곁에 있어 줘서 고마워. 내년에도 우리 많이 놀러 다니자!
+insta|https://www.instagram.com/p/DhNbb-AkieM/|12/27|크래커 출판사 - 빵도둑 다음 이야기 댓글 이벤트|comment|빵도둑이 한국에 와서 붕어빵을 만났으면 좋겠어요!
+insta|https://www.instagram.com/p/DhPirXKSN5O/|12/28|요거트월드 - 생딸기 티라미수 취향 댓글 이벤트|comment|생딸기 티라미수월드요! 피스타치오 아이스크림과 생딸기 조합이 제일 궁금해요.
+insta|https://www.instagram.com/p/DhPB-CqAMuW/|12/31|TILTA×AVX - 새해 팔로우 이벤트|follow,comment|2027년에도 하고 싶은 건 다 해보고 더 웃는 한 해가 되자!
+insta|https://www.instagram.com/p/DhAuzKsz8A2/|12/31|유베리 - 팔로워 300명 감사 선물 이벤트|follow,like,comment|🎀
+insta|https://www.instagram.com/p/DhFVPhOswyp/|12/31|Cheese from the USA - CHEESE TREE 연말 댓글 이벤트|follow,like,comment|고소한 체다 치즈를 크림치즈와 함께 먹어보고 싶어요!
+insta|https://www.instagram.com/p/DhAH9AFR8om/|1/3|S&B - 해산물 파스타 꿀조합 댓글 이벤트|follow,like,comment|A. 고소하고 매콤한 오카즈라유파요! 해산물 파스타에 매콤한 풍미가 더해져 더 맛있을 것 같아요.
+insta|https://www.instagram.com/p/DhNRWhzE5HU/|1/7|두호코퍼레이션 - 팔로워 7,000명 감사 앵콜 이벤트|follow,comment|두픽 콘텐츠가 제일 재미있었어요! 앞으로도 좋은 콘텐츠 기대할게요.
 insta|https://www.instagram.com/p/DhJ-igWRD1u/|12/24|베아르시 - 크리스마스 커피쿠폰 팔로워 이벤트|follow,like,comment|모두 따뜻하고 행복한 크리스마스 되세요🫶
 insta|https://www.instagram.com/p/Dgbh9gCH_5y/|12/28|바이너랩 - 모발·손톱 고민 댓글 이벤트|follow,comment|바이너랩 ♥️ 요즘 머릿결이 푸석해서 모발 고민이 많아요!
 insta|https://www.instagram.com/p/DhPoJ-LP0tk/|12/28|맘스터치 - 무한도전 관상 댓글 이벤트|follow,like,comment|무한도전 관상 특집에서 '관상가 양반' 대사가 제일 기억나요!
