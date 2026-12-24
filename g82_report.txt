@@ -1,54 +1,55 @@
-started=2026-12-24 09:25:01
-ended=2026-12-24 09:32:07
-queue_lines=366
-ok=9
-fail=1
+started=2026-12-24 14:25:00
+ended=2026-12-24 14:32:49
+queue_lines=376
+ok=10
+fail=0
 skipped=0
 no_spec=0
-dm_hits=0
-total_done=450
+dm_hits=2
+total_done=460
 error=
 --- dm_check ---
-(none)
+unistudy_kor 유니스터디가 준비한 특별한 선물! 🎉  12월에도 어김없이 꽝 없는 100% 당첨 기회!… 더 보기
+유니스터디가 준비한 특별한 선물! 🎉  12월에도 어김없이 꽝 없는 100% 당첨 기회!
 --- item_results (latest 40) ---
-[PARTIAL/MISS] insta 아카이브피 - 외모지상주의 크리스마스 최애  | https://www.instagram.com/p/DhSXAKZTjdL/ | req=comment | comment=miss(comment_btn_not_found(n=113))
-[OK] insta 포항 MICE - 산타 퐝이 크리스마스 선물 | https://www.instagram.com/p/DhSJje2SrzO/ | req=comment | comment=ok(posted(2027년 포항국제전시컨벤션센터 포엑))
-[OK] insta 기상청 - 내일도 지구 맑음 서른여섯번째 퀴 | https://www.instagram.com/p/DhSQYdygbxJ/ | req=comment | comment=ok(posted(① 이상기후))
-[OK] insta 한샘 - 우리 아이 잠자리 필수템 댓글 이벤 | https://www.instagram.com/p/DhSSVMEGA0G/ | req=follow,comment | follow=ok(profile_tap(179,893)) comment=ok(posted(포근한 침구와 아이가 애착하는 인형이))
-[OK] insta KLPGA - 2026 최고의 한 장면 애장 | https://www.instagram.com/p/DhPrm9XmoOh/ | req=follow,comment | follow=ok(profile_tap(179,933)) comment=ok(posted(2026년 KLPGA에서 선수들의 멋))
-[OK] insta 아누아 - 수지 산타 소원 댓글 이벤트 | https://www.instagram.com/p/DhSUCRCEdve/ | req=follow,like,comment | follow=ok(profile_tap(179,898)) like=ok(tap(60,1917)) comment=ok(posted(가족 모두 건강하고 행복한 한 해를 ))
-[OK] insta 관악구청 - 관악산에 새해 소원 댓글 이벤트 | https://www.instagram.com/p/DhRdBSvEo71/ | req=follow,comment | follow=ok(profile_tap(257,710)) comment=ok(posted(2027년에는 가족 모두 건강하고 행))
-[OK] insta 강원랜드 KLACC - 크리스마스 여가 계획 | https://www.instagram.com/p/DhMySS_k6Bz/ | req=follow,like,comment | follow=ok(profile_tap(257,761)) like=ok(tap(60,1827)) comment=ok(posted(가족과 맛있는 요리 만들고 좋아하는 ))
-[OK] insta 차앤박피부과 - 2027 새해 꿈꾸는 피부  | https://www.instagram.com/p/DhMPoUHusQT/ | req=follow,comment | follow=ok(profile_tap(257,671)) comment=ok(posted(5. 쌩얼에도 광채 폭발, 6. 피부))
-[OK] insta 그레이바스 - 크리스마스 욕실 신상 제품 번 | https://www.instagram.com/p/DhPLRy6mFAB/ | req=like,comment | like=ok(tap(60,1827)) comment=ok(posted(3))
+[OK] insta 씨스터앤 - 산타 크리스마스 댓글 이벤트 | https://www.instagram.com/p/DhSQGe6yjQB/ | req=follow,like,comment | follow=skip(already_following_profile) like=ok(tap(60,1777)) comment=ok(posted(가족 모두 건강하게 지내는 크리스마스))
+[OK] insta 네추럴라이즈 키즈 - 프리미엄 스마트 꾸미  | https://www.instagram.com/p/DhPd4hdCYkG/ | req=follow,like,comment | follow=ok(profile_tap(257,936)) like=ok(tap(60,1827)) comment=ok(posted(ALA))
+[OK] insta IBK기업은행 - 크리스마스 소원 댓글 이벤 | https://www.instagram.com/p/DhUIh2KsaP5/ | req=follow,comment | follow=skip(already_following_profile) comment=ok(posted(산타 할아버지, 가족 모두 건강하고 ))
+[OK] insta 웅진식품 티즐 - 크리스마스 기대평 이벤트 | https://www.instagram.com/p/DhUFGlmDn0H/ | req=comment | comment=ok(posted(티즐 제로 블렌딩티와 함께 향긋하고 ))
+[OK] insta 굿나이트 - 야간 근무 일지 댓글 이벤트 | https://www.instagram.com/p/DhO0ey1PaE_/ | req=follow,like,comment | follow=ok(profile_tap(179,772)) like=ok(tap(60,1777)) comment=ok(posted(1))
+[OK] insta 온비비 x 얼라이브랩 - 센텔라 드레싱 파우 | https://www.instagram.com/p/DhPrkvmI_iT/ | req=follow,like,comment | follow=ok(profile_tap(257,811)) like=ok(tap(60,1827)) comment=ok(posted(산뜻하게 발리면서 촉촉하게 진정 케어))
+[OK] insta KT - 모두의 AI 이음큐브 댓글 이벤트 | https://www.instagram.com/p/DhSNmLOChAG/ | req=follow,like,comment | follow=ok(profile_tap(257,569)) like=ok(tap(60,1035)) comment=ok(posted(가족과 함께 거실에서 AI 이음큐브로))
+[OK] insta 오스트리아관광청 - 12월 크리스마스 비스킷 | https://www.instagram.com/p/DhSNAGstG-a/ | req=follow,comment | follow=ok(profile_tap(179,715)) comment=ok(posted(② 바닐레킵페를))
+[OK] insta 애차기들 - 크리스마스 소원 댓글 이벤트 | https://www.instagram.com/p/DhSA-KPyh28/ | req=follow,like,comment | follow=ok(profile_tap(257,817)) like=ok(tap(60,1777)) comment=ok(posted(가족 모두 건강하고 따뜻한 연말 보내))
+[OK] insta 세븐일레븐 - 크리스마스 치킨 만쿠만구 댓글 | https://www.instagram.com/p/Dg8wu3Ut5qK/ | req=follow,comment | follow=ok(profile_tap(257,966)) comment=ok(posted(만쿠만구))
 --- log_tail (latest 30) ---
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhSUCRCEdve/
+[bot] open https://www.instagram.com/p/DhPrkvmI_iT/
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
+[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
+[2026-12-24 14:29:27] [OK] insta 온비비 x 얼라이브랩 - 센텔라 드레싱 파우 | https://www.instagram.com/p/DhPrkvmI_iT/ | req=follow,like,comment | follow=ok(profile_tap(257,811)) like=ok(tap(60,1827)) comment=ok(posted(산뜻하게 발리면서 촉촉하게 진정 케어))
+[bot] awake pwr=
+[bot] open https://www.instagram.com/p/DhSNmLOChAG/
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(542, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-24 09:28:46] [OK] insta 아누아 - 수지 산타 소원 댓글 이벤트 | https://www.instagram.com/p/DhSUCRCEdve/ | req=follow,like,comment | follow=ok(profile_tap(179,898)) like=ok(tap(60,1917)) comment=ok(posted(가족 모두 건강하고 행복한 한 해를 ))
+[2026-12-24 14:30:13] [OK] insta KT - 모두의 AI 이음큐브 댓글 이벤트 | https://www.instagram.com/p/DhSNmLOChAG/ | req=follow,like,comment | follow=ok(profile_tap(257,569)) like=ok(tap(60,1035)) comment=ok(posted(가족과 함께 거실에서 AI 이음큐브로))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhRdBSvEo71/
+[bot] open https://www.instagram.com/p/DhSNAGstG-a/
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-24 09:29:31] [OK] insta 관악구청 - 관악산에 새해 소원 댓글 이벤트 | https://www.instagram.com/p/DhRdBSvEo71/ | req=follow,comment | follow=ok(profile_tap(257,710)) comment=ok(posted(2027년에는 가족 모두 건강하고 행))
+[2026-12-24 14:30:57] [OK] insta 오스트리아관광청 - 12월 크리스마스 비스킷 | https://www.instagram.com/p/DhSNAGstG-a/ | req=follow,comment | follow=ok(profile_tap(179,715)) comment=ok(posted(② 바닐레킵페를))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhMySS_k6Bz/
+[bot] open https://www.instagram.com/p/DhSA-KPyh28/
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-24 09:30:21] [OK] insta 강원랜드 KLACC - 크리스마스 여가 계획 | https://www.instagram.com/p/DhMySS_k6Bz/ | req=follow,like,comment | follow=ok(profile_tap(257,761)) like=ok(tap(60,1827)) comment=ok(posted(가족과 맛있는 요리 만들고 좋아하는 ))
+[2026-12-24 14:31:46] [OK] insta 애차기들 - 크리스마스 소원 댓글 이벤트 | https://www.instagram.com/p/DhSA-KPyh28/ | req=follow,like,comment | follow=ok(profile_tap(257,817)) like=ok(tap(60,1777)) comment=ok(posted(가족 모두 건강하고 따뜻한 연말 보내))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhMPoUHusQT/
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
-[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-24 09:31:10] [OK] insta 차앤박피부과 - 2027 새해 꿈꾸는 피부  | https://www.instagram.com/p/DhMPoUHusQT/ | req=follow,comment | follow=ok(profile_tap(257,671)) comment=ok(posted(5. 쌩얼에도 광채 폭발, 6. 피부))
-[bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhPLRy6mFAB/
+[bot] open https://www.instagram.com/p/Dg8wu3Ut5qK/
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(542, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-24 09:31:48] [OK] insta 그레이바스 - 크리스마스 욕실 신상 제품 번 | https://www.instagram.com/p/DhPLRy6mFAB/ | req=like,comment | like=ok(tap(60,1827)) comment=ok(posted(3))
-[2026-12-24 09:31:57] checking dm inbox for win keywords...
+[2026-12-24 14:32:31] [OK] insta 세븐일레븐 - 크리스마스 치킨 만쿠만구 댓글 | https://www.instagram.com/p/Dg8wu3Ut5qK/ | req=follow,comment | follow=ok(profile_tap(257,966)) comment=ok(posted(만쿠만구))
+[2026-12-24 14:32:39] checking dm inbox for win keywords...
 [bot] awake pwr=
 [bot] open https://www.instagram.com/direct/inbox/
-[2026-12-24 09:32:07] dm_hits=0
-[2026-12-24 09:32:07] end ok=9 fail=1 skip=0 no_spec=0 dm_hits=0 total_done=450
+[2026-12-24 14:32:49] dm_hits=2
+[2026-12-24 14:32:49] end ok=10 fail=0 skip=0 no_spec=0 dm_hits=2 total_done=460
