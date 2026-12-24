@@ -1,6 +1,15 @@
 # G82 Termux 앱전용 이벤트 큐 (개인정보 없음, 공개 이벤트 링크만)
 # 형식: insta|URL|마감|제목|actions|comment_text  또는  naver|URL|마감|제목||
-# 최종 갱신: 2026-12-24 14:00 (오후 신규 10건 상단 반영)
+# 최종 갱신: 2026-12-24 18:00 (저녁 신규 9건 상단 반영)
+insta|https://www.instagram.com/p/DhE5-PzE6_e/|12/25|브리타 - 나만의 반신욕 루틴 댓글 이벤트|follow,like,comment|좋아하는 음악 들으며 반신욕하고 나서 브리타 물 한 잔 마시며 힐링해요!
+insta|https://www.instagram.com/p/Dg_9ry9D6Tc/|12/25|잉글리쉬플러스 - 수다방 크리스마스 댓글 이벤트|follow,like,comment|이불 속에서 아이와 크리스마스 그림책 읽고 싶어요!
+insta|https://www.instagram.com/p/Dg_lm6rh_xV/|12/25|천년동안 - 연말 수분 습관 점수 댓글 이벤트|follow,like,comment|외출할 때마다 물을 챙겼어요! 저의 수분 점수는 80점입니다!
+insta|https://www.instagram.com/p/Dg_evj6mdlv/|12/25|비노파라다이스 - 홀리데이 와인 댓글 이벤트|follow,comment|❤️
+insta|https://www.instagram.com/p/DhCFbQLD9b_/|12/25|비상교육 온리원 레슨 - 공부 고민 댓글 이벤트|follow,comment|② 배운 내용을 금방 잊어버려요
+insta|https://www.instagram.com/p/DhPrqbNnzk6/|12/28|비그룸 - 크리스마스 외출 준비 댓글 이벤트|comment|면도 후 붉은기와 피부 보습이 제일 신경 쓰여요!
+insta|https://www.instagram.com/p/DhRkFzOMVfR/|12/28|디어오늘 - 크리스마스 선물 이벤트|follow,comment|메리 크리스마스! 따뜻하고 행복한 연말 보내세요
+insta|https://www.instagram.com/p/DhFXQs-xgu0/|12/29|맘스터치 - 연말 파티 메뉴 댓글 이벤트|follow,like,comment|스모키스매쉬버거
+insta|https://www.instagram.com/p/DhSBlFBB2l0/|12/29|지도표 성경김 - MERRY CRISPYMAS 크리스마스 이벤트|follow,comment|지도표 성경김 재래 식탁김에 크림치즈와 아보카도를 올려 먹고 싶어요!
 insta|https://www.instagram.com/p/DhSQGe6yjQB/|12/25|씨스터앤 - 산타 크리스마스 댓글 이벤트|follow,like,comment|가족 모두 건강하게 지내는 크리스마스가 최고의 선물이에요!
 insta|https://www.instagram.com/p/DhPd4hdCYkG/|12/27|네추럴라이즈 키즈 - 프리미엄 스마트 꾸미 퀴즈|follow,like,comment|ALA
 insta|https://www.instagram.com/p/DhUIh2KsaP5/|12/28|IBK기업은행 - 크리스마스 소원 댓글 이벤트|follow,comment|산타 할아버지, 가족 모두 건강하고 행복한 크리스마스 보내게 해주세요!
