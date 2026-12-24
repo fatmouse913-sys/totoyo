@@ -1,54 +1,54 @@
-started=2026-12-23 18:25:01
-ended=2026-12-23 18:32:42
-queue_lines=395
-ok=8
-fail=2
-skipped=13
+started=2026-12-24 09:25:01
+ended=2026-12-24 09:32:07
+queue_lines=366
+ok=9
+fail=1
+skipped=0
 no_spec=0
 dm_hits=0
-total_done=441
+total_done=450
 error=
 --- dm_check ---
 (none)
 --- item_results (latest 40) ---
-[OK] insta 롯데월드 어드벤처 부산 - 숨은 쿠키 찾기  | https://www.instagram.com/p/DhPoJIQpjuw/ | req=follow,comment | follow=ok(profile_tap(281,815)) comment=ok(posted(쿠키는 3명이에요!))
-[OK] insta 목우촌 멍수무강 - 2026 마지막 깜짝 댓 | https://www.instagram.com/p/DhO7MmNzcnL/ | req=follow,comment | follow=ok(profile_tap(257,891)) comment=ok(posted(올해도 곁에 있어 줘서 고마워. 내년))
-[OK] insta 크래커 출판사 - 빵도둑 다음 이야기 댓글  | https://www.instagram.com/p/DhNbb-AkieM/ | req=comment | comment=ok(posted(빵도둑이 한국에 와서 붕어빵을 만났으))
-[OK] insta 요거트월드 - 생딸기 티라미수 취향 댓글 이 | https://www.instagram.com/p/DhPirXKSN5O/ | req=comment | comment=ok(posted(생딸기 티라미수월드요! 피스타치오 아))
-[OK] insta TILTA×AVX - 새해 팔로우 이벤트 | https://www.instagram.com/p/DhPB-CqAMuW/ | req=follow,comment | follow=ok(profile_tap(257,889)) comment=ok(posted(2027년에도 하고 싶은 건 다 해보))
-[OK] insta 유베리 - 팔로워 300명 감사 선물 이벤트 | https://www.instagram.com/p/DhAuzKsz8A2/ | req=follow,like,comment | follow=ok(profile_tap(257,752)) like=ok(tap(60,1773)) comment=ok(posted(🎀))
-[OK] insta Cheese from the USA - CH | https://www.instagram.com/p/DhFVPhOswyp/ | req=follow,like,comment | follow=ok(profile_tap(257,721)) like=ok(tap(60,1777)) comment=ok(posted(고소한 체다 치즈를 크림치즈와 함께 ))
-[OK] insta S&B - 해산물 파스타 꿀조합 댓글 이벤트 | https://www.instagram.com/p/DhAH9AFR8om/ | req=follow,like,comment | follow=ok(profile_tap(257,816)) like=ok(tap(60,1827)) comment=ok(posted(A. 고소하고 매콤한 오카즈라유파요!))
-[PARTIAL/MISS] insta 두호코퍼레이션 - 팔로워 7,000명 감사  | https://www.instagram.com/p/DhNRWhzE5HU/ | req=follow,comment | follow=miss(follow_btn_not_found_on_profile(pn=70)) comment=miss(comment_input_not_found(cn=101))
-[PARTIAL/MISS] threads 에브리데이즈 - 곤약젤리 연말 선물 이벤트 | https://www.threads.com/@everydaze_korea/post/DhOvmgijPO9 | req=follow,like,comment | follow=miss(follow_not_found(n=85)) like=miss(like_not_found(n=85)) comment=miss(post_btn_not_found(pn=100))
+[PARTIAL/MISS] insta 아카이브피 - 외모지상주의 크리스마스 최애  | https://www.instagram.com/p/DhSXAKZTjdL/ | req=comment | comment=miss(comment_btn_not_found(n=113))
+[OK] insta 포항 MICE - 산타 퐝이 크리스마스 선물 | https://www.instagram.com/p/DhSJje2SrzO/ | req=comment | comment=ok(posted(2027년 포항국제전시컨벤션센터 포엑))
+[OK] insta 기상청 - 내일도 지구 맑음 서른여섯번째 퀴 | https://www.instagram.com/p/DhSQYdygbxJ/ | req=comment | comment=ok(posted(① 이상기후))
+[OK] insta 한샘 - 우리 아이 잠자리 필수템 댓글 이벤 | https://www.instagram.com/p/DhSSVMEGA0G/ | req=follow,comment | follow=ok(profile_tap(179,893)) comment=ok(posted(포근한 침구와 아이가 애착하는 인형이))
+[OK] insta KLPGA - 2026 최고의 한 장면 애장 | https://www.instagram.com/p/DhPrm9XmoOh/ | req=follow,comment | follow=ok(profile_tap(179,933)) comment=ok(posted(2026년 KLPGA에서 선수들의 멋))
+[OK] insta 아누아 - 수지 산타 소원 댓글 이벤트 | https://www.instagram.com/p/DhSUCRCEdve/ | req=follow,like,comment | follow=ok(profile_tap(179,898)) like=ok(tap(60,1917)) comment=ok(posted(가족 모두 건강하고 행복한 한 해를 ))
+[OK] insta 관악구청 - 관악산에 새해 소원 댓글 이벤트 | https://www.instagram.com/p/DhRdBSvEo71/ | req=follow,comment | follow=ok(profile_tap(257,710)) comment=ok(posted(2027년에는 가족 모두 건강하고 행))
+[OK] insta 강원랜드 KLACC - 크리스마스 여가 계획 | https://www.instagram.com/p/DhMySS_k6Bz/ | req=follow,like,comment | follow=ok(profile_tap(257,761)) like=ok(tap(60,1827)) comment=ok(posted(가족과 맛있는 요리 만들고 좋아하는 ))
+[OK] insta 차앤박피부과 - 2027 새해 꿈꾸는 피부  | https://www.instagram.com/p/DhMPoUHusQT/ | req=follow,comment | follow=ok(profile_tap(257,671)) comment=ok(posted(5. 쌩얼에도 광채 폭발, 6. 피부))
+[OK] insta 그레이바스 - 크리스마스 욕실 신상 제품 번 | https://www.instagram.com/p/DhPLRy6mFAB/ | req=like,comment | like=ok(tap(60,1827)) comment=ok(posted(3))
 --- log_tail (latest 30) ---
-[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-23 18:28:29] [OK] insta TILTA×AVX - 새해 팔로우 이벤트 | https://www.instagram.com/p/DhPB-CqAMuW/ | req=follow,comment | follow=ok(profile_tap(257,889)) comment=ok(posted(2027년에도 하고 싶은 건 다 해보))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhAuzKsz8A2/
+[bot] open https://www.instagram.com/p/DhSUCRCEdve/
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(542, 2225)
+[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
+[2026-12-24 09:28:46] [OK] insta 아누아 - 수지 산타 소원 댓글 이벤트 | https://www.instagram.com/p/DhSUCRCEdve/ | req=follow,like,comment | follow=ok(profile_tap(179,898)) like=ok(tap(60,1917)) comment=ok(posted(가족 모두 건강하고 행복한 한 해를 ))
+[bot] awake pwr=
+[bot] open https://www.instagram.com/p/DhRdBSvEo71/
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-23 18:29:21] [OK] insta 유베리 - 팔로워 300명 감사 선물 이벤트 | https://www.instagram.com/p/DhAuzKsz8A2/ | req=follow,like,comment | follow=ok(profile_tap(257,752)) like=ok(tap(60,1773)) comment=ok(posted(🎀))
+[2026-12-24 09:29:31] [OK] insta 관악구청 - 관악산에 새해 소원 댓글 이벤트 | https://www.instagram.com/p/DhRdBSvEo71/ | req=follow,comment | follow=ok(profile_tap(257,710)) comment=ok(posted(2027년에는 가족 모두 건강하고 행))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhFVPhOswyp/
+[bot] open https://www.instagram.com/p/DhMySS_k6Bz/
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-23 18:30:11] [OK] insta Cheese from the USA - CH | https://www.instagram.com/p/DhFVPhOswyp/ | req=follow,like,comment | follow=ok(profile_tap(257,721)) like=ok(tap(60,1777)) comment=ok(posted(고소한 체다 치즈를 크림치즈와 함께 ))
+[2026-12-24 09:30:21] [OK] insta 강원랜드 KLACC - 크리스마스 여가 계획 | https://www.instagram.com/p/DhMySS_k6Bz/ | req=follow,like,comment | follow=ok(profile_tap(257,761)) like=ok(tap(60,1827)) comment=ok(posted(가족과 맛있는 요리 만들고 좋아하는 ))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhAH9AFR8om/
+[bot] open https://www.instagram.com/p/DhMPoUHusQT/
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-23 18:30:59] [OK] insta S&B - 해산물 파스타 꿀조합 댓글 이벤트 | https://www.instagram.com/p/DhAH9AFR8om/ | req=follow,like,comment | follow=ok(profile_tap(257,816)) like=ok(tap(60,1827)) comment=ok(posted(A. 고소하고 매콤한 오카즈라유파요!))
+[2026-12-24 09:31:10] [OK] insta 차앤박피부과 - 2027 새해 꿈꾸는 피부  | https://www.instagram.com/p/DhMPoUHusQT/ | req=follow,comment | follow=ok(profile_tap(257,671)) comment=ok(posted(5. 쌩얼에도 광채 폭발, 6. 피부))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhNRWhzE5HU/
-[bot] comment_box_miss cn=101 hints=[':profile_header_post_count_front_familiar::41게시물', 'TextView:profile_header_familiar_post_count_value:41:', 'TextView:profile_header_familiar_post_count_label:게시물:']
-[2026-12-23 18:31:49] [PARTIAL/MISS] insta 두호코퍼레이션 - 팔로워 7,000명 감사  | https://www.instagram.com/p/DhNRWhzE5HU/ | req=follow,comment | follow=miss(follow_btn_not_found_on_profile(pn=70)) comment=miss(comment_input_not_found(cn=101))
-[bot] awake pwr=
-[bot] open https://www.threads.com/@everydaze_korea/post/DhOvmgijPO9
+[bot] open https://www.instagram.com/p/DhPLRy6mFAB/
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(542, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-23 18:32:21] [PARTIAL/MISS] threads 에브리데이즈 - 곤약젤리 연말 선물 이벤트 | https://www.threads.com/@everydaze_korea/post/DhOvmgijPO9 | req=follow,like,comment | follow=miss(follow_not_found(n=85)) like=miss(like_not_found(n=85)) comment=miss(post_btn_not_found(pn=100))
-[2026-12-23 18:32:32] checking dm inbox for win keywords...
+[2026-12-24 09:31:48] [OK] insta 그레이바스 - 크리스마스 욕실 신상 제품 번 | https://www.instagram.com/p/DhPLRy6mFAB/ | req=like,comment | like=ok(tap(60,1827)) comment=ok(posted(3))
+[2026-12-24 09:31:57] checking dm inbox for win keywords...
 [bot] awake pwr=
 [bot] open https://www.instagram.com/direct/inbox/
-[2026-12-23 18:32:42] dm_hits=0
-[2026-12-23 18:32:42] end ok=8 fail=2 skip=13 no_spec=0 dm_hits=0 total_done=441
+[2026-12-24 09:32:07] dm_hits=0
+[2026-12-24 09:32:07] end ok=9 fail=1 skip=0 no_spec=0 dm_hits=0 total_done=450
