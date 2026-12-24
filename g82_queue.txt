@@ -1,6 +1,16 @@
 # G82 Termux 앱전용 이벤트 큐 (개인정보 없음, 공개 이벤트 링크만)
 # 형식: insta|URL|마감|제목|actions|comment_text  또는  naver|URL|마감|제목||
-# 최종 갱신: 2026-12-24 09:00 (아침 신규 10건 상단 반영, 12/23 만료 39건 정리)
+# 최종 갱신: 2026-12-24 14:00 (오후 신규 10건 상단 반영)
+insta|https://www.instagram.com/p/DhSQGe6yjQB/|12/25|씨스터앤 - 산타 크리스마스 댓글 이벤트|follow,like,comment|가족 모두 건강하게 지내는 크리스마스가 최고의 선물이에요!
+insta|https://www.instagram.com/p/DhPd4hdCYkG/|12/27|네추럴라이즈 키즈 - 프리미엄 스마트 꾸미 퀴즈|follow,like,comment|ALA
+insta|https://www.instagram.com/p/DhUIh2KsaP5/|12/28|IBK기업은행 - 크리스마스 소원 댓글 이벤트|follow,comment|산타 할아버지, 가족 모두 건강하고 행복한 크리스마스 보내게 해주세요!
+insta|https://www.instagram.com/p/DhUFGlmDn0H/|12/28|웅진식품 티즐 - 크리스마스 기대평 이벤트|comment|티즐 제로 블렌딩티와 함께 향긋하고 달콤한 크리스마스 보내고 싶어요!
+insta|https://www.instagram.com/p/DhO0ey1PaE_/|12/28|굿나이트 - 야간 근무 일지 댓글 이벤트|follow,like,comment|1
+insta|https://www.instagram.com/p/DhPrkvmI_iT/|12/28|온비비 x 얼라이브랩 - 센텔라 드레싱 파우더 댓글 이벤트|follow,like,comment|산뜻하게 발리면서 촉촉하게 진정 케어해주는 데일리 수분 아이템으로 기대돼요!
+insta|https://www.instagram.com/p/DhSNmLOChAG/|12/29|KT - 모두의 AI 이음큐브 댓글 이벤트|follow,like,comment|가족과 함께 거실에서 AI 이음큐브로 음악 듣고 대화하고 싶은 순간에 이용하고 싶어요!
+insta|https://www.instagram.com/p/DhSNAGstG-a/|12/29|오스트리아관광청 - 12월 크리스마스 비스킷 퀴즈|follow,comment|② 바닐레킵페를
+insta|https://www.instagram.com/p/DhSA-KPyh28/|12/29|애차기들 - 크리스마스 소원 댓글 이벤트|follow,like,comment|가족 모두 건강하고 따뜻한 연말 보내게 해주세요!
+insta|https://www.instagram.com/p/Dg8wu3Ut5qK/|12/29|세븐일레븐 - 크리스마스 치킨 만쿠만구 댓글 이벤트|follow,comment|만쿠만구
 insta|https://www.instagram.com/p/DhSXAKZTjdL/|12/25|아카이브피 - 외모지상주의 크리스마스 최애 인형 댓글 이벤트|comment|산타 종건 인형키링이 갖고 싶어요!
 insta|https://www.instagram.com/p/DhSJje2SrzO/|12/25|포항 MICE - 산타 퐝이 크리스마스 선물 댓글 이벤트|comment|2027년 포항국제전시컨벤션센터 포엑스(POEX) 개관이 정말 기대돼요!
 insta|https://www.instagram.com/p/DhSQYdygbxJ/|12/27|기상청 - 내일도 지구 맑음 서른여섯번째 퀴즈|comment|① 이상기후
