@@ -1,54 +1,52 @@
-started=2026-12-24 18:25:00
-ended=2026-12-24 18:32:47
-queue_lines=385
-ok=10
-fail=0
-skipped=10
-no_spec=0
+started=2026-12-25 09:25:00
+ended=2026-12-25 09:31:17
+queue_lines=336
+ok=5
+fail=3
+skipped=308
+no_spec=20
 dm_hits=0
-total_done=470
+total_done=475
 error=
 --- dm_check ---
 (none)
 --- item_results (latest 40) ---
-[OK] insta 브리타 - 나만의 반신욕 루틴 댓글 이벤트 | https://www.instagram.com/p/DhE5-PzE6_e/ | req=follow,like,comment | follow=ok(profile_tap(179,806)) like=ok(tap(60,1827)) comment=ok(posted(좋아하는 음악 들으며 반신욕하고 나서))
-[OK] insta 잉글리쉬플러스 - 수다방 크리스마스 댓글 이 | https://www.instagram.com/p/Dg_9ry9D6Tc/ | req=follow,like,comment | follow=ok(profile_tap(179,806)) like=ok(tap(60,1827)) comment=ok(posted(이불 속에서 아이와 크리스마스 그림책))
-[OK] insta 천년동안 - 연말 수분 습관 점수 댓글 이벤 | https://www.instagram.com/p/Dg_lm6rh_xV/ | req=follow,like,comment | follow=ok(profile_tap(179,796)) like=ok(tap(60,1777)) comment=ok(posted(외출할 때마다 물을 챙겼어요! 저의 ))
-[OK] insta 비노파라다이스 - 홀리데이 와인 댓글 이벤트 | https://www.instagram.com/p/Dg_evj6mdlv/ | req=follow,comment | follow=ok(profile_tap(179,946)) comment=ok(posted(❤️))
-[OK] insta 비상교육 온리원 레슨 - 공부 고민 댓글 이 | https://www.instagram.com/p/DhCFbQLD9b_/ | req=follow,comment | follow=ok(profile_tap(179,852)) comment=ok(posted(② 배운 내용을 금방 잊어버려요))
-[OK] insta 비그룸 - 크리스마스 외출 준비 댓글 이벤트 | https://www.instagram.com/p/DhPrqbNnzk6/ | req=comment | comment=ok(posted(면도 후 붉은기와 피부 보습이 제일 ))
-[OK] insta 디어오늘 - 크리스마스 선물 이벤트 | https://www.instagram.com/p/DhRkFzOMVfR/ | req=follow,comment | follow=ok(profile_tap(179,928)) comment=ok(posted(메리 크리스마스! 따뜻하고 행복한 연))
-[OK] insta 맘스터치 - 연말 파티 메뉴 댓글 이벤트 | https://www.instagram.com/p/DhFXQs-xgu0/ | req=follow,like,comment | follow=skip(already_following_profile) like=ok(tap(60,1761)) comment=ok(posted(스모키스매쉬버거))
-[OK] insta 지도표 성경김 - MERRY CRISPYMA | https://www.instagram.com/p/DhSBlFBB2l0/ | req=follow,comment | follow=ok(profile_tap(179,671)) comment=ok(posted(지도표 성경김 재래 식탁김에 크림치즈))
-[OK] insta 아카이브피 - 외모지상주의 크리스마스 최애  | https://www.instagram.com/p/DhSXAKZTjdL/ | req=comment | comment=ok(posted(산타 종건 인형키링이 갖고 싶어요!))
+[OK] insta 가치과자 - 메이플 시리즈 신상 나눔 댓글  | https://www.instagram.com/p/DhRo_azh72u/ | req=comment | comment=ok(posted(메이플 피칸 먹어보고 싶어요!))
+[OK] insta 한국콜마 위미에르 - 크리스마스 댓글 이벤트 | https://www.instagram.com/p/DhU3mrnvX6C/ | req=follow,like,comment | follow=ok(profile_tap(257,883)) like=ok(tap(60,1777)) comment=ok(posted(캐비어 PDRN 앰플미스트로 연말 피))
+[OK] insta 아티제 - 크리스마스 케이크 개발자 질문 댓 | https://www.instagram.com/p/DhUFGZMtiwW/ | req=follow,like,comment | follow=ok(profile_tap(179,769)) like=ok(tap(60,1777)) comment=ok(posted(크리스마스 케이크 디자인에서 가장 고))
+[OK] insta 자담치킨 - 크리스마스 인사 댓글 이벤트 | https://www.instagram.com/p/DhUNdOCDMb6/ | req=follow,like,comment | follow=ok(profile_tap(257,796)) like=ok(tap(60,1777)) comment=ok(posted(메리 크리스마스! 동물복지 자담치킨과))
+[PARTIAL/MISS] insta 벨라토익 - ETS 토익 기출문제집 나눔 댓 | https://www.instagram.com/p/DhTAQLqyGWp/ | req=follow,comment | follow=miss(follow_btn_not_found_on_profile(pn=74)) comment=ok(posted(겨울방학 목표는 토익 900점 달성입))
+[OK] insta 시드니면세점 - 크리스마스 새해 소원 댓글  | https://www.instagram.com/p/DhUSEkpyC5Z/ | req=follow,like,comment | follow=ok(profile_tap(257,940)) like=ok(tap(60,1777)) comment=ok(posted(2027년에는 가족 모두 건강하고 행))
+[PARTIAL/MISS] insta 두호코퍼레이션 - 팔로워 7,000명 감사  | https://www.instagram.com/p/DhNRWhzE5HU/ | req=follow,comment | follow=miss(follow_btn_not_found_on_profile(pn=70)) comment=miss(comment_input_not_found(cn=95))
+[PARTIAL/MISS] threads 에브리데이즈 - 곤약젤리 연말 선물 이벤트 | https://www.threads.com/@everydaze_korea/post/DhOvmgijPO9 | req=follow,like,comment | follow=miss(follow_not_found(n=81)) like=miss(like_not_found(n=81)) comment=miss(post_btn_not_found(pn=52))
 --- log_tail (latest 30) ---
+[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
+[2026-12-25 09:27:11] [OK] insta 아티제 - 크리스마스 케이크 개발자 질문 댓 | https://www.instagram.com/p/DhUFGZMtiwW/ | req=follow,like,comment | follow=ok(profile_tap(179,769)) like=ok(tap(60,1777)) comment=ok(posted(크리스마스 케이크 디자인에서 가장 고))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhPrqbNnzk6/
+[bot] open https://www.instagram.com/p/DhUNdOCDMb6/
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-24 18:29:29] [OK] insta 비그룸 - 크리스마스 외출 준비 댓글 이벤트 | https://www.instagram.com/p/DhPrqbNnzk6/ | req=comment | comment=ok(posted(면도 후 붉은기와 피부 보습이 제일 ))
+[2026-12-25 09:27:58] [OK] insta 자담치킨 - 크리스마스 인사 댓글 이벤트 | https://www.instagram.com/p/DhUNdOCDMb6/ | req=follow,like,comment | follow=ok(profile_tap(257,796)) like=ok(tap(60,1777)) comment=ok(posted(메리 크리스마스! 동물복지 자담치킨과))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhRkFzOMVfR/
+[bot] open https://www.instagram.com/p/DhTAQLqyGWp/
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(530, 1345)
+[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
+[2026-12-25 09:28:44] [PARTIAL/MISS] insta 벨라토익 - ETS 토익 기출문제집 나눔 댓 | https://www.instagram.com/p/DhTAQLqyGWp/ | req=follow,comment | follow=miss(follow_btn_not_found_on_profile(pn=74)) comment=ok(posted(겨울방학 목표는 토익 900점 달성입))
+[bot] awake pwr=
+[bot] open https://www.instagram.com/p/DhUSEkpyC5Z/
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-24 18:30:13] [OK] insta 디어오늘 - 크리스마스 선물 이벤트 | https://www.instagram.com/p/DhRkFzOMVfR/ | req=follow,comment | follow=ok(profile_tap(179,928)) comment=ok(posted(메리 크리스마스! 따뜻하고 행복한 연))
+[2026-12-25 09:29:32] [OK] insta 시드니면세점 - 크리스마스 새해 소원 댓글  | https://www.instagram.com/p/DhUSEkpyC5Z/ | req=follow,like,comment | follow=ok(profile_tap(257,940)) like=ok(tap(60,1777)) comment=ok(posted(2027년에는 가족 모두 건강하고 행))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhFXQs-xgu0/
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
-[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-24 18:31:01] [OK] insta 맘스터치 - 연말 파티 메뉴 댓글 이벤트 | https://www.instagram.com/p/DhFXQs-xgu0/ | req=follow,like,comment | follow=skip(already_following_profile) like=ok(tap(60,1761)) comment=ok(posted(스모키스매쉬버거))
+[bot] open https://www.instagram.com/p/DhNRWhzE5HU/
+[bot] comment_box_miss cn=95 hints=[':profile_header_post_count_front_familiar::4게시물', 'TextView:profile_header_familiar_post_count_value:4:', 'TextView:profile_header_familiar_post_count_label:게시물:']
+[2026-12-25 09:30:22] [PARTIAL/MISS] insta 두호코퍼레이션 - 팔로워 7,000명 감사  | https://www.instagram.com/p/DhNRWhzE5HU/ | req=follow,comment | follow=miss(follow_btn_not_found_on_profile(pn=70)) comment=miss(comment_input_not_found(cn=95))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhSBlFBB2l0/
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
+[bot] open https://www.threads.com/@everydaze_korea/post/DhOvmgijPO9
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-24 18:31:49] [OK] insta 지도표 성경김 - MERRY CRISPYMA | https://www.instagram.com/p/DhSBlFBB2l0/ | req=follow,comment | follow=ok(profile_tap(179,671)) comment=ok(posted(지도표 성경김 재래 식탁김에 크림치즈))
-[bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhSXAKZTjdL/
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(542, 2225)
-[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-24 18:32:30] [OK] insta 아카이브피 - 외모지상주의 크리스마스 최애  | https://www.instagram.com/p/DhSXAKZTjdL/ | req=comment | comment=ok(posted(산타 종건 인형키링이 갖고 싶어요!))
-[2026-12-24 18:32:37] checking dm inbox for win keywords...
+[2026-12-25 09:30:54] [PARTIAL/MISS] threads 에브리데이즈 - 곤약젤리 연말 선물 이벤트 | https://www.threads.com/@everydaze_korea/post/DhOvmgijPO9 | req=follow,like,comment | follow=miss(follow_not_found(n=81)) like=miss(like_not_found(n=81)) comment=miss(post_btn_not_found(pn=52))
+[2026-12-25 09:31:07] checking dm inbox for win keywords...
 [bot] awake pwr=
 [bot] open https://www.instagram.com/direct/inbox/
-[2026-12-24 18:32:47] dm_hits=0
-[2026-12-24 18:32:47] end ok=10 fail=0 skip=10 no_spec=0 dm_hits=0 total_done=470
+[2026-12-25 09:31:17] dm_hits=0
+[2026-12-25 09:31:17] end ok=5 fail=3 skip=308 no_spec=20 dm_hits=0 total_done=475
