@@ -1,54 +1,54 @@
-started=2026-12-25 14:25:01
-ended=2026-12-25 14:31:43
-queue_lines=346
+started=2026-12-25 18:25:00
+ended=2026-12-25 18:32:55
+queue_lines=356
 ok=10
 fail=0
 skipped=0
 no_spec=0
 dm_hits=0
-total_done=485
+total_done=495
 error=
 --- dm_check ---
 (none)
 --- item_results (latest 40) ---
-[OK] insta 올리브영 - 12월 올리브 데이 댓글 이벤트 | https://www.instagram.com/p/DhWVYcsErsV/ | req=comment | comment=ok(posted(🫒))
-[OK] insta SSG닷컴 - 크리스마스 딸기 품종 댓글 이 | https://www.instagram.com/p/DhU1Lkvk4Pr/ | req=follow,comment | follow=ok(profile_tap(179,888)) comment=ok(posted(설향 딸기를 선물하고 싶어요!))
-[OK] insta 유이크 - 크리스마스 댓글 이벤트 | https://www.instagram.com/p/DhVebwtjUj4/ | req=comment | comment=ok(posted(메리 크리스마스! 유이크 시딩 키트 ))
-[OK] insta OK저축은행 읏맨 - 새해맞이 굿즈 댓글 이 | https://www.instagram.com/p/DhUMi2Zor0P/ | req=follow,comment | follow=ok(profile_tap(195,806)) comment=ok(posted(다음에 가지고 싶은 읏맨 굿즈는 담요))
-[OK] insta 지내들 - 유기농 티백보리차 출시 기념 댓글 | https://www.instagram.com/p/DhSI95IhEsS/ | req=comment | comment=ok(posted(유기농 티백보리차 출시 축하해요! 맛))
-[OK] insta 퓌 - 크리스마스 댓글 이벤트 | https://www.instagram.com/p/DhVJ3fdRr3Z/ | req=comment | comment=ok(posted(메리 크리스마스! 퓌 연말 선물 박스))
-[OK] insta 토르홉 - 해리포터 에디션 출시 기념 댓글  | https://www.instagram.com/p/DhS5vBDyx68/ | req=comment | comment=ok(posted(토르홉 해리포터 에디션 스펠키트 너무))
-[OK] insta 더페이스샵 - 연말 감사 인사 댓글 이벤트 | https://www.instagram.com/p/DhMPxddskOQ/ | req=comment | comment=ok(posted(연말 감사합니다! 미감수 클렌징폼 써))
-[OK] insta 단백이 직장인툰 - 종무식 기념 새해 소원  | https://www.instagram.com/p/DhPhXFakW1x/ | req=comment | comment=ok(posted(2027년에는 가족 모두 건강하고 행))
-[OK] insta 하나투어 - 말로만 떠났던 여행지 댓글 이벤 | https://www.instagram.com/p/DhUq9IDC96i/ | req=follow,comment | follow=ok(profile_tap(195,843)) comment=ok(posted(말로만 떠났던 여행지는 파리입니다! ))
+[OK] insta 바바리안 모터스 - 창립 30주년 올해의 B | https://www.instagram.com/p/DhMRsjNH8MM/ | req=follow,comment | follow=ok(profile_tap(257,807)) comment=ok(posted(① iX3))
+[OK] insta 셀트리온 - 잊지 못할 크리스마스 사연 댓글 | https://www.instagram.com/p/DhPeLMBx6Ma/ | req=follow,like,comment | follow=ok(profile_tap(257,854)) like=ok(tap(60,1777)) comment=ok(posted(가족과 함께 보낸 크리스마스 저녁이 ))
+[OK] insta 서울퍼스트치과 - 새해 다짐 댓글 이벤트 | https://www.instagram.com/p/DhO976Zt2Mr/ | req=follow,like,comment | follow=ok(profile_tap(257,769)) like=ok(tap(60,1777)) comment=ok(posted(2027년에는 하루 세 번 양치하고 ))
+[OK] insta 상하목장 - 아이 선물 댓글 이벤트 | https://www.instagram.com/p/DhPd2DCE5W0/ | req=follow,comment | follow=ok(profile_tap(179,727)) comment=ok(posted(상하목장 유기농 우유 딸기맛을 아이 ))
+[OK] insta 신라면세점 - &TEAM 환영 댓글 이벤트 | https://www.instagram.com/p/DhPCbYRM8IN/ | req=follow,like,comment | follow=ok(profile_tap(179,806)) like=ok(tap(60,1035)) comment=ok(posted(신라면세점에 오신 것을 환영합니다! ))
+[OK] insta 오늘의집 - 동지 팥죽 새해 소원 댓글 이벤 | https://www.instagram.com/p/DhPCb_cEV1D/ | req=comment | comment=ok(posted(2027년에는 가족 모두 건강하고 행))
+[OK] insta 파인 - 올해도 수고했어 댓글 이벤트 | https://www.instagram.com/p/DhOt4fUjgdC/ | req=follow,like,comment | follow=ok(profile_tap(257,762)) like=ok(tap(60,1827)) comment=ok(posted(올해도 정말 수고했어, 내년에는 더 ))
+[OK] insta 상하목장 - 콩물두유 댓글 이벤트 | https://www.instagram.com/p/DhPeOw0B-1T/ | req=follow,like,comment | follow=skip(already_following_profile) like=ok(tap(60,1777)) comment=ok(posted(아침 출근길 든든한 한 끼가 필요할 ))
+[OK] insta 무신사 - 리커버리 홀리데이 에디션 댓글 이 | https://www.instagram.com/p/DhO7nNjoDKV/ | req=follow,comment | follow=ok(profile_tap(179,949)) comment=ok(posted(연말에는 가족과 함께 따뜻한 시간을 ))
+[OK] insta 파나소닉 - 올해의 나에게 한마디 댓글 이벤 | https://www.instagram.com/p/DhURjR-HW6l/ | req=follow,like,comment | follow=skip(already_following_profile) like=ok(tap(60,1777)) comment=ok(posted(올해도 정말 수고 많았어, 내년에는 ))
 --- log_tail (latest 30) ---
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhVJ3fdRr3Z/
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
-[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-25 14:28:52] [OK] insta 퓌 - 크리스마스 댓글 이벤트 | https://www.instagram.com/p/DhVJ3fdRr3Z/ | req=comment | comment=ok(posted(메리 크리스마스! 퓌 연말 선물 박스))
-[bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhS5vBDyx68/
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
-[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-25 14:29:26] [OK] insta 토르홉 - 해리포터 에디션 출시 기념 댓글  | https://www.instagram.com/p/DhS5vBDyx68/ | req=comment | comment=ok(posted(토르홉 해리포터 에디션 스펠키트 너무))
-[bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhMPxddskOQ/
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
-[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-25 14:30:04] [OK] insta 더페이스샵 - 연말 감사 인사 댓글 이벤트 | https://www.instagram.com/p/DhMPxddskOQ/ | req=comment | comment=ok(posted(연말 감사합니다! 미감수 클렌징폼 써))
-[bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhPhXFakW1x/
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
-[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-25 14:30:39] [OK] insta 단백이 직장인툰 - 종무식 기념 새해 소원  | https://www.instagram.com/p/DhPhXFakW1x/ | req=comment | comment=ok(posted(2027년에는 가족 모두 건강하고 행))
-[bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhUq9IDC96i/
+[bot] open https://www.instagram.com/p/DhPCb_cEV1D/
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(542, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-25 14:31:24] [OK] insta 하나투어 - 말로만 떠났던 여행지 댓글 이벤 | https://www.instagram.com/p/DhUq9IDC96i/ | req=follow,comment | follow=ok(profile_tap(195,843)) comment=ok(posted(말로만 떠났던 여행지는 파리입니다! ))
-[2026-12-25 14:31:33] checking dm inbox for win keywords...
+[2026-12-25 18:29:27] [OK] insta 오늘의집 - 동지 팥죽 새해 소원 댓글 이벤 | https://www.instagram.com/p/DhPCb_cEV1D/ | req=comment | comment=ok(posted(2027년에는 가족 모두 건강하고 행))
+[bot] awake pwr=
+[bot] open https://www.instagram.com/p/DhOt4fUjgdC/
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
+[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
+[2026-12-25 18:30:12] [OK] insta 파인 - 올해도 수고했어 댓글 이벤트 | https://www.instagram.com/p/DhOt4fUjgdC/ | req=follow,like,comment | follow=ok(profile_tap(257,762)) like=ok(tap(60,1827)) comment=ok(posted(올해도 정말 수고했어, 내년에는 더 ))
+[bot] awake pwr=
+[bot] open https://www.instagram.com/p/DhPeOw0B-1T/
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(542, 2225)
+[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
+[2026-12-25 18:30:56] [OK] insta 상하목장 - 콩물두유 댓글 이벤트 | https://www.instagram.com/p/DhPeOw0B-1T/ | req=follow,like,comment | follow=skip(already_following_profile) like=ok(tap(60,1777)) comment=ok(posted(아침 출근길 든든한 한 끼가 필요할 ))
+[bot] awake pwr=
+[bot] open https://www.instagram.com/p/DhO7nNjoDKV/
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(542, 2225)
+[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
+[2026-12-25 18:31:46] [OK] insta 무신사 - 리커버리 홀리데이 에디션 댓글 이 | https://www.instagram.com/p/DhO7nNjoDKV/ | req=follow,comment | follow=ok(profile_tap(179,949)) comment=ok(posted(연말에는 가족과 함께 따뜻한 시간을 ))
+[bot] awake pwr=
+[bot] open https://www.instagram.com/p/DhURjR-HW6l/
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
+[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
+[2026-12-25 18:32:35] [OK] insta 파나소닉 - 올해의 나에게 한마디 댓글 이벤 | https://www.instagram.com/p/DhURjR-HW6l/ | req=follow,like,comment | follow=skip(already_following_profile) like=ok(tap(60,1777)) comment=ok(posted(올해도 정말 수고 많았어, 내년에는 ))
+[2026-12-25 18:32:45] checking dm inbox for win keywords...
 [bot] awake pwr=
 [bot] open https://www.instagram.com/direct/inbox/
-[2026-12-25 14:31:43] dm_hits=0
-[2026-12-25 14:31:43] end ok=10 fail=0 skip=0 no_spec=0 dm_hits=0 total_done=485
+[2026-12-25 18:32:55] dm_hits=0
+[2026-12-25 18:32:55] end ok=10 fail=0 skip=0 no_spec=0 dm_hits=0 total_done=495
