@@ -1,6 +1,16 @@
 # G82 Termux 앱전용 이벤트 큐 (개인정보 없음, 공개 이벤트 링크만)
 # 형식: insta|URL|마감|제목|actions|comment_text  또는  naver|URL|마감|제목||
-# 최종 갱신: 2026-12-25 09:00 (아침 신규 6건 상단 반영, 만료 55건 제거)
+# 최종 갱신: 2026-12-25 14:15 (오후 신규 10건 상단 반영)
+insta|https://www.instagram.com/p/DhWVYcsErsV/|12/27|올리브영 - 12월 올리브 데이 댓글 이벤트|comment|🫒
+insta|https://www.instagram.com/p/DhU1Lkvk4Pr/|12/27|SSG닷컴 - 크리스마스 딸기 품종 댓글 이벤트|follow,comment|설향 딸기를 선물하고 싶어요!
+insta|https://www.instagram.com/p/DhVebwtjUj4/|12/27|유이크 - 크리스마스 댓글 이벤트|comment|메리 크리스마스! 유이크 시딩 키트 써보고 싶어요!
+insta|https://www.instagram.com/p/DhUMi2Zor0P/|12/28|OK저축은행 읏맨 - 새해맞이 굿즈 댓글 이벤트|follow,comment|다음에 가지고 싶은 읏맨 굿즈는 담요 굿즈입니다!
+insta|https://www.instagram.com/p/DhSI95IhEsS/|12/28|지내들 - 유기농 티백보리차 출시 기념 댓글 이벤트|comment|유기농 티백보리차 출시 축하해요! 맛있게 마셔보고 싶어요!
+insta|https://www.instagram.com/p/DhVJ3fdRr3Z/|12/29|퓌 - 크리스마스 댓글 이벤트|comment|메리 크리스마스! 퓌 연말 선물 박스 받고 싶어요!
+insta|https://www.instagram.com/p/DhS5vBDyx68/|12/29|토르홉 - 해리포터 에디션 출시 기념 댓글 이벤트|comment|토르홉 해리포터 에디션 스펠키트 너무 갖고 싶어요!
+insta|https://www.instagram.com/p/DhMPxddskOQ/|12/29|더페이스샵 - 연말 감사 인사 댓글 이벤트|comment|연말 감사합니다! 미감수 클렌징폼 써보고 싶어요!
+insta|https://www.instagram.com/p/DhPhXFakW1x/|12/29|단백이 직장인툰 - 종무식 기념 새해 소원 댓글 이벤트|comment|2027년에는 가족 모두 건강하고 행복하길 바랍니다!
+insta|https://www.instagram.com/p/DhUq9IDC96i/|12/29|하나투어 - 말로만 떠났던 여행지 댓글 이벤트|follow,comment|말로만 떠났던 여행지는 파리입니다! 올해는 꼭 가고 싶어요.
 insta|https://www.instagram.com/p/DhRo_azh72u/|12/25|가치과자 - 메이플 시리즈 신상 나눔 댓글 이벤트|comment|메이플 피칸 먹어보고 싶어요!
 insta|https://www.instagram.com/p/DhU3mrnvX6C/|12/28|한국콜마 위미에르 - 크리스마스 댓글 이벤트|follow,like,comment|캐비어 PDRN 앰플미스트로 연말 피부 보습과 탄력 관리 기대돼요!
 insta|https://www.instagram.com/p/DhUFGZMtiwW/|12/28|아티제 - 크리스마스 케이크 개발자 질문 댓글 이벤트|follow,like,comment|크리스마스 케이크 디자인에서 가장 고민한 부분이 궁금해요!
