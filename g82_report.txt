@@ -1,5 +1,5 @@
-started=2026-12-26 09:25:01
-ended=2026-12-26 09:27:59
+started=2026-12-26 14:25:00
+ended=2026-12-26 14:28:05
 queue_lines=315
 ok=0
 fail=10
@@ -22,33 +22,33 @@ error=
 [PARTIAL/MISS] insta 메노킨 - 30초 버블팩 올영 어워즈 축하  | https://www.instagram.com/p/DgzD7x0hY2L/ | req=follow,comment | dump=miss(0_nodes focus=)
 [PARTIAL/MISS] insta 하기스 - 크리스마스 행복 배달 댓글 이벤트 | https://www.instagram.com/p/DhUF59uPJ-g/ | req=comment | dump=miss(0_nodes focus=)
 --- log_tail (latest 30) ---
-[2026-12-26 09:25:25] [PARTIAL/MISS] insta 하나손해보험 - 겨울철 건강 유지 나만의 관 | https://www.instagram.com/p/DhMQFOXPvaN/ | req=follow,like,comment | dump=miss(0_nodes focus=)
+[2026-12-26 14:25:27] [PARTIAL/MISS] insta 하나손해보험 - 겨울철 건강 유지 나만의 관 | https://www.instagram.com/p/DhMQFOXPvaN/ | req=follow,like,comment | dump=miss(0_nodes focus=)
 [bot] awake pwr=
 [bot] open https://www.instagram.com/p/DhNG1iNkqc-/
-[2026-12-26 09:25:43] [PARTIAL/MISS] insta 크록스 코리아 - 크록스 색깔별 선물 댓글  | https://www.instagram.com/p/DhNG1iNkqc-/ | req=follow,comment | dump=miss(0_nodes focus=)
+[2026-12-26 14:25:43] [PARTIAL/MISS] insta 크록스 코리아 - 크록스 색깔별 선물 댓글  | https://www.instagram.com/p/DhNG1iNkqc-/ | req=follow,comment | dump=miss(0_nodes focus=)
 [bot] awake pwr=
 [bot] open https://www.instagram.com/p/DhRZmyFILpt/
-[2026-12-26 09:25:59] [PARTIAL/MISS] insta 신기한나라 - 크리스마스 소원 댓글 이벤트 | https://www.instagram.com/p/DhRZmyFILpt/ | req=comment | dump=miss(0_nodes focus=)
+[2026-12-26 14:26:03] [PARTIAL/MISS] insta 신기한나라 - 크리스마스 소원 댓글 이벤트 | https://www.instagram.com/p/DhRZmyFILpt/ | req=comment | dump=miss(0_nodes focus=)
 [bot] awake pwr=
 [bot] open https://www.instagram.com/p/DhFRipHCp7g/
-[2026-12-26 09:26:16] [PARTIAL/MISS] insta 삼성웰스토리 - 2026 디저트 연말결산 댓 | https://www.instagram.com/p/DhFRipHCp7g/ | req=comment | dump=miss(0_nodes focus=)
+[2026-12-26 14:26:18] [PARTIAL/MISS] insta 삼성웰스토리 - 2026 디저트 연말결산 댓 | https://www.instagram.com/p/DhFRipHCp7g/ | req=comment | dump=miss(0_nodes focus=)
 [bot] awake pwr=
 [bot] open https://www.instagram.com/p/DhMWvv7AqKt/
-[2026-12-26 09:26:35] [PARTIAL/MISS] insta 포크밸리 - 2026년 포키의 먹킷리스트 결 | https://www.instagram.com/p/DhMWvv7AqKt/ | req=comment | dump=miss(0_nodes focus=)
+[2026-12-26 14:26:35] [PARTIAL/MISS] insta 포크밸리 - 2026년 포키의 먹킷리스트 결 | https://www.instagram.com/p/DhMWvv7AqKt/ | req=comment | dump=miss(0_nodes focus=)
 [bot] awake pwr=
 [bot] open https://www.instagram.com/p/DhMZ3rolLNh/
-[2026-12-26 09:26:50] [PARTIAL/MISS] insta Merry Socks-mas - 홀리데이 삭 | https://www.instagram.com/p/DhMZ3rolLNh/ | req=comment | dump=miss(0_nodes focus=)
+[2026-12-26 14:26:55] [PARTIAL/MISS] insta Merry Socks-mas - 홀리데이 삭 | https://www.instagram.com/p/DhMZ3rolLNh/ | req=comment | dump=miss(0_nodes focus=)
 [bot] awake pwr=
 [bot] open https://www.instagram.com/p/DhO1cWnkjrl/
-[2026-12-26 09:27:10] [PARTIAL/MISS] insta 또봉이통닭 - 또벤져스 둠스데이 최애 히어로 | https://www.instagram.com/p/DhO1cWnkjrl/ | req=follow,comment | dump=miss(0_nodes focus=)
+[2026-12-26 14:27:11] [PARTIAL/MISS] insta 또봉이통닭 - 또벤져스 둠스데이 최애 히어로 | https://www.instagram.com/p/DhO1cWnkjrl/ | req=follow,comment | dump=miss(0_nodes focus=)
 [bot] awake pwr=
 [bot] open https://www.instagram.com/p/DgzD7x0hY2L/
-[2026-12-26 09:27:25] [PARTIAL/MISS] insta 메노킨 - 30초 버블팩 올영 어워즈 축하  | https://www.instagram.com/p/DgzD7x0hY2L/ | req=follow,comment | dump=miss(0_nodes focus=)
+[2026-12-26 14:27:29] [PARTIAL/MISS] insta 메노킨 - 30초 버블팩 올영 어워즈 축하  | https://www.instagram.com/p/DgzD7x0hY2L/ | req=follow,comment | dump=miss(0_nodes focus=)
 [bot] awake pwr=
 [bot] open https://www.instagram.com/p/DhUF59uPJ-g/
-[2026-12-26 09:27:44] [PARTIAL/MISS] insta 하기스 - 크리스마스 행복 배달 댓글 이벤트 | https://www.instagram.com/p/DhUF59uPJ-g/ | req=comment | dump=miss(0_nodes focus=)
-[2026-12-26 09:27:53] checking dm inbox for win keywords...
+[2026-12-26 14:27:48] [PARTIAL/MISS] insta 하기스 - 크리스마스 행복 배달 댓글 이벤트 | https://www.instagram.com/p/DhUF59uPJ-g/ | req=comment | dump=miss(0_nodes focus=)
+[2026-12-26 14:27:59] checking dm inbox for win keywords...
 [bot] awake pwr=
 [bot] open https://www.instagram.com/direct/inbox/
-[2026-12-26 09:27:59] dm_hits=0
-[2026-12-26 09:27:59] end ok=0 fail=10 skip=0 no_spec=0 dm_hits=0 total_done=495
+[2026-12-26 14:28:05] dm_hits=0
+[2026-12-26 14:28:05] end ok=0 fail=10 skip=0 no_spec=0 dm_hits=0 total_done=495
