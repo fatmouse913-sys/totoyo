@@ -1,54 +1,54 @@
-started=2026-12-26 14:39:28
-ended=2026-12-26 14:46:26
-queue_lines=315
-ok=9
-fail=1
-skipped=0
+started=2026-12-26 18:25:00
+ended=2026-12-26 18:31:56
+queue_lines=322
+ok=5
+fail=5
+skipped=62
 no_spec=0
 dm_hits=0
-total_done=504
+total_done=509
 error=
 --- dm_check ---
 (none)
 --- item_results (latest 40) ---
-[OK] insta 헬스무브×림데이 - 자기관리 루틴 댓글 이벤 | https://www.instagram.com/p/DhC6eXXE-5a/ | req=follow,like,comment | follow=ok(profile_tap(179,934)) like=ok(tap(60,1827)) comment=ok(posted(아침마다 따뜻한 물 한 잔 마시고 스))
-[OK] insta 하나손해보험 - 겨울철 건강 유지 나만의 관 | https://www.instagram.com/p/DhMQFOXPvaN/ | req=follow,like,comment | follow=ok(profile_tap(179,706)) like=ok(tap(60,1777)) comment=ok(posted(겨울철에는 따뜻한 물을 자주 마시고 ))
-[PARTIAL/MISS] insta 크록스 코리아 - 크록스 색깔별 선물 댓글  | https://www.instagram.com/p/DhNG1iNkqc-/ | req=follow,comment | dump=miss(0_nodes focus=mCurrentFocus=Window{49d688d u0 com.instagram.android/com.instagram.feed.urlhandler.MediaExternalUrl)
-[OK] insta 신기한나라 - 크리스마스 소원 댓글 이벤트 | https://www.instagram.com/p/DhRZmyFILpt/ | req=comment | comment=ok(posted(2027년에는 가족 모두 건강하고 행))
-[OK] insta 삼성웰스토리 - 2026 디저트 연말결산 댓 | https://www.instagram.com/p/DhFRipHCp7g/ | req=comment | comment=ok(posted(올해 가장 맛있었던 디저트는 크리스마))
-[OK] insta 포크밸리 - 2026년 포키의 먹킷리스트 결 | https://www.instagram.com/p/DhMWvv7AqKt/ | req=comment | comment=ok(posted(올해 최고의 먹킷리스트는 가족과 함께))
-[OK] insta Merry Socks-mas - 홀리데이 삭 | https://www.instagram.com/p/DhMZ3rolLNh/ | req=comment | comment=ok(posted(홀리데이 기프트 삭스 우먼 3P - ))
-[OK] insta 또봉이통닭 - 또벤져스 둠스데이 최애 히어로 | https://www.instagram.com/p/DhO1cWnkjrl/ | req=follow,comment | follow=ok(profile_tap(179,893)) comment=ok(posted(또봉이통닭이 최애 히어로입니다!))
-[OK] insta 메노킨 - 30초 버블팩 올영 어워즈 축하  | https://www.instagram.com/p/DgzD7x0hY2L/ | req=follow,comment | follow=ok(profile_tap(179,1002)) comment=ok(posted(2026 올영 어워즈 MD's PIC))
-[OK] insta 하기스 - 크리스마스 행복 배달 댓글 이벤트 | https://www.instagram.com/p/DhUF59uPJ-g/ | req=comment | comment=ok(posted(우리 아기 애칭은 꿈돌이예요! 크리스))
+[PARTIAL/MISS] insta 크록스 코리아 - 크록스 색깔별 선물 댓글  | https://www.instagram.com/p/DhNG1iNkqc-/ | req=follow,comment | dump=miss(0_nodes focus=mCurrentFocus=Window{fd02057 u0 com.instagram.android/com.instagram.feed.urlhandler.MediaExternalUrl)
+[OK] insta 투썸플레이스 - 2026 연말결산 최고의 제 | https://www.instagram.com/p/DhZj8eLoYI7/ | req=follow,comment | follow=ok(profile_tap(179,703)) comment=ok(posted(올해 최고의 투썸 제품은 딸기 생크림))
+[OK] insta 아임에코 - 홀리데이 2027 버킷리스트 댓 | https://www.instagram.com/p/DhPcLYak4XM/ | req=follow,comment | follow=ok(profile_tap(179,860)) comment=ok(posted(2027년 다이어리 첫 장에는 가족과))
+[PARTIAL/MISS] insta 메노킨 - 홀리데이 2026 댓글 이벤트 | https://www.instagram.com/p/DhMokqOsG5Z | req=follow,comment | dump=miss(0_nodes focus=mCurrentFocus=Window{bd6b291 u0 com.instagram.android/com.instagram.feed.urlhandler.MediaExternalUrl)
+[OK] insta 닥터지 - 연말 선물 최애 제품·새해 소원  | https://www.instagram.com/p/DhSZmkkS8ps | req=follow,comment | follow=ok(profile_tap(179,938)) comment=ok(posted(닥터지 레드 블레미쉬 클리어 수딩 크))
+[PARTIAL/MISS] insta GS25 - 허그데이 카페25 나 안아 댓글 | https://www.instagram.com/reel/Dg6IN9SRfT5 | req=comment | dump=miss(0_nodes focus=mCurrentFocus=Window{7514b74 u0 com.instagram.android/instagram.features.clips.urlhandlers.clips.Cli)
+[OK] insta awèop - 크리스마스 기프트 댓글 이벤트 | https://www.instagram.com/p/DgXUi71EjHD | req=comment | comment=ok(posted(참여완료!))
+[OK] insta NC 다이노스 x NordVPN - 노드 2 | https://www.instagram.com/p/Dg9qA0jE3mU | req=comment | comment=ok(posted(노란 응원봉 들고 드디어 직관 가는 ))
+[PARTIAL/MISS] insta 벨라토익 - ETS 토익 기출문제집 나눔 댓 | https://www.instagram.com/p/DhTAQLqyGWp/ | req=follow,comment | follow=miss(follow_btn_not_found_on_profile(pn=74)) comment=ok(posted(겨울방학 목표는 토익 900점 달성입))
+[PARTIAL/MISS] insta 두호코퍼레이션 - 팔로워 7,000명 감사  | https://www.instagram.com/p/DhNRWhzE5HU/ | req=follow,comment | follow=miss(follow_btn_not_found_on_profile(pn=70)) comment=ok(posted(두픽 콘텐츠가 제일 재미있었어요! 앞))
 --- log_tail (latest 30) ---
+[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
+[2026-12-26 18:28:19] [OK] insta 닥터지 - 연말 선물 최애 제품·새해 소원  | https://www.instagram.com/p/DhSZmkkS8ps | req=follow,comment | follow=ok(profile_tap(179,938)) comment=ok(posted(닥터지 레드 블레미쉬 클리어 수딩 크))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhNG1iNkqc-/
-[2026-12-26 14:25:43] [PARTIAL/MISS] insta 크록스 코리아 - 크록스 색깔별 선물 댓글  | https://www.instagram.com/p/DhNG1iNkqc-/ | req=follow,comment | dump=miss(0_nodes focus=)
+[bot] open https://www.instagram.com/reel/Dg6IN9SRfT5
+[2026-12-26 18:28:45] [PARTIAL/MISS] insta GS25 - 허그데이 카페25 나 안아 댓글 | https://www.instagram.com/reel/Dg6IN9SRfT5 | req=comment | dump=miss(0_nodes focus=mCurrentFocus=Window{7514b74 u0 com.instagram.android/instagram.features.clips.urlhandlers.clips.Cli)
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhRZmyFILpt/
-[2026-12-26 14:26:03] [PARTIAL/MISS] insta 신기한나라 - 크리스마스 소원 댓글 이벤트 | https://www.instagram.com/p/DhRZmyFILpt/ | req=comment | dump=miss(0_nodes focus=)
+[bot] open https://www.instagram.com/p/DgXUi71EjHD
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
+[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
+[2026-12-26 18:29:22] [OK] insta awèop - 크리스마스 기프트 댓글 이벤트 | https://www.instagram.com/p/DgXUi71EjHD | req=comment | comment=ok(posted(참여완료!))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhFRipHCp7g/
-[2026-12-26 14:26:18] [PARTIAL/MISS] insta 삼성웰스토리 - 2026 디저트 연말결산 댓 | https://www.instagram.com/p/DhFRipHCp7g/ | req=comment | dump=miss(0_nodes focus=)
+[bot] open https://www.instagram.com/p/Dg9qA0jE3mU
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
+[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
+[2026-12-26 18:29:59] [OK] insta NC 다이노스 x NordVPN - 노드 2 | https://www.instagram.com/p/Dg9qA0jE3mU | req=comment | comment=ok(posted(노란 응원봉 들고 드디어 직관 가는 ))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhMWvv7AqKt/
-[2026-12-26 14:26:35] [PARTIAL/MISS] insta 포크밸리 - 2026년 포키의 먹킷리스트 결 | https://www.instagram.com/p/DhMWvv7AqKt/ | req=comment | dump=miss(0_nodes focus=)
+[bot] open https://www.instagram.com/p/DhTAQLqyGWp/
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(530, 1345)
+[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
+[2026-12-26 18:30:46] [PARTIAL/MISS] insta 벨라토익 - ETS 토익 기출문제집 나눔 댓 | https://www.instagram.com/p/DhTAQLqyGWp/ | req=follow,comment | follow=miss(follow_btn_not_found_on_profile(pn=74)) comment=ok(posted(겨울방학 목표는 토익 900점 달성입))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhMZ3rolLNh/
-[2026-12-26 14:26:55] [PARTIAL/MISS] insta Merry Socks-mas - 홀리데이 삭 | https://www.instagram.com/p/DhMZ3rolLNh/ | req=comment | dump=miss(0_nodes focus=)
-[bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhO1cWnkjrl/
-[2026-12-26 14:27:11] [PARTIAL/MISS] insta 또봉이통닭 - 또벤져스 둠스데이 최애 히어로 | https://www.instagram.com/p/DhO1cWnkjrl/ | req=follow,comment | dump=miss(0_nodes focus=)
-[bot] awake pwr=
-[bot] open https://www.instagram.com/p/DgzD7x0hY2L/
-[2026-12-26 14:27:29] [PARTIAL/MISS] insta 메노킨 - 30초 버블팩 올영 어워즈 축하  | https://www.instagram.com/p/DgzD7x0hY2L/ | req=follow,comment | dump=miss(0_nodes focus=)
-[bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhUF59uPJ-g/
-[2026-12-26 14:27:48] [PARTIAL/MISS] insta 하기스 - 크리스마스 행복 배달 댓글 이벤트 | https://www.instagram.com/p/DhUF59uPJ-g/ | req=comment | dump=miss(0_nodes focus=)
-[2026-12-26 14:27:59] checking dm inbox for win keywords...
+[bot] open https://www.instagram.com/p/DhNRWhzE5HU/
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 1345)
+[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
+[2026-12-26 18:31:36] [PARTIAL/MISS] insta 두호코퍼레이션 - 팔로워 7,000명 감사  | https://www.instagram.com/p/DhNRWhzE5HU/ | req=follow,comment | follow=miss(follow_btn_not_found_on_profile(pn=70)) comment=ok(posted(두픽 콘텐츠가 제일 재미있었어요! 앞))
+[2026-12-26 18:31:46] checking dm inbox for win keywords...
 [bot] awake pwr=
 [bot] open https://www.instagram.com/direct/inbox/
-[2026-12-26 14:28:05] dm_hits=0
-[2026-12-26 14:28:05] end ok=0 fail=10 skip=0 no_spec=0 dm_hits=0 total_done=495
-[2026-12-26 14:28:07] [report] uploaded HTTP 200
+[2026-12-26 18:31:56] dm_hits=0
+[2026-12-26 18:31:56] end ok=5 fail=5 skip=62 no_spec=0 dm_hits=0 total_done=509
