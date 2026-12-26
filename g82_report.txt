@@ -1,28 +1,27 @@
-started=2026-12-26 14:25:00
-ended=2026-12-26 14:28:05
+started=2026-12-26 14:39:28
+ended=2026-12-26 14:46:26
 queue_lines=315
-ok=0
-fail=10
+ok=9
+fail=1
 skipped=0
 no_spec=0
 dm_hits=0
-total_done=495
+total_done=504
 error=
 --- dm_check ---
 (none)
 --- item_results (latest 40) ---
-[PARTIAL/MISS] insta 헬스무브×림데이 - 자기관리 루틴 댓글 이벤 | https://www.instagram.com/p/DhC6eXXE-5a/ | req=follow,like,comment | dump=miss(0_nodes focus=)
-[PARTIAL/MISS] insta 하나손해보험 - 겨울철 건강 유지 나만의 관 | https://www.instagram.com/p/DhMQFOXPvaN/ | req=follow,like,comment | dump=miss(0_nodes focus=)
-[PARTIAL/MISS] insta 크록스 코리아 - 크록스 색깔별 선물 댓글  | https://www.instagram.com/p/DhNG1iNkqc-/ | req=follow,comment | dump=miss(0_nodes focus=)
-[PARTIAL/MISS] insta 신기한나라 - 크리스마스 소원 댓글 이벤트 | https://www.instagram.com/p/DhRZmyFILpt/ | req=comment | dump=miss(0_nodes focus=)
-[PARTIAL/MISS] insta 삼성웰스토리 - 2026 디저트 연말결산 댓 | https://www.instagram.com/p/DhFRipHCp7g/ | req=comment | dump=miss(0_nodes focus=)
-[PARTIAL/MISS] insta 포크밸리 - 2026년 포키의 먹킷리스트 결 | https://www.instagram.com/p/DhMWvv7AqKt/ | req=comment | dump=miss(0_nodes focus=)
-[PARTIAL/MISS] insta Merry Socks-mas - 홀리데이 삭 | https://www.instagram.com/p/DhMZ3rolLNh/ | req=comment | dump=miss(0_nodes focus=)
-[PARTIAL/MISS] insta 또봉이통닭 - 또벤져스 둠스데이 최애 히어로 | https://www.instagram.com/p/DhO1cWnkjrl/ | req=follow,comment | dump=miss(0_nodes focus=)
-[PARTIAL/MISS] insta 메노킨 - 30초 버블팩 올영 어워즈 축하  | https://www.instagram.com/p/DgzD7x0hY2L/ | req=follow,comment | dump=miss(0_nodes focus=)
-[PARTIAL/MISS] insta 하기스 - 크리스마스 행복 배달 댓글 이벤트 | https://www.instagram.com/p/DhUF59uPJ-g/ | req=comment | dump=miss(0_nodes focus=)
+[OK] insta 헬스무브×림데이 - 자기관리 루틴 댓글 이벤 | https://www.instagram.com/p/DhC6eXXE-5a/ | req=follow,like,comment | follow=ok(profile_tap(179,934)) like=ok(tap(60,1827)) comment=ok(posted(아침마다 따뜻한 물 한 잔 마시고 스))
+[OK] insta 하나손해보험 - 겨울철 건강 유지 나만의 관 | https://www.instagram.com/p/DhMQFOXPvaN/ | req=follow,like,comment | follow=ok(profile_tap(179,706)) like=ok(tap(60,1777)) comment=ok(posted(겨울철에는 따뜻한 물을 자주 마시고 ))
+[PARTIAL/MISS] insta 크록스 코리아 - 크록스 색깔별 선물 댓글  | https://www.instagram.com/p/DhNG1iNkqc-/ | req=follow,comment | dump=miss(0_nodes focus=mCurrentFocus=Window{49d688d u0 com.instagram.android/com.instagram.feed.urlhandler.MediaExternalUrl)
+[OK] insta 신기한나라 - 크리스마스 소원 댓글 이벤트 | https://www.instagram.com/p/DhRZmyFILpt/ | req=comment | comment=ok(posted(2027년에는 가족 모두 건강하고 행))
+[OK] insta 삼성웰스토리 - 2026 디저트 연말결산 댓 | https://www.instagram.com/p/DhFRipHCp7g/ | req=comment | comment=ok(posted(올해 가장 맛있었던 디저트는 크리스마))
+[OK] insta 포크밸리 - 2026년 포키의 먹킷리스트 결 | https://www.instagram.com/p/DhMWvv7AqKt/ | req=comment | comment=ok(posted(올해 최고의 먹킷리스트는 가족과 함께))
+[OK] insta Merry Socks-mas - 홀리데이 삭 | https://www.instagram.com/p/DhMZ3rolLNh/ | req=comment | comment=ok(posted(홀리데이 기프트 삭스 우먼 3P - ))
+[OK] insta 또봉이통닭 - 또벤져스 둠스데이 최애 히어로 | https://www.instagram.com/p/DhO1cWnkjrl/ | req=follow,comment | follow=ok(profile_tap(179,893)) comment=ok(posted(또봉이통닭이 최애 히어로입니다!))
+[OK] insta 메노킨 - 30초 버블팩 올영 어워즈 축하  | https://www.instagram.com/p/DgzD7x0hY2L/ | req=follow,comment | follow=ok(profile_tap(179,1002)) comment=ok(posted(2026 올영 어워즈 MD's PIC))
+[OK] insta 하기스 - 크리스마스 행복 배달 댓글 이벤트 | https://www.instagram.com/p/DhUF59uPJ-g/ | req=comment | comment=ok(posted(우리 아기 애칭은 꿈돌이예요! 크리스))
 --- log_tail (latest 30) ---
-[2026-12-26 14:25:27] [PARTIAL/MISS] insta 하나손해보험 - 겨울철 건강 유지 나만의 관 | https://www.instagram.com/p/DhMQFOXPvaN/ | req=follow,like,comment | dump=miss(0_nodes focus=)
 [bot] awake pwr=
 [bot] open https://www.instagram.com/p/DhNG1iNkqc-/
 [2026-12-26 14:25:43] [PARTIAL/MISS] insta 크록스 코리아 - 크록스 색깔별 선물 댓글  | https://www.instagram.com/p/DhNG1iNkqc-/ | req=follow,comment | dump=miss(0_nodes focus=)
@@ -52,3 +51,4 @@ error=
 [bot] open https://www.instagram.com/direct/inbox/
 [2026-12-26 14:28:05] dm_hits=0
 [2026-12-26 14:28:05] end ok=0 fail=10 skip=0 no_spec=0 dm_hits=0 total_done=495
+[2026-12-26 14:28:07] [report] uploaded HTTP 200
