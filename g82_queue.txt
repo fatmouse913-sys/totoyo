@@ -1,14 +1,24 @@
 # G82 Termux 앱전용 이벤트 큐 (개인정보 없음, 공개 이벤트 링크만)
 # 형식: insta|URL|마감|제목|actions|comment_text  또는  naver|URL|마감|제목||
-# 최종 갱신: 2026-12-27 09:10 (아침 신규 10건 상단 반영, 12/26 만료 6건 제거, 어제 실패 3건 최상단 유지)
+# 최종 갱신: 2026-12-27 14:05 (낮 신규 10건 상단 반영, 만료 제거 0건, 직전 실패 5건 최상단 유지)
 insta|https://www.instagram.com/p/DhNG1iNkqc-/|12/27|크록스 코리아 - 크록스 색깔별 선물 댓글 이벤트|follow,comment|클래식 클로그 블랙을 가장 갖고 싶어요!
 insta|https://www.instagram.com/p/DhMokqOsG5Z|12/31|메노킨 - 홀리데이 2026 댓글 이벤트|follow,comment|올해 가장 잘 쓴 메노킨 제품은 30초 버블팩이에요! 거품이 풍성하고 세정력이 좋아서 만족스러웠어요.
 insta|https://www.instagram.com/reel/Dg6IN9SRfT5|12/31|GS25 - 허그데이 카페25 나 안아 댓글 이벤트|comment|참여완료!
 insta|https://www.instagram.com/p/Dg68zQyEWNo|12/28|서울드래곤시티 - 연말 GIVEAWAY 댓글 이벤트|follow,comment|올 한 해 가족과 함께한 여행 순간이 가장 기억에 남아요! 2027년에는 새로운 곳으로 떠나는 한 해가 되길 기대합니다.
+insta|https://www.instagram.com/reel/DggtSAynZ2g|12/30|케미프렌즈 - 크리스마스 팔로우 이벤트|follow,like,comment|올해 크리스마스에 받고 싶은 선물은 가족 모두가 함께 웃을 수 있는 따뜻한 시간이에요!
+insta|https://www.instagram.com/p/DhMUl1vGQdn/|12/27|기펠 - 2026 GIPFEL AWARDS 댓글 시상 이벤트|follow,like,comment|[추천] Z-Slim Blow 청소기 / 가벼워서 부모님께 딱이에요
+insta|https://www.instagram.com/p/DhRZeezhI3B/|12/28|뚜레쥬르 - 홀리데이 케이크 딸기 vs 초코 댓글 이벤트|follow,like,comment|🍓
+insta|https://www.instagram.com/p/DhR9p6ntKoE|12/30|HS효성더클래스 - 연말 소원 댓글 이벤트|follow,like,comment|2027년에는 가족 모두 건강하고 행복하게 지내는 한 해가 되길 바라요!
+insta|https://www.instagram.com/p/DhUgkQ-D24r/|12/30|부천시 - 크리스마스 받고 싶은 선물 댓글 이벤트|follow,comment|크리스마스에 받고 싶은 선물은 가족 모두 함께하는 따뜻한 시간이에요!
+insta|https://www.instagram.com/p/DhNI83GRbYG|12/30|청담추어정 - 따뜻한 안부 전하기 댓글 이벤트|follow,like,comment|부모님, 올해도 고생 많으셨어요! 내년에는 더 자주 찾아가고 건강하자고요❤️
+insta|https://www.instagram.com/p/DhUFgc2hEjw|12/30|자일렉 - 크리스마스 에어프라이어 선물 이벤트|follow,like,comment|참여 완료!
+insta|https://www.instagram.com/p/DhSr7_vEw-9/|12/31|비스킷 X BAS - 냄새 고민 공간 댓글 이벤트|comment|집 안에서 냄새 때문에 가장 고민인 공간은 주방이에요. 요리 냄새가 배어서 환기해도 금방 남아 있거든요.
+insta|https://www.instagram.com/p/DhSD99vPcm7|12/31|오트리푸드 - 크리스마스 딸기 위시리스트 댓글 이벤트|follow,like,comment|산타 할아버지! 딸기 청크잼으로 맛있는 딸기 케이크를 만들고 싶어요! 🍰
+insta|https://www.instagram.com/p/DhUGPkrhG9P|12/31|스니커즈 코리아 - 크리스마스 소원 댓글 이벤트|follow,comment|2027년에는 가족 모두 건강하고 행복하게 지내는 한 해가 되길 바라요!
+insta|https://www.instagram.com/p/DhU1O-LMRzF/|12/31|CU - 치트키 튀김폭탄튀김우동 기대평 댓글 이벤트|follow,comment|튀김폭탄튀김우동 기대돼요! 튀김 토핑이 듬뿍 올라가서 더 고소하고 맛있을 것 같아요.
 insta|https://www.instagram.com/p/DgyjYhNg4U_|12/28|홀리데이 인 인천 송도 - 새해 소망 댓글 이벤트|follow,like,comment|2026년은 가족 모두 건강하게 보낸 한 해였어요. 2027년에는 가족과 더 많은 시간을 보내는 한 해가 되길 바랍니다.
 insta|https://www.instagram.com/p/Dg7KHd7N8f1|12/28|RENUDOG - FOLLOW EVENT|follow,like,comment|리뉴독 응원합니다! 반려동물과 함께하는 더 나은 일상을 기대할게요.
 insta|https://www.instagram.com/p/Dgg3fpxj_vA|12/30|해운대 씨클라우드호텔 - 새해 여행 이야기 댓글 이벤트|follow,like,comment|2027년 새해에는 가족과 함께 해운대 바다를 보며 따뜻한 여행을 떠나고 싶어요!
-insta|https://www.instagram.com/reel/DggtSAynZ2g|12/30|케미프렌즈 - 크리스마스 팔로우 이벤트|follow,like,comment|올해 크리스마스에 받고 싶은 선물은 가족 모두가 함께 웃을 수 있는 따뜻한 시간이에요!
 insta|https://www.instagram.com/p/Dg9qD2Wn931|12/31|카드고릴라 - 새해 소원 댓글 이벤트|follow,comment|2027년에는 가족 모두 건강하고 행복한 한 해가 되었으면 좋겠어요!
 insta|https://www.instagram.com/p/DgYv0cwj87i|12/31|그레인온 - 연말 어워즈 댓글 이벤트|follow,comment|올해도 그레인온 덕분에 맛있게 챙겼어요. 내년에도 응원할게요!
 insta|https://www.instagram.com/p/Dg6apMqGCH_|12/31|키친아트 - 팔로우·새해 소망 댓글 이벤트|follow,comment|2027년에는 가족 모두 건강하고 행복하길 바라요!
