@@ -1,54 +1,54 @@
-started=2026-12-27 14:25:00
-ended=2026-12-27 14:31:37
-queue_lines=336
+started=2026-12-27 18:25:01
+ended=2026-12-27 18:31:30
+queue_lines=346
 ok=5
 fail=5
 skipped=0
 no_spec=0
 dm_hits=0
-total_done=519
+total_done=524
 error=
 --- dm_check ---
 (none)
 --- item_results (latest 40) ---
-[PARTIAL/MISS] insta 크록스 코리아 - 크록스 색깔별 선물 댓글  | https://www.instagram.com/p/DhNG1iNkqc-/ | req=follow,comment | dump=miss(0_nodes focus=mCurrentFocus=Window{aa559e5 u0 com.instagram.android/com.instagram.feed.urlhandler.MediaExternalUrl)
-[PARTIAL/MISS] insta 메노킨 - 홀리데이 2026 댓글 이벤트 | https://www.instagram.com/p/DhMokqOsG5Z | req=follow,comment | dump=miss(0_nodes focus=mCurrentFocus=Window{c0bce14 u0 com.instagram.android/com.instagram.feed.urlhandler.MediaExternalUrl)
-[PARTIAL/MISS] insta GS25 - 허그데이 카페25 나 안아 댓글 | https://www.instagram.com/reel/Dg6IN9SRfT5 | req=comment | dump=miss(0_nodes focus=mCurrentFocus=Window{d9274fc u0 com.instagram.android/instagram.features.clips.urlhandlers.clips.Cli)
-[PARTIAL/MISS] insta 서울드래곤시티 - 연말 GIVEAWAY 댓글 | https://www.instagram.com/p/Dg68zQyEWNo | req=follow,comment | dump=miss(0_nodes focus=mCurrentFocus=Window{5b98bb0 u0 com.instagram.android/com.instagram.feed.urlhandler.MediaExternalUrl)
-[PARTIAL/MISS] insta 케미프렌즈 - 크리스마스 팔로우 이벤트 | https://www.instagram.com/reel/DggtSAynZ2g | req=follow,like,comment | dump=miss(0_nodes focus=mCurrentFocus=Window{18505a9 u0 com.instagram.android/instagram.features.clips.urlhandlers.clips.Cli)
-[OK] insta 기펠 - 2026 GIPFEL AWARDS  | https://www.instagram.com/p/DhMUl1vGQdn/ | req=follow,like,comment | follow=ok(profile_tap(179,807)) like=ok(tap(60,1827)) comment=ok(posted([추천] Z-Slim Blow 청소기))
-[OK] insta 뚜레쥬르 - 홀리데이 케이크 딸기 vs 초코 | https://www.instagram.com/p/DhRZeezhI3B/ | req=follow,like,comment | follow=ok(profile_tap(257,771)) like=ok(tap(60,1777)) comment=ok(posted(🍓))
-[OK] insta HS효성더클래스 - 연말 소원 댓글 이벤트 | https://www.instagram.com/p/DhR9p6ntKoE | req=follow,like,comment | follow=ok(profile_tap(257,806)) like=ok(tap(60,1777)) comment=ok(posted(2027년에는 가족 모두 건강하고 행))
-[OK] insta 부천시 - 크리스마스 받고 싶은 선물 댓글  | https://www.instagram.com/p/DhUgkQ-D24r/ | req=follow,comment | follow=ok(profile_tap(257,852)) comment=ok(posted(크리스마스에 받고 싶은 선물은 가족 ))
-[OK] insta 청담추어정 - 따뜻한 안부 전하기 댓글 이벤 | https://www.instagram.com/p/DhNI83GRbYG | req=follow,like,comment | follow=ok(profile_tap(257,942)) like=ok(tap(60,1507)) comment=ok(posted(부모님, 올해도 고생 많으셨어요! 내))
+[PARTIAL/MISS] insta 크록스 코리아 - 크록스 색깔별 선물 댓글  | https://www.instagram.com/p/DhNG1iNkqc-/ | req=follow,comment | dump=miss(0_nodes focus=mCurrentFocus=Window{e8c6a82 u0 com.instagram.android/com.instagram.feed.urlhandler.MediaExternalUrl)
+[PARTIAL/MISS] insta 메노킨 - 홀리데이 2026 댓글 이벤트 | https://www.instagram.com/p/DhMokqOsG5Z | req=follow,comment | dump=miss(0_nodes focus=mCurrentFocus=Window{1f0a576 u0 com.instagram.android/com.instagram.feed.urlhandler.MediaExternalUrl)
+[PARTIAL/MISS] insta GS25 - 허그데이 카페25 나 안아 댓글 | https://www.instagram.com/reel/Dg6IN9SRfT5 | req=comment | dump=miss(0_nodes focus=mCurrentFocus=Window{96f9f73 u0 com.instagram.android/instagram.features.clips.urlhandlers.clips.Cli)
+[PARTIAL/MISS] insta 서울드래곤시티 - 연말 GIVEAWAY 댓글 | https://www.instagram.com/p/Dg68zQyEWNo | req=follow,comment | dump=miss(0_nodes focus=mCurrentFocus=Window{25c2f28 u0 com.instagram.android/com.instagram.feed.urlhandler.MediaExternalUrl)
+[PARTIAL/MISS] insta 케미프렌즈 - 크리스마스 팔로우 이벤트 | https://www.instagram.com/reel/DggtSAynZ2g | req=follow,like,comment | dump=miss(0_nodes focus=mCurrentFocus=Window{f954abb u0 com.instagram.android/instagram.features.clips.urlhandlers.clips.Cli)
+[OK] insta 지피덤 - 2026 어워즈 최애템 댓글 이벤 | https://www.instagram.com/p/DhUow0DBWQS/ | req=follow,comment | follow=ok(profile_tap(179,771)) comment=ok(posted(2026년 제 지피덤 최애템은 EGF))
+[OK] insta 평양묵시록 - 서울 시사회 초대 댓글 이벤트 | https://www.instagram.com/p/DhVn04VAY6o | req=comment | comment=ok(posted(2030년 평양의 권력 승계를 둘러싼))
+[OK] insta 호텔 더 보타닉 - 개관 2주년 팔로우·댓글 | https://www.instagram.com/p/DhJ7GtACLT8 | req=follow,comment | follow=ok(profile_tap(195,810)) comment=ok(posted(호텔 더 보타닉 개관 2주년을 진심으))
+[OK] insta lull 매거진 - 12월 FOLLOW EV | https://www.instagram.com/p/DgrmMkQlDiD | req=follow,comment | follow=ok(profile_tap(257,710)) comment=ok(posted(2027년 꼭 만들고 싶은 건강한 습))
+[OK] insta 푸르지오 - 2026 연말결산 댓글 이벤트 | https://www.instagram.com/p/DhPU3a8GKsI/ | req=follow,like,comment | follow=ok(profile_tap(257,887)) like=ok(tap(60,1827)) comment=ok(posted(① 푸르지오 앰버서더가 가장 기억에 ))
 --- log_tail (latest 30) ---
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhMUl1vGQdn/
+[bot] open https://www.instagram.com/p/DhUow0DBWQS/
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-27 14:28:09] [OK] insta 기펠 - 2026 GIPFEL AWARDS  | https://www.instagram.com/p/DhMUl1vGQdn/ | req=follow,like,comment | follow=ok(profile_tap(179,807)) like=ok(tap(60,1827)) comment=ok(posted([추천] Z-Slim Blow 청소기))
+[2026-12-27 18:28:11] [OK] insta 지피덤 - 2026 어워즈 최애템 댓글 이벤 | https://www.instagram.com/p/DhUow0DBWQS/ | req=follow,comment | follow=ok(profile_tap(179,771)) comment=ok(posted(2026년 제 지피덤 최애템은 EGF))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhRZeezhI3B/
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(542, 2225)
-[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-27 14:28:59] [OK] insta 뚜레쥬르 - 홀리데이 케이크 딸기 vs 초코 | https://www.instagram.com/p/DhRZeezhI3B/ | req=follow,like,comment | follow=ok(profile_tap(257,771)) like=ok(tap(60,1777)) comment=ok(posted(🍓))
-[bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhR9p6ntKoE
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(530, 2225)
-[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-27 14:29:46] [OK] insta HS효성더클래스 - 연말 소원 댓글 이벤트 | https://www.instagram.com/p/DhR9p6ntKoE | req=follow,like,comment | follow=ok(profile_tap(257,806)) like=ok(tap(60,1777)) comment=ok(posted(2027년에는 가족 모두 건강하고 행))
-[bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhUgkQ-D24r/
+[bot] open https://www.instagram.com/p/DhVn04VAY6o
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-27 14:30:31] [OK] insta 부천시 - 크리스마스 받고 싶은 선물 댓글  | https://www.instagram.com/p/DhUgkQ-D24r/ | req=follow,comment | follow=ok(profile_tap(257,852)) comment=ok(posted(크리스마스에 받고 싶은 선물은 가족 ))
+[2026-12-27 18:28:50] [OK] insta 평양묵시록 - 서울 시사회 초대 댓글 이벤트 | https://www.instagram.com/p/DhVn04VAY6o | req=comment | comment=ok(posted(2030년 평양의 권력 승계를 둘러싼))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhNI83GRbYG
+[bot] open https://www.instagram.com/p/DhJ7GtACLT8
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-27 14:31:20] [OK] insta 청담추어정 - 따뜻한 안부 전하기 댓글 이벤 | https://www.instagram.com/p/DhNI83GRbYG | req=follow,like,comment | follow=ok(profile_tap(257,942)) like=ok(tap(60,1507)) comment=ok(posted(부모님, 올해도 고생 많으셨어요! 내))
-[2026-12-27 14:31:27] checking dm inbox for win keywords...
+[2026-12-27 18:29:36] [OK] insta 호텔 더 보타닉 - 개관 2주년 팔로우·댓글 | https://www.instagram.com/p/DhJ7GtACLT8 | req=follow,comment | follow=ok(profile_tap(195,810)) comment=ok(posted(호텔 더 보타닉 개관 2주년을 진심으))
+[bot] awake pwr=
+[bot] open https://www.instagram.com/p/DgrmMkQlDiD
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
+[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
+[2026-12-27 18:30:20] [OK] insta lull 매거진 - 12월 FOLLOW EV | https://www.instagram.com/p/DgrmMkQlDiD | req=follow,comment | follow=ok(profile_tap(257,710)) comment=ok(posted(2027년 꼭 만들고 싶은 건강한 습))
+[bot] awake pwr=
+[bot] open https://www.instagram.com/p/DhPU3a8GKsI/
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
+[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
+[2026-12-27 18:31:10] [OK] insta 푸르지오 - 2026 연말결산 댓글 이벤트 | https://www.instagram.com/p/DhPU3a8GKsI/ | req=follow,like,comment | follow=ok(profile_tap(257,887)) like=ok(tap(60,1827)) comment=ok(posted(① 푸르지오 앰버서더가 가장 기억에 ))
+[2026-12-27 18:31:20] checking dm inbox for win keywords...
 [bot] awake pwr=
 [bot] open https://www.instagram.com/direct/inbox/
-[2026-12-27 14:31:37] dm_hits=0
-[2026-12-27 14:31:37] end ok=5 fail=5 skip=0 no_spec=0 dm_hits=0 total_done=519
+[2026-12-27 18:31:30] dm_hits=0
+[2026-12-27 18:31:30] end ok=5 fail=5 skip=0 no_spec=0 dm_hits=0 total_done=524
