@@ -1,12 +1,22 @@
 # G82 Termux 앱전용 이벤트 큐 (개인정보 없음, 공개 이벤트 링크만)
 # 형식: insta|URL|마감|제목|actions|comment_text  또는  naver|URL|마감|제목||
-# 최종 갱신: 2026-12-26 18:16 (저녁 신규 7건 상단 반영, 크록스 코리아 최상단 유지, 만료 제거 없음)
+# 최종 갱신: 2026-12-27 09:10 (아침 신규 10건 상단 반영, 12/26 만료 6건 제거, 어제 실패 3건 최상단 유지)
 insta|https://www.instagram.com/p/DhNG1iNkqc-/|12/27|크록스 코리아 - 크록스 색깔별 선물 댓글 이벤트|follow,comment|클래식 클로그 블랙을 가장 갖고 싶어요!
+insta|https://www.instagram.com/p/DhMokqOsG5Z|12/31|메노킨 - 홀리데이 2026 댓글 이벤트|follow,comment|올해 가장 잘 쓴 메노킨 제품은 30초 버블팩이에요! 거품이 풍성하고 세정력이 좋아서 만족스러웠어요.
+insta|https://www.instagram.com/reel/Dg6IN9SRfT5|12/31|GS25 - 허그데이 카페25 나 안아 댓글 이벤트|comment|참여완료!
+insta|https://www.instagram.com/p/Dg68zQyEWNo|12/28|서울드래곤시티 - 연말 GIVEAWAY 댓글 이벤트|follow,comment|올 한 해 가족과 함께한 여행 순간이 가장 기억에 남아요! 2027년에는 새로운 곳으로 떠나는 한 해가 되길 기대합니다.
+insta|https://www.instagram.com/p/DgyjYhNg4U_|12/28|홀리데이 인 인천 송도 - 새해 소망 댓글 이벤트|follow,like,comment|2026년은 가족 모두 건강하게 보낸 한 해였어요. 2027년에는 가족과 더 많은 시간을 보내는 한 해가 되길 바랍니다.
+insta|https://www.instagram.com/p/Dg7KHd7N8f1|12/28|RENUDOG - FOLLOW EVENT|follow,like,comment|리뉴독 응원합니다! 반려동물과 함께하는 더 나은 일상을 기대할게요.
+insta|https://www.instagram.com/p/Dgg3fpxj_vA|12/30|해운대 씨클라우드호텔 - 새해 여행 이야기 댓글 이벤트|follow,like,comment|2027년 새해에는 가족과 함께 해운대 바다를 보며 따뜻한 여행을 떠나고 싶어요!
+insta|https://www.instagram.com/reel/DggtSAynZ2g|12/30|케미프렌즈 - 크리스마스 팔로우 이벤트|follow,like,comment|올해 크리스마스에 받고 싶은 선물은 가족 모두가 함께 웃을 수 있는 따뜻한 시간이에요!
+insta|https://www.instagram.com/p/Dg9qD2Wn931|12/31|카드고릴라 - 새해 소원 댓글 이벤트|follow,comment|2027년에는 가족 모두 건강하고 행복한 한 해가 되었으면 좋겠어요!
+insta|https://www.instagram.com/p/DgYv0cwj87i|12/31|그레인온 - 연말 어워즈 댓글 이벤트|follow,comment|올해도 그레인온 덕분에 맛있게 챙겼어요. 내년에도 응원할게요!
+insta|https://www.instagram.com/p/Dg6apMqGCH_|12/31|키친아트 - 팔로우·새해 소망 댓글 이벤트|follow,comment|2027년에는 가족 모두 건강하고 행복하길 바라요!
+insta|https://www.instagram.com/reel/DhRUSucg16h|12/31|이사부크루즈 - 연말 팔로우 EVENT|follow,comment|참여완료
+insta|https://www.instagram.com/p/DhT_8R4CJPZ|12/31|현대리바트 - 크리스마스 디저트 고르기 댓글 이벤트|comment|찐빵 산타 케이크를 직접 만들어 보고 싶어요!
 insta|https://www.instagram.com/p/DhZj8eLoYI7/|12/29|투썸플레이스 - 2026 연말결산 최고의 제품 댓글 이벤트|follow,comment|올해 최고의 투썸 제품은 딸기 생크림 케이크였어요! 2027년에도 맛있는 디저트 기대할게요!
 insta|https://www.instagram.com/p/DhPcLYak4XM/|12/31|아임에코 - 홀리데이 2027 버킷리스트 댓글 이벤트|follow,comment|2027년 다이어리 첫 장에는 가족과 함께 국내 여행을 더 많이 가기로 적어두고 싶어요!
-insta|https://www.instagram.com/p/DhMokqOsG5Z|12/31|메노킨 - 홀리데이 2026 댓글 이벤트|follow,comment|올해 가장 잘 쓴 메노킨 제품은 30초 버블팩이에요! 거품이 풍성하고 세정력이 좋아서 만족스러웠어요.
 insta|https://www.instagram.com/p/DhSZmkkS8ps|12/31|닥터지 - 연말 선물 최애 제품·새해 소원 댓글 이벤트|follow,comment|닥터지 레드 블레미쉬 클리어 수딩 크림을 가장 좋아해요! 2027년 새해 소원은 가족 모두 건강한 한 해가 되는 것입니다.
-insta|https://www.instagram.com/reel/Dg6IN9SRfT5|12/31|GS25 - 허그데이 카페25 나 안아 댓글 이벤트|comment|참여완료!
 insta|https://www.instagram.com/p/DgXUi71EjHD|12/31|awèop - 크리스마스 기프트 댓글 이벤트|comment|참여완료!
 insta|https://www.instagram.com/p/Dg9qA0jE3mU|12/31|NC 다이노스 x NordVPN - 노드 2행시 이벤트|comment|노란 응원봉 들고 드디어 직관 가는 날!
 insta|https://www.instagram.com/p/DhC6eXXE-5a/|12/27|헬스무브×림데이 - 자기관리 루틴 댓글 이벤트|follow,like,comment|아침마다 따뜻한 물 한 잔 마시고 스트레칭하는 게 저만의 자기관리 루틴이에요!
@@ -122,12 +132,6 @@ insta|https://www.instagram.com/p/DhEdrswE9wZ/|1/8|사랑의달팽이 - 다시 �
 insta|https://www.instagram.com/p/DgttzC2kr5t/|1/9|헤이데이 매거진 - [헤이데이 매거진] 르메메 퍼 자켓 선물 댓글 이벤트
 insta|https://www.instagram.com/p/Dgy4y6aEhw2/|1/9|스타크루즈·드림크루즈 - 스타크루즈·드림크루즈 새해 여행 선물 이벤트
 insta|https://www.instagram.com/p/Dg7QscShup9/|1/31|바비톡 - 바비톡 이기적 캐스팅 챌린지: 썸남 편
-insta|https://www.instagram.com/p/DhHPdpkCJ0p/|12/26|온뉴 매거진 - 온뉴×바닐라코 2-STEP 모닝 프렙 루틴 댓글 이벤트
-insta|https://www.instagram.com/p/DhCf_TDR6cD/|12/26|엑셀비프 - 엑셀비프 20k 팔로워 달성 기념 이벤트
-insta|https://www.instagram.com/p/Dg_7dPuyIjB/|12/26|크리스피프레시 - 크리스피프레시 저당덮밥 네 글자 기대평 이벤트
-insta|https://www.instagram.com/p/Dg_kTyhy1Ap/|12/26|차바코코 - 차바 코코와 함께하는 달콤한 연말 스무디 이벤트
-insta|https://www.instagram.com/p/Dgdk94kkoRB|12/26|데일리홈케어 - 크리스마스 초성퀴즈 팔로워 감사 이벤트
-insta|https://www.instagram.com/p/DhHgvtDxInX|12/26|카운트다운 부산 - 대마도행 배를 잡아라! 캡처 이벤트
 insta|https://www.instagram.com/p/Dgdrz7EjxaA|12/27|국립세종도서관 - [국립세종도서관] 개관 12주년 12자 축하댓글로 커피 받자 이벤트
 insta|https://www.instagram.com/p/DhEtgH3hFBq/|12/27|일드프랑스 - [일드프랑스] 크리스마스 미니 브리치즈 레시피 댓글 이벤트
 insta|https://www.instagram.com/p/DhFHBk7D9yh/|12/27|해양수산과학기술진흥원 - [해양수산과학기술진흥원] 하반기 SNS 채널 만족도 조사 이벤트
