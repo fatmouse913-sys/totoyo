@@ -1,11 +1,21 @@
 # G82 Termux 앱전용 이벤트 큐 (개인정보 없음, 공개 이벤트 링크만)
 # 형식: insta|URL|마감|제목|actions|comment_text  또는  naver|URL|마감|제목||
-# 최종 갱신: 2026-12-27 14:05 (낮 신규 10건 상단 반영, 만료 제거 0건, 직전 실패 5건 최상단 유지)
+# 최종 갱신: 2026-12-27 18:05 (저녁 신규 인스타 7·스레드 3 = 10건 상단 추가, 만료 제거 0건, 직전 실패 5건 최상단 유지)
 insta|https://www.instagram.com/p/DhNG1iNkqc-/|12/27|크록스 코리아 - 크록스 색깔별 선물 댓글 이벤트|follow,comment|클래식 클로그 블랙을 가장 갖고 싶어요!
 insta|https://www.instagram.com/p/DhMokqOsG5Z|12/31|메노킨 - 홀리데이 2026 댓글 이벤트|follow,comment|올해 가장 잘 쓴 메노킨 제품은 30초 버블팩이에요! 거품이 풍성하고 세정력이 좋아서 만족스러웠어요.
 insta|https://www.instagram.com/reel/Dg6IN9SRfT5|12/31|GS25 - 허그데이 카페25 나 안아 댓글 이벤트|comment|참여완료!
 insta|https://www.instagram.com/p/Dg68zQyEWNo|12/28|서울드래곤시티 - 연말 GIVEAWAY 댓글 이벤트|follow,comment|올 한 해 가족과 함께한 여행 순간이 가장 기억에 남아요! 2027년에는 새로운 곳으로 떠나는 한 해가 되길 기대합니다.
 insta|https://www.instagram.com/reel/DggtSAynZ2g|12/30|케미프렌즈 - 크리스마스 팔로우 이벤트|follow,like,comment|올해 크리스마스에 받고 싶은 선물은 가족 모두가 함께 웃을 수 있는 따뜻한 시간이에요!
+insta|https://www.instagram.com/p/DhUow0DBWQS/|1/3|지피덤 - 2026 어워즈 최애템 댓글 이벤트|follow,comment|2026년 제 지피덤 최애템은 EGF 스킨 베리어 인텐시브 크림이에요! 건조한 겨울에도 피부 장벽이 촉촉하고 든든하게 유지돼서 가장 좋아합니다.
+insta|https://www.instagram.com/p/DhVn04VAY6o|12/31|평양묵시록 - 서울 시사회 초대 댓글 이벤트|comment|2030년 평양의 권력 승계를 둘러싼 김주혜와 김여경의 후계 다툼이 어떤 구원 이야기로 이어질지 궁금해요!
+insta|https://www.instagram.com/p/DhJ7GtACLT8|1/3|호텔 더 보타닉 - 개관 2주년 팔로우·댓글 이벤트|follow,comment|호텔 더 보타닉 개관 2주년을 진심으로 축하드려요! 앞으로도 특별한 추억을 많이 만들어 주세요.
+insta|https://www.instagram.com/p/DgrmMkQlDiD|12/28|lull 매거진 - 12월 FOLLOW EVENT|follow,comment|2027년 꼭 만들고 싶은 건강한 습관은 매일 30분 걷기예요! 가족과 함께 꾸준히 실천해 보고 싶어요.
+insta|https://www.instagram.com/p/DhPU3a8GKsI/|12/31|푸르지오 - 2026 연말결산 댓글 이벤트|follow,like,comment|① 푸르지오 앰버서더가 가장 기억에 남아요! 다양한 단지와 일상 이야기를 생생하게 전해줘서 좋았습니다.
+insta|https://www.instagram.com/p/DhPlHKFvG6m|12/31|엠디스픽 - 크리스마스 핸드케어 선물 댓글 이벤트|follow,like,comment|4. 더마 쉴드 리페어 밤 (NEW) 받고 싶어요!
+insta|https://www.instagram.com/p/DhR_JUVCXGI/|12/31|베베허그 - 2주년 축하 댓글 이벤트|follow,comment|베베허그 2주년 축하해요! 부드러운 촉감과 좋은 품질 덕분에 2027년에도 더 기대됩니다.
+threads|https://www.threads.com/@cleare_official/post/DhZ6DQoIAFa|12/29|클레아레 - 스레드 팔로워 100명 돌파 기념 댓글 이벤트|follow,comment|올해 정말 고생 많았어, 내년에는 더 웃고 행복하자!
+threads|https://www.threads.com/@toolif.official/post/DhUz3tGoVlE|12/30|툴리프 - 메리 크리스마스 홀리데이 이벤트|follow,like,comment|메리 크리스마스! 툴리프
+threads|https://www.threads.com/@kkaeal.news/post/DhbiXbUE0MN|1/15|깨알뉴스 - 메가MGC커피 아메리카노 5명 추첨 이벤트 2탄|follow,like,comment|참여완료! 깨알뉴스 응원합니다.
 insta|https://www.instagram.com/p/DhMUl1vGQdn/|12/27|기펠 - 2026 GIPFEL AWARDS 댓글 시상 이벤트|follow,like,comment|[추천] Z-Slim Blow 청소기 / 가벼워서 부모님께 딱이에요
 insta|https://www.instagram.com/p/DhRZeezhI3B/|12/28|뚜레쥬르 - 홀리데이 케이크 딸기 vs 초코 댓글 이벤트|follow,like,comment|🍓
 insta|https://www.instagram.com/p/DhR9p6ntKoE|12/30|HS효성더클래스 - 연말 소원 댓글 이벤트|follow,like,comment|2027년에는 가족 모두 건강하고 행복하게 지내는 한 해가 되길 바라요!
