@@ -1,54 +1,54 @@
-started=2026-12-26 18:25:00
-ended=2026-12-26 18:31:56
-queue_lines=322
+started=2026-12-27 09:25:01
+ended=2026-12-27 09:31:43
+queue_lines=326
 ok=5
 fail=5
-skipped=62
+skipped=0
 no_spec=0
 dm_hits=0
-total_done=509
+total_done=514
 error=
 --- dm_check ---
 (none)
 --- item_results (latest 40) ---
-[PARTIAL/MISS] insta 크록스 코리아 - 크록스 색깔별 선물 댓글  | https://www.instagram.com/p/DhNG1iNkqc-/ | req=follow,comment | dump=miss(0_nodes focus=mCurrentFocus=Window{fd02057 u0 com.instagram.android/com.instagram.feed.urlhandler.MediaExternalUrl)
-[OK] insta 투썸플레이스 - 2026 연말결산 최고의 제 | https://www.instagram.com/p/DhZj8eLoYI7/ | req=follow,comment | follow=ok(profile_tap(179,703)) comment=ok(posted(올해 최고의 투썸 제품은 딸기 생크림))
-[OK] insta 아임에코 - 홀리데이 2027 버킷리스트 댓 | https://www.instagram.com/p/DhPcLYak4XM/ | req=follow,comment | follow=ok(profile_tap(179,860)) comment=ok(posted(2027년 다이어리 첫 장에는 가족과))
-[PARTIAL/MISS] insta 메노킨 - 홀리데이 2026 댓글 이벤트 | https://www.instagram.com/p/DhMokqOsG5Z | req=follow,comment | dump=miss(0_nodes focus=mCurrentFocus=Window{bd6b291 u0 com.instagram.android/com.instagram.feed.urlhandler.MediaExternalUrl)
-[OK] insta 닥터지 - 연말 선물 최애 제품·새해 소원  | https://www.instagram.com/p/DhSZmkkS8ps | req=follow,comment | follow=ok(profile_tap(179,938)) comment=ok(posted(닥터지 레드 블레미쉬 클리어 수딩 크))
-[PARTIAL/MISS] insta GS25 - 허그데이 카페25 나 안아 댓글 | https://www.instagram.com/reel/Dg6IN9SRfT5 | req=comment | dump=miss(0_nodes focus=mCurrentFocus=Window{7514b74 u0 com.instagram.android/instagram.features.clips.urlhandlers.clips.Cli)
-[OK] insta awèop - 크리스마스 기프트 댓글 이벤트 | https://www.instagram.com/p/DgXUi71EjHD | req=comment | comment=ok(posted(참여완료!))
-[OK] insta NC 다이노스 x NordVPN - 노드 2 | https://www.instagram.com/p/Dg9qA0jE3mU | req=comment | comment=ok(posted(노란 응원봉 들고 드디어 직관 가는 ))
-[PARTIAL/MISS] insta 벨라토익 - ETS 토익 기출문제집 나눔 댓 | https://www.instagram.com/p/DhTAQLqyGWp/ | req=follow,comment | follow=miss(follow_btn_not_found_on_profile(pn=74)) comment=ok(posted(겨울방학 목표는 토익 900점 달성입))
-[PARTIAL/MISS] insta 두호코퍼레이션 - 팔로워 7,000명 감사  | https://www.instagram.com/p/DhNRWhzE5HU/ | req=follow,comment | follow=miss(follow_btn_not_found_on_profile(pn=70)) comment=ok(posted(두픽 콘텐츠가 제일 재미있었어요! 앞))
+[PARTIAL/MISS] insta 크록스 코리아 - 크록스 색깔별 선물 댓글  | https://www.instagram.com/p/DhNG1iNkqc-/ | req=follow,comment | dump=miss(0_nodes focus=mCurrentFocus=Window{9c6b7bd u0 com.instagram.android/com.instagram.feed.urlhandler.MediaExternalUrl)
+[PARTIAL/MISS] insta 메노킨 - 홀리데이 2026 댓글 이벤트 | https://www.instagram.com/p/DhMokqOsG5Z | req=follow,comment | dump=miss(0_nodes focus=mCurrentFocus=Window{6c49841 u0 com.instagram.android/com.instagram.feed.urlhandler.MediaExternalUrl)
+[PARTIAL/MISS] insta GS25 - 허그데이 카페25 나 안아 댓글 | https://www.instagram.com/reel/Dg6IN9SRfT5 | req=comment | dump=miss(0_nodes focus=mCurrentFocus=Window{78fbea u0 com.instagram.android/instagram.features.clips.urlhandlers.clips.Clip)
+[PARTIAL/MISS] insta 서울드래곤시티 - 연말 GIVEAWAY 댓글 | https://www.instagram.com/p/Dg68zQyEWNo | req=follow,comment | dump=miss(0_nodes focus=mCurrentFocus=Window{7cf969c u0 com.instagram.android/com.instagram.feed.urlhandler.MediaExternalUrl)
+[OK] insta 홀리데이 인 인천 송도 - 새해 소망 댓글  | https://www.instagram.com/p/DgyjYhNg4U_ | req=follow,like,comment | follow=ok(profile_tap(257,846)) like=ok(tap(60,1777)) comment=ok(posted(2026년은 가족 모두 건강하게 보낸))
+[OK] insta RENUDOG - FOLLOW EVENT | https://www.instagram.com/p/Dg7KHd7N8f1 | req=follow,like,comment | follow=ok(profile_tap(257,886)) like=ok(tap(60,1867)) comment=ok(posted(리뉴독 응원합니다! 반려동물과 함께하))
+[OK] insta 해운대 씨클라우드호텔 - 새해 여행 이야기  | https://www.instagram.com/p/Dgg3fpxj_vA | req=follow,like,comment | follow=ok(profile_tap(257,852)) like=ok(tap(60,1827)) comment=ok(posted(2027년 새해에는 가족과 함께 해운))
+[PARTIAL/MISS] insta 케미프렌즈 - 크리스마스 팔로우 이벤트 | https://www.instagram.com/reel/DggtSAynZ2g | req=follow,like,comment | dump=miss(0_nodes focus=mCurrentFocus=Window{cc1d3ea u0 com.instagram.android/instagram.features.clips.urlhandlers.clips.Cli)
+[OK] insta 카드고릴라 - 새해 소원 댓글 이벤트 | https://www.instagram.com/p/Dg9qD2Wn931 | req=follow,comment | follow=ok(profile_tap(179,772)) comment=ok(posted(2027년에는 가족 모두 건강하고 행))
+[OK] insta 그레인온 - 연말 어워즈 댓글 이벤트 | https://www.instagram.com/p/DgYv0cwj87i | req=follow,comment | follow=ok(profile_tap(179,896)) comment=ok(posted(올해도 그레인온 덕분에 맛있게 챙겼어))
 --- log_tail (latest 30) ---
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-26 18:28:19] [OK] insta 닥터지 - 연말 선물 최애 제품·새해 소원  | https://www.instagram.com/p/DhSZmkkS8ps | req=follow,comment | follow=ok(profile_tap(179,938)) comment=ok(posted(닥터지 레드 블레미쉬 클리어 수딩 크))
+[2026-12-27 09:27:43] [OK] insta 홀리데이 인 인천 송도 - 새해 소망 댓글  | https://www.instagram.com/p/DgyjYhNg4U_ | req=follow,like,comment | follow=ok(profile_tap(257,846)) like=ok(tap(60,1777)) comment=ok(posted(2026년은 가족 모두 건강하게 보낸))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/reel/Dg6IN9SRfT5
-[2026-12-26 18:28:45] [PARTIAL/MISS] insta GS25 - 허그데이 카페25 나 안아 댓글 | https://www.instagram.com/reel/Dg6IN9SRfT5 | req=comment | dump=miss(0_nodes focus=mCurrentFocus=Window{7514b74 u0 com.instagram.android/instagram.features.clips.urlhandlers.clips.Cli)
-[bot] awake pwr=
-[bot] open https://www.instagram.com/p/DgXUi71EjHD
+[bot] open https://www.instagram.com/p/Dg7KHd7N8f1
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-26 18:29:22] [OK] insta awèop - 크리스마스 기프트 댓글 이벤트 | https://www.instagram.com/p/DgXUi71EjHD | req=comment | comment=ok(posted(참여완료!))
+[2026-12-27 09:28:32] [OK] insta RENUDOG - FOLLOW EVENT | https://www.instagram.com/p/Dg7KHd7N8f1 | req=follow,like,comment | follow=ok(profile_tap(257,886)) like=ok(tap(60,1867)) comment=ok(posted(리뉴독 응원합니다! 반려동물과 함께하))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/Dg9qA0jE3mU
+[bot] open https://www.instagram.com/p/Dgg3fpxj_vA
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-26 18:29:59] [OK] insta NC 다이노스 x NordVPN - 노드 2 | https://www.instagram.com/p/Dg9qA0jE3mU | req=comment | comment=ok(posted(노란 응원봉 들고 드디어 직관 가는 ))
+[2026-12-27 09:29:23] [OK] insta 해운대 씨클라우드호텔 - 새해 여행 이야기  | https://www.instagram.com/p/Dgg3fpxj_vA | req=follow,like,comment | follow=ok(profile_tap(257,852)) like=ok(tap(60,1827)) comment=ok(posted(2027년 새해에는 가족과 함께 해운))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhTAQLqyGWp/
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(530, 1345)
-[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-26 18:30:46] [PARTIAL/MISS] insta 벨라토익 - ETS 토익 기출문제집 나눔 댓 | https://www.instagram.com/p/DhTAQLqyGWp/ | req=follow,comment | follow=miss(follow_btn_not_found_on_profile(pn=74)) comment=ok(posted(겨울방학 목표는 토익 900점 달성입))
+[bot] open https://www.instagram.com/reel/DggtSAynZ2g
+[2026-12-27 09:29:55] [PARTIAL/MISS] insta 케미프렌즈 - 크리스마스 팔로우 이벤트 | https://www.instagram.com/reel/DggtSAynZ2g | req=follow,like,comment | dump=miss(0_nodes focus=mCurrentFocus=Window{cc1d3ea u0 com.instagram.android/instagram.features.clips.urlhandlers.clips.Cli)
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhNRWhzE5HU/
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 1345)
+[bot] open https://www.instagram.com/p/Dg9qD2Wn931
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-26 18:31:36] [PARTIAL/MISS] insta 두호코퍼레이션 - 팔로워 7,000명 감사  | https://www.instagram.com/p/DhNRWhzE5HU/ | req=follow,comment | follow=miss(follow_btn_not_found_on_profile(pn=70)) comment=ok(posted(두픽 콘텐츠가 제일 재미있었어요! 앞))
-[2026-12-26 18:31:46] checking dm inbox for win keywords...
+[2026-12-27 09:30:39] [OK] insta 카드고릴라 - 새해 소원 댓글 이벤트 | https://www.instagram.com/p/Dg9qD2Wn931 | req=follow,comment | follow=ok(profile_tap(179,772)) comment=ok(posted(2027년에는 가족 모두 건강하고 행))
+[bot] awake pwr=
+[bot] open https://www.instagram.com/p/DgYv0cwj87i
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
+[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
+[2026-12-27 09:31:23] [OK] insta 그레인온 - 연말 어워즈 댓글 이벤트 | https://www.instagram.com/p/DgYv0cwj87i | req=follow,comment | follow=ok(profile_tap(179,896)) comment=ok(posted(올해도 그레인온 덕분에 맛있게 챙겼어))
+[2026-12-27 09:31:33] checking dm inbox for win keywords...
 [bot] awake pwr=
 [bot] open https://www.instagram.com/direct/inbox/
-[2026-12-26 18:31:56] dm_hits=0
-[2026-12-26 18:31:56] end ok=5 fail=5 skip=62 no_spec=0 dm_hits=0 total_done=509
+[2026-12-27 09:31:43] dm_hits=0
+[2026-12-27 09:31:43] end ok=5 fail=5 skip=0 no_spec=0 dm_hits=0 total_done=514
