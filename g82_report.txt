@@ -1,54 +1,54 @@
-started=2026-12-28 09:25:00
-ended=2026-12-28 09:32:08
-queue_lines=225
-ok=7
-fail=3
+started=2026-12-28 14:25:01
+ended=2026-12-28 14:32:23
+queue_lines=234
+ok=8
+fail=2
 skipped=0
 no_spec=0
 dm_hits=0
-total_done=531
+total_done=539
 error=
 --- dm_check ---
 (none)
 --- item_results (latest 40) ---
-[OK] insta 메노킨 - 홀리데이 2026 댓글 이벤트 | https://www.instagram.com/p/DhMokqOsG5Z | req=follow,comment | follow=skip(already_following_profile) comment=ok(posted(올해 가장 잘 쓴 메노킨 제품은 30))
-[PARTIAL/MISS] insta GS25 - 허그데이 카페25 나 안아 댓글 | https://www.instagram.com/reel/Dg6IN9SRfT5 | req=comment | dump=miss(0_nodes focus=mCurrentFocus=Window{e123e67 u0 com.instagram.android/instagram.features.clips.urlhandlers.clips.Cli)
-[OK] insta 서울드래곤시티 - 연말 GIVEAWAY 댓글 | https://www.instagram.com/p/Dg68zQyEWNo | req=follow,comment | follow=ok(profile_tap(179,887)) comment=ok(posted(올 한 해 가족과 함께한 여행 순간이))
-[PARTIAL/MISS] insta 케미프렌즈 - 크리스마스 팔로우 이벤트 | https://www.instagram.com/reel/DggtSAynZ2g | req=follow,like,comment | dump=miss(0_nodes focus=mCurrentFocus=Window{d17c1b4 u0 com.instagram.android/instagram.features.clips.urlhandlers.clips.Cli)
-[OK] insta 엠디스픽 - 크리스마스 핸드케어 선물 댓글  | https://www.instagram.com/p/DhPlHKFvG6m | req=follow,like,comment | follow=ok(profile_tap(179,771)) like=ok(tap(60,1777)) comment=ok(posted(4. 더마 쉴드 리페어 밤 (NEW)))
+[PARTIAL/MISS] insta 케미프렌즈 - 크리스마스 팔로우 이벤트 | https://www.instagram.com/reel/DggtSAynZ2g | req=follow,like,comment | dump=miss(0_nodes focus=mCurrentFocus=Window{9869cd9 u0 com.instagram.android/instagram.features.clips.urlhandlers.clips.Cli)
 [PARTIAL/MISS] insta 베베허그 - 2주년 축하 댓글 이벤트 | https://www.instagram.com/p/DhR_JUVCXGI/ | req=follow,comment | follow=miss(profile_not_found(n=27)) comment=miss(comment_btn_not_found(n=27))
-[OK] insta 고용노동부 - 고드래곤 연말 정책 댓글 이벤 | https://www.instagram.com/p/DhUybLCp9HA/ | req=follow,comment | follow=ok(profile_tap(257,853)) comment=ok(posted(올해 가장 기억에 남는 고용노동 정책))
-[OK] insta 투에이엔 - 연말 럭키박스 댓글 이벤트 | https://www.instagram.com/p/DhUq4ucha9m | req=follow,like,comment | follow=ok(profile_tap(179,790)) like=ok(tap(60,1777)) comment=ok(posted(쿨 set 받고 싶어요! 2027년에))
-[OK] insta 온유 X 슬로우허밍 - 향기템 댓글 이벤트 | https://www.instagram.com/p/DhUHbveHW5a/ | req=follow,like,comment | follow=skip(already_following_profile) like=ok(tap(60,1917)) comment=ok(posted(해리포터 X 올리브영 콜라보 기획 기))
-[OK] insta 호주청정램 - 부산 여행 취향 EVENT | https://www.instagram.com/p/DhO0tCGjZL4/ | req=follow,comment | follow=ok(profile_tap(257,728)) comment=ok(posted(A. 낭만 가득 오션뷰 여행 코스가 ))
+[OK] insta 트립홀릭 - 2027 여행지 댓글 EVENT | https://www.instagram.com/p/DhU7BIqElpl/ | req=follow,comment | follow=ok(profile_tap(257,1006)) comment=ok(posted(2027년에 가장 떠나고 싶은 여행지))
+[OK] insta LG CNS - 크리스마스 선물 댓글 이벤트 | https://www.instagram.com/p/DhPQIJXhzIW/ | req=follow,like,comment | follow=ok(profile_tap(257,727)) like=ok(tap(60,1777)) comment=ok(posted(매일 아침 일찍 출근하는 아빠에게 따))
+[OK] insta 커버앤커버 - 연말 팔로우 & 댓글 이벤트 | https://www.instagram.com/p/DhR5C3YqZZZ | req=follow,like,comment | follow=ok(profile_tap(257,796)) like=ok(tap(60,1861)) comment=ok(posted(커버앤커버 올 한 해 수고 많으셨어요))
+[OK] insta 포포즈 - 겨울 기부 댓글 이벤트 | https://www.instagram.com/p/Dg-TPzHoAVv/ | req=follow,comment | follow=ok(profile_tap(195,1041)) comment=ok(posted(🐾))
+[OK] insta 올리브영 - AMPERS&ONE 1집 응원  | https://www.instagram.com/p/DhefJ6zjh8q/ | req=comment | comment=ok(posted(앰퍼샌드원 1집 [PATHFINDER))
+[OK] insta 우리은행 - 2026 우리끼리 어워즈 댓글  | https://www.instagram.com/p/DheZYQUmJm-/ | req=follow,comment | follow=ok(profile_tap(179,813)) comment=ok(posted(올 한 해 월요일 아침을 이겨낸 나에))
+[OK] insta 웅진식품 - 2026 초록매실 덕후 정산서  | https://www.instagram.com/p/DheYSZuCRDv/ | req=follow,comment | follow=ok(profile_tap(179,899)) comment=ok(posted(2026 초록매실 덕후 정산서 6개 ))
+[OK] insta 백산수 - 너구링엔 백산수 댓글 이벤트 | https://www.instagram.com/p/DheYS5qtbUE/ | req=follow,like,comment | follow=ok(profile_tap(179,869)) like=ok(tap(60,1777)) comment=ok(posted(너구링엔 백산수))
 --- log_tail (latest 30) ---
-[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-28 09:28:12] [OK] insta 엠디스픽 - 크리스마스 핸드케어 선물 댓글  | https://www.instagram.com/p/DhPlHKFvG6m | req=follow,like,comment | follow=ok(profile_tap(179,771)) like=ok(tap(60,1777)) comment=ok(posted(4. 더마 쉴드 리페어 밤 (NEW)))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhR_JUVCXGI/
-[2026-12-28 09:28:36] [PARTIAL/MISS] insta 베베허그 - 2주년 축하 댓글 이벤트 | https://www.instagram.com/p/DhR_JUVCXGI/ | req=follow,comment | follow=miss(profile_not_found(n=27)) comment=miss(comment_btn_not_found(n=27))
-[bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhUybLCp9HA/
+[bot] open https://www.instagram.com/p/Dg-TPzHoAVv/
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-28 09:29:23] [OK] insta 고용노동부 - 고드래곤 연말 정책 댓글 이벤 | https://www.instagram.com/p/DhUybLCp9HA/ | req=follow,comment | follow=ok(profile_tap(257,853)) comment=ok(posted(올해 가장 기억에 남는 고용노동 정책))
+[2026-12-28 14:28:55] [OK] insta 포포즈 - 겨울 기부 댓글 이벤트 | https://www.instagram.com/p/Dg-TPzHoAVv/ | req=follow,comment | follow=ok(profile_tap(195,1041)) comment=ok(posted(🐾))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhUq4ucha9m
+[bot] open https://www.instagram.com/p/DhefJ6zjh8q/
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(542, 2225)
+[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
+[2026-12-28 14:29:33] [OK] insta 올리브영 - AMPERS&ONE 1집 응원  | https://www.instagram.com/p/DhefJ6zjh8q/ | req=comment | comment=ok(posted(앰퍼샌드원 1집 [PATHFINDER))
+[bot] awake pwr=
+[bot] open https://www.instagram.com/p/DheZYQUmJm-/
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(542, 2225)
+[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
+[2026-12-28 14:30:22] [OK] insta 우리은행 - 2026 우리끼리 어워즈 댓글  | https://www.instagram.com/p/DheZYQUmJm-/ | req=follow,comment | follow=ok(profile_tap(179,813)) comment=ok(posted(올 한 해 월요일 아침을 이겨낸 나에))
+[bot] awake pwr=
+[bot] open https://www.instagram.com/p/DheYSZuCRDv/
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-28 09:30:10] [OK] insta 투에이엔 - 연말 럭키박스 댓글 이벤트 | https://www.instagram.com/p/DhUq4ucha9m | req=follow,like,comment | follow=ok(profile_tap(179,790)) like=ok(tap(60,1777)) comment=ok(posted(쿨 set 받고 싶어요! 2027년에))
+[2026-12-28 14:31:10] [OK] insta 웅진식품 - 2026 초록매실 덕후 정산서  | https://www.instagram.com/p/DheYSZuCRDv/ | req=follow,comment | follow=ok(profile_tap(179,899)) comment=ok(posted(2026 초록매실 덕후 정산서 6개 ))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhUHbveHW5a/
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
+[bot] open https://www.instagram.com/p/DheYS5qtbUE/
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(542, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-28 09:31:00] [OK] insta 온유 X 슬로우허밍 - 향기템 댓글 이벤트 | https://www.instagram.com/p/DhUHbveHW5a/ | req=follow,like,comment | follow=skip(already_following_profile) like=ok(tap(60,1917)) comment=ok(posted(해리포터 X 올리브영 콜라보 기획 기))
-[bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhO0tCGjZL4/
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
-[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-28 09:31:48] [OK] insta 호주청정램 - 부산 여행 취향 EVENT | https://www.instagram.com/p/DhO0tCGjZL4/ | req=follow,comment | follow=ok(profile_tap(257,728)) comment=ok(posted(A. 낭만 가득 오션뷰 여행 코스가 ))
-[2026-12-28 09:31:58] checking dm inbox for win keywords...
+[2026-12-28 14:32:02] [OK] insta 백산수 - 너구링엔 백산수 댓글 이벤트 | https://www.instagram.com/p/DheYS5qtbUE/ | req=follow,like,comment | follow=ok(profile_tap(179,869)) like=ok(tap(60,1777)) comment=ok(posted(너구링엔 백산수))
+[2026-12-28 14:32:13] checking dm inbox for win keywords...
 [bot] awake pwr=
 [bot] open https://www.instagram.com/direct/inbox/
-[2026-12-28 09:32:08] dm_hits=0
-[2026-12-28 09:32:08] end ok=7 fail=3 skip=0 no_spec=0 dm_hits=0 total_done=531
+[2026-12-28 14:32:23] dm_hits=0
+[2026-12-28 14:32:23] end ok=8 fail=2 skip=0 no_spec=0 dm_hits=0 total_done=539
