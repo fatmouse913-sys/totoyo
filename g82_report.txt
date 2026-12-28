@@ -1,54 +1,54 @@
-started=2026-12-28 14:25:01
-ended=2026-12-28 14:32:23
-queue_lines=234
-ok=8
-fail=2
+started=2026-12-28 18:25:01
+ended=2026-12-28 18:31:08
+queue_lines=243
+ok=4
+fail=6
 skipped=0
 no_spec=0
 dm_hits=0
-total_done=539
+total_done=543
 error=
 --- dm_check ---
 (none)
 --- item_results (latest 40) ---
-[PARTIAL/MISS] insta 케미프렌즈 - 크리스마스 팔로우 이벤트 | https://www.instagram.com/reel/DggtSAynZ2g | req=follow,like,comment | dump=miss(0_nodes focus=mCurrentFocus=Window{9869cd9 u0 com.instagram.android/instagram.features.clips.urlhandlers.clips.Cli)
+[PARTIAL/MISS] insta 케미프렌즈 - 크리스마스 팔로우 이벤트 | https://www.instagram.com/reel/DggtSAynZ2g | req=follow,like,comment | dump=miss(0_nodes focus=mCurrentFocus=Window{a86a530 u0 com.instagram.android/instagram.features.clips.urlhandlers.clips.Cli)
 [PARTIAL/MISS] insta 베베허그 - 2주년 축하 댓글 이벤트 | https://www.instagram.com/p/DhR_JUVCXGI/ | req=follow,comment | follow=miss(profile_not_found(n=27)) comment=miss(comment_btn_not_found(n=27))
-[OK] insta 트립홀릭 - 2027 여행지 댓글 EVENT | https://www.instagram.com/p/DhU7BIqElpl/ | req=follow,comment | follow=ok(profile_tap(257,1006)) comment=ok(posted(2027년에 가장 떠나고 싶은 여행지))
-[OK] insta LG CNS - 크리스마스 선물 댓글 이벤트 | https://www.instagram.com/p/DhPQIJXhzIW/ | req=follow,like,comment | follow=ok(profile_tap(257,727)) like=ok(tap(60,1777)) comment=ok(posted(매일 아침 일찍 출근하는 아빠에게 따))
-[OK] insta 커버앤커버 - 연말 팔로우 & 댓글 이벤트 | https://www.instagram.com/p/DhR5C3YqZZZ | req=follow,like,comment | follow=ok(profile_tap(257,796)) like=ok(tap(60,1861)) comment=ok(posted(커버앤커버 올 한 해 수고 많으셨어요))
-[OK] insta 포포즈 - 겨울 기부 댓글 이벤트 | https://www.instagram.com/p/Dg-TPzHoAVv/ | req=follow,comment | follow=ok(profile_tap(195,1041)) comment=ok(posted(🐾))
-[OK] insta 올리브영 - AMPERS&ONE 1집 응원  | https://www.instagram.com/p/DhefJ6zjh8q/ | req=comment | comment=ok(posted(앰퍼샌드원 1집 [PATHFINDER))
-[OK] insta 우리은행 - 2026 우리끼리 어워즈 댓글  | https://www.instagram.com/p/DheZYQUmJm-/ | req=follow,comment | follow=ok(profile_tap(179,813)) comment=ok(posted(올 한 해 월요일 아침을 이겨낸 나에))
-[OK] insta 웅진식품 - 2026 초록매실 덕후 정산서  | https://www.instagram.com/p/DheYSZuCRDv/ | req=follow,comment | follow=ok(profile_tap(179,899)) comment=ok(posted(2026 초록매실 덕후 정산서 6개 ))
-[OK] insta 백산수 - 너구링엔 백산수 댓글 이벤트 | https://www.instagram.com/p/DheYS5qtbUE/ | req=follow,like,comment | follow=ok(profile_tap(179,869)) like=ok(tap(60,1777)) comment=ok(posted(너구링엔 백산수))
+[OK] insta CU - 포켓몬 핫초코 댓글 이벤트 | https://www.instagram.com/p/DheYSimBSnn/ | req=follow,comment | follow=ok(profile_tap(257,796)) comment=ok(posted(달달한 핫초코와 함께하고 싶은 포켓몬))
+[OK] insta 고용노동부 - 올해 가장 기억에 남는 순간  | https://www.instagram.com/p/DheYgN9B1j4/ | req=follow,comment | follow=skip(already_following_profile) comment=ok(posted(올해 가장 기억에 남는 순간은 아이들))
+[OK] insta 우지커피 - 700호점 달성 축하 댓글 이벤 | https://www.instagram.com/p/DheYhtwMdLN/ | req=follow,like,comment | follow=ok(profile_tap(179,849)) like=ok(tap(60,1777)) comment=ok(posted(우지커피 700호점 달성 진심으로 축))
+[OK] insta KT - 이음큐브 댓글 이벤트 | https://www.instagram.com/p/DheZ4glEwgW/ | req=follow,like,comment | follow=skip(already_following_profile) like=ok(tap(60,1827)) comment=ok(posted(이음큐브에게 가장 먼저 물어보고 싶은))
+[PARTIAL/MISS] threads 클레아레 - 스레드 팔로워 100명 돌파 기 | https://www.threads.com/@cleare_official/post/DhZ6DQoIAFa | req=follow,comment | follow=miss(follow_not_found(n=13)) comment=miss(reply_btn_not_found(n=13))
+[PARTIAL/MISS] threads 슈퍼투데이 - 공모전·이벤트 당첨 기억 댓글 | https://www.threads.com/@suto.co.kr/post/DhSWKxbk54D | req=follow,comment | follow=miss(follow_not_found(n=75)) comment=miss(post_btn_not_found(pn=50))
+[PARTIAL/MISS] threads 툴리프 - 메리 크리스마스 홀리데이 이벤트 | https://www.threads.com/@toolif.official/post/DhUz3tGoVlE | req=follow,like,comment | follow=miss(follow_not_found(n=71)) like=miss(like_not_found(n=71)) comment=miss(reply_btn_not_found(n=71))
+[PARTIAL/MISS] threads 해파리코퍼레이션 - 팔로우 이벤트 | https://www.threads.com/@haepari.corp/post/DhGrGMoDiU4 | req=follow,comment | follow=miss(follow_not_found(n=77)) comment=miss(post_btn_not_found(pn=51))
 --- log_tail (latest 30) ---
+[2026-12-28 18:27:19] [OK] insta 고용노동부 - 올해 가장 기억에 남는 순간  | https://www.instagram.com/p/DheYgN9B1j4/ | req=follow,comment | follow=skip(already_following_profile) comment=ok(posted(올해 가장 기억에 남는 순간은 아이들))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/Dg-TPzHoAVv/
+[bot] open https://www.instagram.com/p/DheYhtwMdLN/
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-28 14:28:55] [OK] insta 포포즈 - 겨울 기부 댓글 이벤트 | https://www.instagram.com/p/Dg-TPzHoAVv/ | req=follow,comment | follow=ok(profile_tap(195,1041)) comment=ok(posted(🐾))
+[2026-12-28 18:28:09] [OK] insta 우지커피 - 700호점 달성 축하 댓글 이벤 | https://www.instagram.com/p/DheYhtwMdLN/ | req=follow,like,comment | follow=ok(profile_tap(179,849)) like=ok(tap(60,1777)) comment=ok(posted(우지커피 700호점 달성 진심으로 축))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhefJ6zjh8q/
+[bot] open https://www.instagram.com/p/DheZ4glEwgW/
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(542, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-28 14:29:33] [OK] insta 올리브영 - AMPERS&ONE 1집 응원  | https://www.instagram.com/p/DhefJ6zjh8q/ | req=comment | comment=ok(posted(앰퍼샌드원 1집 [PATHFINDER))
+[2026-12-28 18:28:58] [OK] insta KT - 이음큐브 댓글 이벤트 | https://www.instagram.com/p/DheZ4glEwgW/ | req=follow,like,comment | follow=skip(already_following_profile) like=ok(tap(60,1827)) comment=ok(posted(이음큐브에게 가장 먼저 물어보고 싶은))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DheZYQUmJm-/
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(542, 2225)
-[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-28 14:30:22] [OK] insta 우리은행 - 2026 우리끼리 어워즈 댓글  | https://www.instagram.com/p/DheZYQUmJm-/ | req=follow,comment | follow=ok(profile_tap(179,813)) comment=ok(posted(올 한 해 월요일 아침을 이겨낸 나에))
+[bot] open https://www.threads.com/@cleare_official/post/DhZ6DQoIAFa
+[2026-12-28 18:29:17] [PARTIAL/MISS] threads 클레아레 - 스레드 팔로워 100명 돌파 기 | https://www.threads.com/@cleare_official/post/DhZ6DQoIAFa | req=follow,comment | follow=miss(follow_not_found(n=13)) comment=miss(reply_btn_not_found(n=13))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DheYSZuCRDv/
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
+[bot] open https://www.threads.com/@suto.co.kr/post/DhSWKxbk54D
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-28 14:31:10] [OK] insta 웅진식품 - 2026 초록매실 덕후 정산서  | https://www.instagram.com/p/DheYSZuCRDv/ | req=follow,comment | follow=ok(profile_tap(179,899)) comment=ok(posted(2026 초록매실 덕후 정산서 6개 ))
+[2026-12-28 18:29:52] [PARTIAL/MISS] threads 슈퍼투데이 - 공모전·이벤트 당첨 기억 댓글 | https://www.threads.com/@suto.co.kr/post/DhSWKxbk54D | req=follow,comment | follow=miss(follow_not_found(n=75)) comment=miss(post_btn_not_found(pn=50))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DheYS5qtbUE/
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(542, 2225)
+[bot] open https://www.threads.com/@toolif.official/post/DhUz3tGoVlE
+[2026-12-28 18:30:12] [PARTIAL/MISS] threads 툴리프 - 메리 크리스마스 홀리데이 이벤트 | https://www.threads.com/@toolif.official/post/DhUz3tGoVlE | req=follow,like,comment | follow=miss(follow_not_found(n=71)) like=miss(like_not_found(n=71)) comment=miss(reply_btn_not_found(n=71))
+[bot] awake pwr=
+[bot] open https://www.threads.com/@haepari.corp/post/DhGrGMoDiU4
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-28 14:32:02] [OK] insta 백산수 - 너구링엔 백산수 댓글 이벤트 | https://www.instagram.com/p/DheYS5qtbUE/ | req=follow,like,comment | follow=ok(profile_tap(179,869)) like=ok(tap(60,1777)) comment=ok(posted(너구링엔 백산수))
-[2026-12-28 14:32:13] checking dm inbox for win keywords...
+[2026-12-28 18:30:50] [PARTIAL/MISS] threads 해파리코퍼레이션 - 팔로우 이벤트 | https://www.threads.com/@haepari.corp/post/DhGrGMoDiU4 | req=follow,comment | follow=miss(follow_not_found(n=77)) comment=miss(post_btn_not_found(pn=51))
+[2026-12-28 18:30:58] checking dm inbox for win keywords...
 [bot] awake pwr=
 [bot] open https://www.instagram.com/direct/inbox/
-[2026-12-28 14:32:23] dm_hits=0
-[2026-12-28 14:32:23] end ok=8 fail=2 skip=0 no_spec=0 dm_hits=0 total_done=539
+[2026-12-28 18:31:08] dm_hits=0
+[2026-12-28 18:31:08] end ok=4 fail=6 skip=0 no_spec=0 dm_hits=0 total_done=543
