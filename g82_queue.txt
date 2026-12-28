@@ -1,16 +1,8 @@
 # G82 Termux 앱전용 이벤트 큐 (개인정보 없음, 공개 이벤트 링크만)
 # 형식: insta|URL|마감|제목|actions|comment_text  또는  naver|URL|마감|제목||
-# 최종 갱신: 2026-12-28 14:05 (낮: 만료 0건 · GS25 릴스는 원문 '태그' 조건 확인으로 제외 · 09:25 실패 2건·성공 7건 정리 · 신규 인스타 9·스레드 1 = 10건 추가)
+# 최종 갱신: 2026-12-28 18:05 (저녁: 만료 0건 · 14:25 실패 2건 유지 · 18:25 대기(CU·고용노동부·우지커피·KT + 스레드 4) 상단 유지 · 신규 인스타 9건 추가)
 insta|https://www.instagram.com/reel/DggtSAynZ2g|12/30|케미프렌즈 - 크리스마스 팔로우 이벤트|follow,like,comment|올해 크리스마스에 받고 싶은 선물은 가족 모두가 함께 웃을 수 있는 따뜻한 시간이에요!
 insta|https://www.instagram.com/p/DhR_JUVCXGI/|12/31|베베허그 - 2주년 축하 댓글 이벤트|follow,comment|베베허그 2주년 축하해요! 부드러운 촉감과 좋은 품질 덕분에 2027년에도 더 기대됩니다.
-insta|https://www.instagram.com/p/DhU7BIqElpl/|12/31|트립홀릭 - 2027 여행지 댓글 EVENT|follow,comment|2027년에 가장 떠나고 싶은 여행지는 일본 홋카이도예요! 가족과 함께 눈꽃을 보며 따뜻한 온천도 즐기고 싶습니다.
-insta|https://www.instagram.com/p/DhPQIJXhzIW/|12/31|LG CNS - 크리스마스 선물 댓글 이벤트|follow,like,comment|매일 아침 일찍 출근하는 아빠에게 따뜻한 목도리를 선물하고 싶어요!
-insta|https://www.instagram.com/p/DhR5C3YqZZZ|12/31|커버앤커버 - 연말 팔로우 & 댓글 이벤트|follow,like,comment|커버앤커버 올 한 해 수고 많으셨어요! 2027년에도 늘 응원합니다.
-insta|https://www.instagram.com/p/Dg-TPzHoAVv/|12/30|포포즈 - 겨울 기부 댓글 이벤트|follow,comment|🐾
-insta|https://www.instagram.com/p/DhefJ6zjh8q/|12/31|올리브영 - AMPERS&ONE 1집 응원 댓글 이벤트|comment|앰퍼샌드원 1집 [PATHFINDER] 컴백 진심으로 응원해요! 올리브영에서 만나는 단독 포토카드 특전도 기대됩니다 💙
-insta|https://www.instagram.com/p/DheZYQUmJm-/|12/31|우리은행 - 2026 우리끼리 어워즈 댓글 이벤트|follow,comment|올 한 해 월요일 아침을 이겨낸 나에게 ‘기적의 기상’ 상을 주고 싶어요! 2026년 정말 수고 많았습니다.
-insta|https://www.instagram.com/p/DheYSZuCRDv/|1/3|웅진식품 - 2026 초록매실 덕후 정산서 댓글 이벤트|follow,comment|2026 초록매실 덕후 정산서 6개 중 5개 해당돼요! 1.5L 병째 마시기는 아직 도전 중이지만 초록매실 찐 덕후 인정입니다 💚
-insta|https://www.instagram.com/p/DheYS5qtbUE/|1/3|백산수 - 너구링엔 백산수 댓글 이벤트|follow,like,comment|너구링엔 백산수
 insta|https://www.instagram.com/p/DheYSimBSnn/|1/4|CU - 포켓몬 핫초코 댓글 이벤트|follow,comment|달달한 핫초코와 함께하고 싶은 포켓몬 피규어는 하품하는 피카츄예요! 귀여워서 꼭 모으고 싶어요.
 insta|https://www.instagram.com/p/DheYgN9B1j4/|1/4|고용노동부 - 올해 가장 기억에 남는 순간 댓글 이벤트|follow,comment|올해 가장 기억에 남는 순간은 아이들과 함께 다녀온 가을 소풍이에요. 바쁜 일상 속에서 가족과 함께 웃으며 보낸 시간이라 더 소중했습니다.
 insta|https://www.instagram.com/p/DheYhtwMdLN/|1/4|우지커피 - 700호점 달성 축하 댓글 이벤트|follow,like,comment|우지커피 700호점 달성 진심으로 축하드려요! 1,000호점까지 함께 응원할게요 💚
@@ -19,9 +11,26 @@ threads|https://www.threads.com/@cleare_official/post/DhZ6DQoIAFa|12/29|클레�
 threads|https://www.threads.com/@suto.co.kr/post/DhSWKxbk54D|12/29|슈퍼투데이 - 공모전·이벤트 당첨 기억 댓글 이벤트|follow,comment|이벤트에 댓글로 참여해서 기프티콘을 받아본 순간이 가장 기억에 남아요! 작은 당첨의 기쁨이 일상을 더 즐겁게 해줘서 2027년에도 좋은 이벤트 많이 만나고 싶어요.
 threads|https://www.threads.com/@toolif.official/post/DhUz3tGoVlE|12/30|툴리프 - 메리 크리스마스 홀리데이 이벤트|follow,like,comment|메리 크리스마스! 툴리프
 threads|https://www.threads.com/@haepari.corp/post/DhGrGMoDiU4|12/30|해파리코퍼레이션 - 팔로우 이벤트|follow,comment|AI 직원들이 일하는 회사라니 정말 흥미로워요! 해파리코퍼레이션 응원합니다.
+insta|https://www.instagram.com/p/DhRYsigk2v1/|12/30|현대해상 - 2026 우리 가족 연말 시상식 댓글 이벤트|follow,comment|올 한 해 아이 셋을 돌보며 고생한 아내에게 '우리 집 최고의 요리왕상'을 주고 싶어요!
+insta|https://www.instagram.com/p/DgWNqggTJCV/|12/30|닷츠 - 뽀용치크 댓글 이벤트|follow,like,comment|02 쿨 핑크 쉬폰이 가장 끌려요! 수채화 발색이 예뻐서 꼭 써보고 싶어요.
+insta|https://www.instagram.com/p/DhS5nrlg6QD/|12/31|G마켓 - SUPER 마트&라이프 연말 장보기 댓글 이벤트|follow,like,comment|연말 필수 장보기템은 가족과 함께 끓여 먹을 떡국 재료와 과일이에요!
+insta|https://www.instagram.com/p/DhO2UJJycU5/|12/31|하루틴 - 막차의 막차 연말 댓글 이벤트|follow,comment|2026년 한 해 정말 수고 많으셨어요! 2027년에는 더 건강하고 웃음 가득한 한 해가 되길 응원합니다!
+insta|https://www.instagram.com/p/DhO3pZSg3Lh/|12/31|지커 - 네비게이션 목적지 댓글 이벤트|follow,like,comment|겨울 바다가 펼쳐지는 해안 도로를 따라 강릉으로 떠나고 싶어요!
+insta|https://www.instagram.com/reel/DhMrU6XDesg/|12/31|엘리하이 키즈 - 우리 아이에게 칭찬 한마디 댓글 이벤트|follow,comment|올 한 해 처음으로 혼자 신발을 신고 끝까지 잘해준 우리 아이가 정말 기특하고 멋져요!
+insta|https://www.instagram.com/p/Dhe75mYIkbQ/|1/3|위틀집 - 올해도 꼼꼼하게 양치 완료 댓글 이벤트|follow,comment|#고불소치약 우리 아이 첫 치약으로 위틀집 고불소치약 챙겨주고 싶어요!
+insta|https://www.instagram.com/p/Dhe6GVAE0v3/|1/4|데일리라이크 - 네쥬 오벌 플레이트 댓글 이벤트|follow,like,comment|우아한 곡선과 레터링이 매력적인 블룸이 더 끌려요! 연말 홈파티 식탁에 올려주고 싶어요.
+insta|https://www.instagram.com/p/Dhem1RmTtf7/|1/4|하림퍼스트키친 - 2027 다짐 댓글 이벤트|follow,comment|2027년에는 매일 30분 운동하고 가족 모두 건강하게 지내는 한 해로 만들고 싶어요!
 threads|https://www.threads.com/@alzzassok/post/DhYxLX1j2Th|12/30|알짜정보쏙 - 알짜 지원금 백과 오픈 이벤트|follow,like,comment|알짜 지원금 백과 오픈을 축하드려요! 생활에 도움이 되는 알짜 정보 많이 기대할게요.
 threads|https://www.threads.com/@bodylab.official/post/DhSGV8ilidG|1/6|바디랩 - 두유가 필요한 이유 댓글 이벤트|comment|아이 셋 키우는 아빠라 아침마다 정신없이 바빠서, 간편하게 영양을 챙길 수 있는 바디랩 두유가 꼭 필요해요!
 threads|https://www.threads.com/@kkaeal.news/post/DhbiXbUE0MN|1/15|깨알뉴스 - 메가MGC커피 아메리카노 5명 추첨 이벤트 2탄|follow,like,comment|참여완료! 깨알뉴스 응원합니다.
+insta|https://www.instagram.com/p/DhU7BIqElpl/|12/31|트립홀릭 - 2027 여행지 댓글 EVENT|follow,comment|2027년에 가장 떠나고 싶은 여행지는 일본 홋카이도예요! 가족과 함께 눈꽃을 보며 따뜻한 온천도 즐기고 싶습니다.
+insta|https://www.instagram.com/p/DhPQIJXhzIW/|12/31|LG CNS - 크리스마스 선물 댓글 이벤트|follow,like,comment|매일 아침 일찍 출근하는 아빠에게 따뜻한 목도리를 선물하고 싶어요!
+insta|https://www.instagram.com/p/DhR5C3YqZZZ|12/31|커버앤커버 - 연말 팔로우 & 댓글 이벤트|follow,like,comment|커버앤커버 올 한 해 수고 많으셨어요! 2027년에도 늘 응원합니다.
+insta|https://www.instagram.com/p/Dg-TPzHoAVv/|12/30|포포즈 - 겨울 기부 댓글 이벤트|follow,comment|🐾
+insta|https://www.instagram.com/p/DhefJ6zjh8q/|12/31|올리브영 - AMPERS&ONE 1집 응원 댓글 이벤트|comment|앰퍼샌드원 1집 [PATHFINDER] 컴백 진심으로 응원해요! 올리브영에서 만나는 단독 포토카드 특전도 기대됩니다 💙
+insta|https://www.instagram.com/p/DheZYQUmJm-/|12/31|우리은행 - 2026 우리끼리 어워즈 댓글 이벤트|follow,comment|올 한 해 월요일 아침을 이겨낸 나에게 ‘기적의 기상’ 상을 주고 싶어요! 2026년 정말 수고 많았습니다.
+insta|https://www.instagram.com/p/DheYSZuCRDv/|1/3|웅진식품 - 2026 초록매실 덕후 정산서 댓글 이벤트|follow,comment|2026 초록매실 덕후 정산서 6개 중 5개 해당돼요! 1.5L 병째 마시기는 아직 도전 중이지만 초록매실 찐 덕후 인정입니다 💚
+insta|https://www.instagram.com/p/DheYS5qtbUE/|1/3|백산수 - 너구링엔 백산수 댓글 이벤트|follow,like,comment|너구링엔 백산수
 insta|https://www.instagram.com/p/DhMokqOsG5Z|12/31|메노킨 - 홀리데이 2026 댓글 이벤트|follow,comment|올해 가장 잘 쓴 메노킨 제품은 30초 버블팩이에요! 거품이 풍성하고 세정력이 좋아서 만족스러웠어요.
 insta|https://www.instagram.com/p/Dg68zQyEWNo|12/28|서울드래곤시티 - 연말 GIVEAWAY 댓글 이벤트|follow,comment|올 한 해 가족과 함께한 여행 순간이 가장 기억에 남아요! 2027년에는 새로운 곳으로 떠나는 한 해가 되길 기대합니다.
 insta|https://www.instagram.com/p/DhPlHKFvG6m|12/31|엠디스픽 - 크리스마스 핸드케어 선물 댓글 이벤트|follow,like,comment|4. 더마 쉴드 리페어 밤 (NEW) 받고 싶어요!
