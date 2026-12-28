@@ -3,6 +3,8 @@ sys.path.insert(0, os.path.expanduser("~"))
 import bot
 
 DONE_FILE = os.path.expanduser("~/done_urls.txt")
+FAIL_FILE = os.path.expanduser("~/fail_counts.json")
+MAX_FAILS = 2
 LOG_FILE = os.path.expanduser("~/g82.log")
 TOKEN_FILE = os.path.expanduser("~/.gh_token")
 REPO = "fatmouse913-sys/totoyo"
@@ -22,6 +24,20 @@ def load_done():
 def save_done(key):
     with open(DONE_FILE, "a", encoding="utf-8") as f:
         f.write(key + "\n")
+
+def load_fails():
+    if not os.path.exists(FAIL_FILE):
+        return {}
+    try:
+        with open(FAIL_FILE, "r", encoding="utf-8") as f:
+            data = json.load(f)
+            return data if isinstance(data, dict) else {}
+    except Exception:
+        return {}
+
+def save_fails(fails):
+    with open(FAIL_FILE, "w", encoding="utf-8") as f:
+        json.dump(fails, f, ensure_ascii=False, indent=2)
 
 def fetch_queue():
     api = f"https://api.github.com/repos/{REPO}/contents/g82_queue.txt"
@@ -103,7 +119,8 @@ def main():
 
     started = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     done = load_done()
-    ok = fail = skipped = no_spec = 0
+    fails = load_fails()
+    ok = fail = skipped = skip_fail_limit = no_spec = 0
     err = ""
     details = []
     dm_hits = []
@@ -114,7 +131,7 @@ def main():
         items = [p for p in (parse_line(l) for l in lines) if p]
         queue_lines = len(items)
         bot.ensure_awake()
-        log(f"start queue={queue_lines} done={len(done)} limit={limit}")
+        log(f"start queue={queue_lines} done={len(done)} fails_tracked={len(fails)} limit={limit}")
 
         ran = 0
         for kind, url, deadline, title, actions, comment_text in items:
@@ -122,6 +139,9 @@ def main():
                 break
             if url in done:
                 skipped += 1
+                continue
+            if int(fails.get(url, 0)) >= MAX_FAILS:
+                skip_fail_limit += 1
                 continue
             if kind in ("insta", "threads"):
                 if not actions:
@@ -132,10 +152,15 @@ def main():
                 statuses = [v[0] for v in res.values()]
                 if any(s == "miss" for s in statuses):
                     fail += 1
-                    tag = "PARTIAL/MISS"
+                    fails[url] = int(fails.get(url, 0)) + 1
+                    save_fails(fails)
+                    tag = f"PARTIAL/MISS(try={fails[url]})"
                 else:
                     ok += 1
                     tag = "OK"
+                    if url in fails:
+                        del fails[url]
+                        save_fails(fails)
                     save_done(url)
                     done.add(url)
                 summary = " ".join(f"{k}={v[0]}({v[1]})" for k, v in res.items())
@@ -149,12 +174,17 @@ def main():
                 st = res["open"][0]
                 if st == "ok":
                     ok += 1
+                    if url in fails:
+                        del fails[url]
+                        save_fails(fails)
                     save_done(url)
                     done.add(url)
                     tag = "OK"
                 else:
                     fail += 1
-                    tag = "MISS"
+                    fails[url] = int(fails.get(url, 0)) + 1
+                    save_fails(fails)
+                    tag = f"MISS(try={fails[url]})"
                 line_out = f"[{tag}] naver {title[:24]} | {url}"
                 log(line_out)
                 details.append(line_out)
@@ -169,7 +199,7 @@ def main():
         log(f"fatal error: {err}")
 
     ended = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
-    log(f"end ok={ok} fail={fail} skip={skipped} no_spec={no_spec} dm_hits={len(dm_hits)} total_done={len(done)}")
+    log(f"end ok={ok} fail={fail} skip={skipped} skip_fail_limit={skip_fail_limit} no_spec={no_spec} dm_hits={len(dm_hits)} total_done={len(done)}")
 
     tail_lines = []
     if os.path.exists(LOG_FILE):
@@ -183,6 +213,7 @@ def main():
         f"ok={ok}",
         f"fail={fail}",
         f"skipped={skipped}",
+        f"skip_fail_limit={skip_fail_limit}",
         f"no_spec={no_spec}",
         f"dm_hits={len(dm_hits)}",
         f"total_done={len(done)}",

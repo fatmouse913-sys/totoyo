@@ -78,20 +78,39 @@ def center(bounds):
     x1, y1, x2, y2 = map(int, m.groups())
     return ((x1 + x2) // 2, (y1 + y2) // 2)
 
-def dump_nodes():
-    shell(f"rm -f {UI_XML}")
-    shell(f"uiautomator dump {UI_XML}")
-    r = shell(f"cat {UI_XML}")
-    raw = r.stdout or ""
-    if "<hierarchy" not in raw:
-        return []
-    nodes = []
-    for attr_str in re.findall(r"<node\b([^>]+?)/?>", raw):
-        d = {}
-        for k, v in re.findall(r'([\w-]+)="([^"]*)"', attr_str):
-            d[k] = html.unescape(v)
-        nodes.append(d)
-    return nodes
+def dump_nodes(retries=3, delay=1.8):
+    for attempt in range(max(1, retries)):
+        shell(f"rm -f {UI_XML}")
+        shell(f"uiautomator dump {UI_XML}")
+        r = shell(f"cat {UI_XML}")
+        raw = r.stdout or ""
+        if "<hierarchy" in raw:
+            nodes = []
+            for attr_str in re.findall(r"<node\b([^>]+?)/?>", raw):
+                d = {}
+                for k, v in re.findall(r'([\w-]+)="([^"]*)"', attr_str):
+                    d[k] = html.unescape(v)
+                nodes.append(d)
+            if nodes:
+                return nodes
+        if attempt + 1 < retries:
+            time.sleep(delay)
+    return []
+
+def summarize_hints(nodes, keywords, limit=8):
+    hits = []
+    kws = [k.lower() for k in keywords]
+    for nd in nodes:
+        rid = (nd.get("resource-id") or "").split("/")[-1]
+        t = (nd.get("text") or "").strip()[:20]
+        d = (nd.get("content-desc") or "").strip()[:20]
+        cls = (nd.get("class") or "").split(".")[-1]
+        blob = (rid + " " + t + " " + d + " " + cls).lower()
+        if any(k in blob for k in kws):
+            hits.append(f"{cls}:{rid}:{t}:{d}")
+            if len(hits) >= limit:
+                break
+    return hits
 
 def find_by_rid(nodes, rids):
     for n in nodes:
@@ -113,20 +132,53 @@ def find_exact_label(nodes, labels):
                 return n, c
     return None, None
 
+def find_partial_label(nodes, include_terms, exclude_terms=None, y_min=None, y_max=None, clickable_only=False):
+    inc = [x.lower() for x in include_terms]
+    exc = [x.lower() for x in (exclude_terms or [])]
+    for n in nodes:
+        if clickable_only and n.get("clickable") != "true":
+            continue
+        t = (n.get("text") or "").strip().lower()
+        d = (n.get("content-desc") or "").strip().lower()
+        blob = (t + " " + d).strip()
+        if not blob:
+            continue
+        if exc and any(e in blob for e in exc):
+            continue
+        if any(i in blob for i in inc):
+            c = center(n.get("bounds"))
+            if not c:
+                continue
+            if y_min is not None and c[1] < y_min:
+                continue
+            if y_max is not None and c[1] > y_max:
+                continue
+            return n, c
+    return None, None
+
 def do_like(nodes):
-    n, c = find_by_rid(nodes, ["com.instagram.android:id/row_feed_button_like"])
+    n, c = find_by_rid(nodes, [
+        "com.instagram.android:id/row_feed_button_like",
+        "clips_like_button",
+        "like_button",
+    ])
     if not n:
         n, c = find_exact_label(nodes, ["좋아요", "like", "좋아요 취소", "unlike"])
+    if not n:
+        n, c = find_partial_label(nodes, ["좋아요", "like"], exclude_terms=["좋아요 수", "likes"])
     if not n or not c:
+        log(f"insta_like_miss n={len(nodes)} hints={summarize_hints(nodes, ['like', '좋아요', 'heart'])}")
         return "miss", f"like_not_found(n={len(nodes)})"
-    desc = (n.get("content-desc") or "").strip()
-    if "취소" in desc or desc.lower() == "unlike" or n.get("selected") == "true":
+    desc = ((n.get("content-desc") or "") + " " + (n.get("text") or "")).strip()
+    if "취소" in desc or "unlike" in desc.lower() or n.get("selected") == "true":
         return "skip", "already_liked"
     tap(c[0], c[1], 1.0)
     return "ok", f"tap({c[0]},{c[1]})"
 
 def do_follow(nodes):
-    n, c = find_exact_label(nodes, ["팔로우", "follow"])
+    n, c = find_exact_label(nodes, ["팔로우", "follow", "팔로우하기"])
+    if not n:
+        n, c = find_partial_label(nodes, ["팔로우", "follow"], exclude_terms=["팔로잉", "following", "팔로워", "follower", "취소", "unfollow"])
     if n and c:
         tap(c[0], c[1], 1.2)
         return "ok", f"post_tap({c[0]},{c[1]})"
@@ -137,21 +189,26 @@ def do_follow(nodes):
     prof, pc = find_by_rid(nodes, [
         "com.instagram.android:id/row_feed_photo_profile_name",
         "com.instagram.android:id/row_feed_photo_profile_imageview",
+        "clips_author_username",
+        "clips_author_profile_pic",
     ])
     if not prof or not pc:
         for nd in nodes:
             rid = nd.get("resource-id") or ""
-            if "profile" in rid or "username" in rid:
+            if "profile" in rid or "username" in rid or "author" in rid:
                 pc = center(nd.get("bounds"))
-                if pc and pc[1] < 600:
+                if pc and pc[1] < 2100:
                     prof = nd
                     break
     if not prof or not pc:
+        log(f"insta_follow_miss n={len(nodes)} hints={summarize_hints(nodes, ['profile', 'username', 'author', 'follow', '팔로우'])}")
         return "miss", f"profile_not_found(n={len(nodes)})"
 
     tap(pc[0], pc[1], 2.5)
-    pnodes = dump_nodes()
-    fn, fc = find_exact_label(pnodes, ["팔로우", "follow"])
+    pnodes = dump_nodes(retries=3, delay=1.5)
+    fn, fc = find_exact_label(pnodes, ["팔로우", "follow", "팔로우하기"])
+    if not fn:
+        fn, fc = find_partial_label(pnodes, ["팔로우", "follow"], exclude_terms=["팔로잉", "following", "팔로워", "follower", "취소", "unfollow"])
     if fn and fc:
         tap(fc[0], fc[1], 1.2)
         key(4, 1.5)
@@ -160,6 +217,7 @@ def do_follow(nodes):
     key(4, 1.5)
     if fa:
         return "skip", "already_following_profile"
+    log(f"insta_profile_follow_miss pn={len(pnodes)} hints={summarize_hints(pnodes, ['follow', '팔로우', 'message', '메시지'])}")
     return "miss", f"follow_btn_not_found_on_profile(pn={len(pnodes)})"
 
 def _find_comment_box(cnodes):
@@ -189,10 +247,17 @@ def _find_comment_box(cnodes):
 def do_comment(nodes, comment_text):
     if not comment_text:
         return "skip", "empty_text"
-    n, c = find_by_rid(nodes, ["com.instagram.android:id/row_feed_button_comment"])
+    n, c = find_by_rid(nodes, [
+        "com.instagram.android:id/row_feed_button_comment",
+        "clips_comment_button",
+        "comment_button",
+    ])
     if not n:
-        n, c = find_exact_label(nodes, ["댓글 달기", "comment"])
+        n, c = find_exact_label(nodes, ["댓글 달기", "댓글", "comment"])
+    if not n:
+        n, c = find_partial_label(nodes, ["댓글", "comment"])
     if not n or not c:
+        log(f"insta_comment_btn_miss n={len(nodes)} hints={summarize_hints(nodes, ['comment', '댓글', 'reply'])}")
         return "miss", f"comment_btn_not_found(n={len(nodes)})"
     tap(c[0], c[1], 3.0)
 
@@ -264,14 +329,15 @@ def check_dm_wins():
     return hits
 
 def run_insta_event(url, actions, comment_text=""):
-    open_url(url, "com.instagram.android", wait=6)
+    is_reel = ("/reel/" in url or "/reels/" in url)
+    open_url(url, "com.instagram.android", wait=8 if is_reel else 6)
     res = {}
-    nodes = dump_nodes()
+    nodes = dump_nodes(retries=4, delay=2.0)
     if not nodes:
         return {"dump": ("miss", f"0_nodes focus={get_focus()}")}
     if "follow" in actions:
         res["follow"] = do_follow(nodes)
-        nodes = dump_nodes()
+        nodes = dump_nodes(retries=3, delay=1.5)
     if "like" in actions:
         res["like"] = do_like(nodes)
     if "comment" in actions:
@@ -279,39 +345,54 @@ def run_insta_event(url, actions, comment_text=""):
     return res
 
 def run_threads_event(url, actions, comment_text=""):
-    open_url(url, "com.instagram.barcelona", wait=6)
+    open_url(url, "com.instagram.barcelona", wait=7)
     res = {}
-    nodes = dump_nodes()
+    nodes = dump_nodes(retries=4, delay=2.0)
     if not nodes:
         return {"dump": ("miss", f"0_nodes focus={get_focus()}")}
 
     if "follow" in actions:
-        fn, fc = find_exact_label(nodes, ["팔로우", "follow"])
+        fn, fc = find_exact_label(nodes, ["팔로우", "follow", "팔로우하기"])
+        if not fn:
+            fn, fc = find_partial_label(nodes, ["팔로우", "follow"], exclude_terms=["팔로잉", "following", "팔로워", "follower", "취소", "unfollow"])
         if fn and fc:
             tap(fc[0], fc[1], 1.2)
             res["follow"] = ("ok", f"tap({fc[0]},{fc[1]})")
-            nodes = dump_nodes()
+            nodes = dump_nodes(retries=3, delay=1.5)
         else:
             fa, _ = find_exact_label(nodes, ["팔로잉", "following"])
-            res["follow"] = ("skip", "already_following") if fa else ("miss", f"follow_not_found(n={len(nodes)})")
+            if not fa:
+                fa, _ = find_partial_label(nodes, ["팔로잉", "following"])
+            if fa:
+                res["follow"] = ("skip", "already_following")
+            else:
+                log(f"threads_follow_miss n={len(nodes)} hints={summarize_hints(nodes, ['follow', '팔로우', 'profile', 'avatar'])}")
+                res["follow"] = ("miss", f"follow_not_found(n={len(nodes)})")
 
     if "like" in actions:
-        ln, lc = find_by_rid(nodes, ["feed_post_ufi_like_button"])
+        ln, lc = find_by_rid(nodes, ["feed_post_ufi_like_button", "like_button"])
+        if not ln:
+            ln, lc = find_exact_label(nodes, ["좋아요", "like", "좋아요 취소", "unlike"])
+        if not ln:
+            ln, lc = find_partial_label(nodes, ["좋아요", "like"], exclude_terms=["좋아요 수", "likes"])
         if ln and lc:
-            desc = (ln.get("content-desc") or "").strip()
+            desc = ((ln.get("content-desc") or "") + " " + (ln.get("text") or "")).strip()
             if "취소" in desc or "unlike" in desc.lower() or ln.get("selected") == "true":
                 res["like"] = ("skip", "already_liked")
             else:
                 tap(lc[0], lc[1], 1.0)
                 res["like"] = ("ok", f"tap({lc[0]},{lc[1]})")
         else:
+            log(f"threads_like_miss n={len(nodes)} hints={summarize_hints(nodes, ['like', '좋아요', 'heart', 'ufi'])}")
             res["like"] = ("miss", f"like_not_found(n={len(nodes)})")
 
     if "repost" in actions:
-        rn, rc = find_by_rid(nodes, ["feed_post_ufi_repost_button"])
+        rn, rc = find_by_rid(nodes, ["feed_post_ufi_repost_button", "repost_button"])
+        if not rn:
+            rn, rc = find_partial_label(nodes, ["리포스트", "repost"], exclude_terms=["취소"])
         if rn and rc:
             tap(rc[0], rc[1], 1.5)
-            snodes = dump_nodes()
+            snodes = dump_nodes(retries=3, delay=1.2)
             confirm, cc = find_exact_label(snodes, ["리포스트", "repost"])
             if confirm and cc:
                 tap(cc[0], cc[1], 1.2)
@@ -326,20 +407,34 @@ def run_threads_event(url, actions, comment_text=""):
         if not comment_text:
             res["comment"] = ("skip", "empty_text")
         else:
-            cn, cc = find_by_rid(nodes, ["feed_post_ufi_reply_button"])
+            cn, cc = find_by_rid(nodes, ["feed_post_ufi_reply_button", "reply_button", "comment_button"])
+            if not cn:
+                cn, cc = find_exact_label(nodes, ["답글", "댓글", "reply", "comment"])
+            if not cn:
+                cn, cc = find_partial_label(nodes, ["답글", "댓글", "reply", "comment"], exclude_terms=["답글 보기", "답글 작성"])
             if not cn or not cc:
+                log(f"threads_reply_btn_miss n={len(nodes)} hints={summarize_hints(nodes, ['reply', 'comment', '답글', '댓글', 'ufi'])}")
                 res["comment"] = ("miss", f"reply_btn_not_found(n={len(nodes)})")
             else:
                 tap(cc[0], cc[1], 2.0)
-                cnodes = dump_nodes()
                 box = bc = None
-                for nd in cnodes:
-                    if (nd.get("class") or "") == "android.widget.EditText":
-                        bc = center(nd.get("bounds"))
-                        if bc:
-                            box = nd
-                            break
+                cnodes = []
+                for _ in range(3):
+                    cnodes = dump_nodes(retries=2, delay=1.2)
+                    for nd in cnodes:
+                        cls = (nd.get("class") or "")
+                        if "EditText" in cls or "AutoCompleteTextView" in cls:
+                            bc = center(nd.get("bounds"))
+                            if bc:
+                                box = nd
+                                break
+                    if not box:
+                        box, bc = find_partial_label(cnodes, ["답글 추가", "답글 입력", "답글 달기", "reply"], y_min=300)
+                    if box and bc:
+                        break
+                    time.sleep(1.2)
                 if not box or not bc:
+                    log(f"threads_reply_input_miss cn={len(cnodes)} hints={summarize_hints(cnodes, ['edit', 'reply', '답글', 'input'])}")
                     key(4, 1.0)
                     res["comment"] = ("miss", f"reply_input_not_found(cn={len(cnodes)})")
                 else:
@@ -348,9 +443,14 @@ def run_threads_event(url, actions, comment_text=""):
                         key(4, 1.0); key(4, 1.0)
                         res["comment"] = ("miss", "adb_ime_input_failed")
                     else:
-                        pnodes = dump_nodes()
-                        pb, pbc = find_exact_label(pnodes, ["게시", "post", "답글 달기"])
+                        pnodes = dump_nodes(retries=3, delay=1.2)
+                        pb, pbc = find_exact_label(pnodes, ["게시", "post", "답글 달기", "올리기", "게시하기", "답글"])
+                        if not pb:
+                            pb, pbc = find_by_rid(pnodes, ["post_button", "submit_button", "send_button", "composer_post_button"])
+                        if not pb:
+                            pb, pbc = find_partial_label(pnodes, ["게시", "올리기", "post"], exclude_terms=["취소", "cancel", "게시물"], clickable_only=True)
                         if not pb or not pbc:
+                            log(f"threads_post_btn_miss pn={len(pnodes)} hints={summarize_hints(pnodes, ['post', 'submit', 'send', '게시', '올리', '답글', 'button'])}")
                             key(4, 1.0); key(4, 1.0)
                             res["comment"] = ("miss", f"post_btn_not_found(pn={len(pnodes)})")
                         else:
