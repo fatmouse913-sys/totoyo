@@ -459,6 +459,186 @@ def run_threads_event(url, actions, comment_text=""):
                             res["comment"] = ("ok", f"posted({comment_text[:20]})")
     return res
 
+
+def run_youtube_event(url, actions, comment_text=""):
+    res = {}
+    if not open_url(url, "com.google.android.youtube", wait=6):
+        return {a: ("miss", "open_failed") for a in actions}
+    # Pause video so uiautomator dump doesn't block on active playback surface
+    shell("input keyevent 127")
+    time.sleep(1.5)
+    nodes = dump_nodes(retries=3, delay=1.5)
+    if not nodes:
+        shell("input keyevent 127")
+        time.sleep(1.2)
+        nodes = dump_nodes(retries=3, delay=1.5)
+
+    if "sub" in actions or "follow" in actions:
+        ak = "sub" if "sub" in actions else "follow"
+        already, _ = find_partial_label(nodes, ["구독 중", "subscribed"], exclude_terms=["구독자"])
+        if already:
+            res[ak] = ("ok", "already_sub")
+        else:
+            sn, sc = find_partial_label(
+                nodes,
+                ["을(를) 구독합니다", "구독합니다", "subscribe to"],
+                exclude_terms=["구독 중", "구독자", "subscribed"],
+                clickable_only=True,
+            )
+            if not sn:
+                sn, sc = find_exact_label(nodes, ["구독", "subscribe"])
+            if sn and sc:
+                tap(sc[0], sc[1], 1.5)
+                res[ak] = ("ok", f"tap({sc[0]},{sc[1]})")
+            else:
+                log(f"yt_sub_miss n={len(nodes)} hints={summarize_hints(nodes, ['구독', 'subscribe'])}")
+                res[ak] = ("miss", f"sub_not_found(n={len(nodes)})")
+
+    if "like" in actions:
+        ln, lc = find_partial_label(
+            nodes,
+            ["이 동영상에 좋아요 표시", "좋아요 표시", "like this video"],
+            exclude_terms=["안함", "취소", "dislike", "unlike"],
+            clickable_only=True,
+        )
+        if not ln:
+            ln, lc = find_exact_label(nodes, ["좋아요", "like"])
+        if ln and lc:
+            tap(lc[0], lc[1], 1.2)
+            res["like"] = ("ok", f"tap({lc[0]},{lc[1]})")
+        else:
+            log(f"yt_like_miss n={len(nodes)} hints={summarize_hints(nodes, ['좋아요', 'like'])}")
+            res["like"] = ("miss", f"like_not_found(n={len(nodes)})")
+
+    if "comment" in actions:
+        if not comment_text:
+            res["comment"] = ("skip", "empty_text")
+        else:
+            cn, cc = find_partial_label(nodes, ["댓글", "comments", "comment"], exclude_terms=["좋아요", "구독"], y_min=900, clickable_only=True)
+            if not cn:
+                shell("input swipe 540 1600 540 900 350")
+                time.sleep(1.5)
+                nodes = dump_nodes(retries=3, delay=1.2)
+                cn, cc = find_partial_label(nodes, ["댓글", "comments", "comment"], exclude_terms=["좋아요", "구독"], clickable_only=True)
+            if not cn or not cc:
+                log(f"yt_cmt_open_miss n={len(nodes)} hints={summarize_hints(nodes, ['댓글', 'comment'])}")
+                res["comment"] = ("miss", f"cmt_section_not_found(n={len(nodes)})")
+            else:
+                tap(cc[0], cc[1], 2.0)
+                cnodes = dump_nodes(retries=3, delay=1.2)
+                box, bc = find_partial_label(cnodes, ["댓글 추가", "add a comment", "댓글 입력"], clickable_only=False)
+                if not box:
+                    for nd in cnodes:
+                        if "EditText" in (nd.get("class") or ""):
+                            bc = center(nd.get("bounds"))
+                            if bc:
+                                box = nd
+                                break
+                if not box or not bc:
+                    log(f"yt_cmt_box_miss cn={len(cnodes)} hints={summarize_hints(cnodes, ['댓글', 'comment', 'edit'])}")
+                    key(4, 1.0)
+                    res["comment"] = ("miss", f"cmt_box_not_found(cn={len(cnodes)})")
+                else:
+                    tap(bc[0], bc[1], 1.2)
+                    if not ime_input_text(comment_text):
+                        key(4, 1.0); key(4, 1.0)
+                        res["comment"] = ("miss", "adb_ime_input_failed")
+                    else:
+                        pnodes = dump_nodes(retries=3, delay=1.2)
+                        sb, sbc = find_partial_label(pnodes, ["댓글 보내기", "보내기", "send", "댓글 게시"], exclude_terms=["취소", "cancel"], clickable_only=True)
+                        if not sb:
+                            sb, sbc = find_by_rid(pnodes, ["send_button", "comment_send_button"])
+                        if not sb or not sbc:
+                            log(f"yt_cmt_send_miss pn={len(pnodes)} hints={summarize_hints(pnodes, ['보내기', 'send', '게시', 'comment'])}")
+                            key(4, 1.0); key(4, 1.0)
+                            res["comment"] = ("miss", f"send_btn_not_found(pn={len(pnodes)})")
+                        else:
+                            tap(sbc[0], sbc[1], 2.0)
+                            key(4, 1.0)
+                            res["comment"] = ("ok", f"posted({comment_text[:20]})")
+    return res
+
+
+def run_naver_event(url, actions, comment_text=""):
+    res = {}
+    if not open_url(url, "com.nhn.android.search", wait=8):
+        return {a: ("miss", "open_failed") for a in actions}
+    nodes = dump_nodes(retries=3, delay=1.8)
+    if not nodes:
+        shell("input swipe 540 1600 540 1000 300")
+        time.sleep(2.0)
+        nodes = dump_nodes(retries=3, delay=1.8)
+
+    if "follow" in actions:
+        already, _ = find_partial_label(nodes, ["이웃 중", "이웃관리", "서로이웃 중"])
+        if already:
+            res["follow"] = ("ok", "already_neighbor")
+        else:
+            fn, fc = find_exact_label(nodes, ["이웃추가"])
+            if not fn:
+                fn, fc = find_partial_label(nodes, ["이웃추가"], exclude_terms=["취소"], clickable_only=True)
+            if fn and fc:
+                tap(fc[0], fc[1], 1.5)
+                res["follow"] = ("ok", f"tap({fc[0]},{fc[1]})")
+            else:
+                log(f"naver_follow_miss n={len(nodes)} hints={summarize_hints(nodes, ['이웃', 'buddy'])}")
+                res["follow"] = ("miss", f"follow_not_found(n={len(nodes)})")
+
+    if "like" in actions:
+        ln, lc = find_partial_label(nodes, ["공감", "sympathy"], exclude_terms=["취소"], clickable_only=True)
+        if ln and lc:
+            tap(lc[0], lc[1], 1.2)
+            res["like"] = ("ok", f"tap({lc[0]},{lc[1]})")
+        else:
+            log(f"naver_like_miss n={len(nodes)} hints={summarize_hints(nodes, ['공감', 'sympathy', '좋아요', 'like'])}")
+            res["like"] = ("miss", f"like_not_found(n={len(nodes)})")
+
+    if "comment" in actions:
+        if not comment_text:
+            res["comment"] = ("skip", "empty_text")
+        else:
+            cn, cc = find_partial_label(nodes, ["댓글"], exclude_terms=["댓글이벤트", "#댓글", "남겨주세요", "공감"], y_min=1900, clickable_only=True)
+            if not cn:
+                cn, cc = find_partial_label(nodes, ["댓글"], exclude_terms=["댓글이벤트", "#댓글", "남겨주세요"], clickable_only=True)
+            if not cn or not cc:
+                log(f"naver_cmt_btn_miss n={len(nodes)} hints={summarize_hints(nodes, ['댓글', 'comment'])}")
+                res["comment"] = ("miss", f"cmt_btn_not_found(n={len(nodes)})")
+            else:
+                tap(cc[0], cc[1], 2.5)
+                cnodes = dump_nodes(retries=3, delay=1.5)
+                box, bc = None, None
+                for nd in cnodes:
+                    if "EditText" in (nd.get("class") or ""):
+                        bc = center(nd.get("bounds"))
+                        if bc:
+                            box = nd
+                            break
+                if not box:
+                    box, bc = find_partial_label(cnodes, ["댓글을 입력", "댓글 작성", "댓글 남기기", "댓글 입력"])
+                if not box or not bc:
+                    log(f"naver_cmt_box_miss cn={len(cnodes)} hints={summarize_hints(cnodes, ['댓글', 'edit', '입력', '등록'])}")
+                    key(4, 1.0)
+                    res["comment"] = ("miss", f"cmt_box_not_found(cn={len(cnodes)})")
+                else:
+                    tap(bc[0], bc[1], 1.2)
+                    if not ime_input_text(comment_text):
+                        key(4, 1.0); key(4, 1.0)
+                        res["comment"] = ("miss", "adb_ime_input_failed")
+                    else:
+                        pnodes = dump_nodes(retries=3, delay=1.2)
+                        sb, sbc = find_exact_label(pnodes, ["등록", "작성", "올리기"])
+                        if not sb:
+                            sb, sbc = find_partial_label(pnodes, ["등록", "submit"], exclude_terms=["취소"], clickable_only=True)
+                        if not sb or not sbc:
+                            log(f"naver_cmt_send_miss pn={len(pnodes)} hints={summarize_hints(pnodes, ['등록', '작성', 'submit'])}")
+                            key(4, 1.0); key(4, 1.0)
+                            res["comment"] = ("miss", f"submit_btn_not_found(pn={len(pnodes)})")
+                        else:
+                            tap(sbc[0], sbc[1], 2.0)
+                            key(4, 1.0)
+                            res["comment"] = ("ok", f"posted({comment_text[:20]})")
+    return res
+
 def run_naver_open(url):
     ok = open_url(url, "com.nhn.android.search", wait=5)
     return {"open": ("ok", "opened") if ok else ("miss", "open_failed")}
@@ -473,6 +653,20 @@ if __name__ == "__main__":
         acts = [x.strip() for x in (sys.argv[3] if len(sys.argv) > 3 else "like").split(",") if x.strip()]
         txt = sys.argv[4] if len(sys.argv) > 4 else ""
         out = run_insta_event(url, acts, txt)
+        back_to_termux()
+        print("[TEST]", json.dumps(out, ensure_ascii=False))
+    elif len(sys.argv) >= 3 and sys.argv[1] == "test_youtube":
+        url = sys.argv[2]
+        acts = [x.strip() for x in (sys.argv[3] if len(sys.argv) > 3 else "sub,like").split(",") if x.strip()]
+        txt = sys.argv[4] if len(sys.argv) > 4 else ""
+        out = run_youtube_event(url, acts, txt)
+        back_to_termux()
+        print("[TEST]", json.dumps(out, ensure_ascii=False))
+    elif len(sys.argv) >= 3 and sys.argv[1] == "test_naver":
+        url = sys.argv[2]
+        acts = [x.strip() for x in (sys.argv[3] if len(sys.argv) > 3 else "follow,like").split(",") if x.strip()]
+        txt = sys.argv[4] if len(sys.argv) > 4 else ""
+        out = run_naver_event(url, acts, txt)
         back_to_termux()
         print("[TEST]", json.dumps(out, ensure_ascii=False))
     elif len(sys.argv) >= 3 and sys.argv[1] == "test_threads":
