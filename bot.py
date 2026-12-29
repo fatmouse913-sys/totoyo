@@ -550,11 +550,35 @@ def run_youtube_event(url, actions, comment_text=""):
                         res["comment"] = ("miss", "adb_ime_input_failed")
                     else:
                         pnodes = dump_nodes(retries=3, delay=1.2)
-                        sb, sbc = find_partial_label(pnodes, ["댓글 보내기", "보내기", "send", "댓글 게시"], exclude_terms=["취소", "cancel"], clickable_only=True)
+                        sb, sbc = find_partial_label(pnodes, ["댓글 보내기", "보내기", "send", "댓글 게시", "작성", "올리기", "등록", "submit", "post"], exclude_terms=["취소", "cancel", "댓글 추가"], clickable_only=True)
                         if not sb:
-                            sb, sbc = find_by_rid(pnodes, ["send_button", "comment_send_button"])
+                            sb, sbc = find_by_rid(pnodes, ["send_button", "comment_send_button", "submit_button"])
+                        if not sb:
+                            # Fallback: paper-plane send icon sits directly to the right of the EditText on the same row
+                            edit_nd = next((nd for nd in pnodes if "EditText" in (nd.get("class") or "")), None)
+                            if edit_nd:
+                                em = re.match(r"\[(\d+),(\d+)\]\[(\d+),(\d+)\]", edit_nd.get("bounds") or "")
+                                if em:
+                                    ex2, ey1, ey2 = int(em.group(3)), int(em.group(2)), int(em.group(4))
+                                    ecy = (ey1 + ey2) // 2
+                                    cands = []
+                                    for nd in pnodes:
+                                        if nd.get("clickable") != "true":
+                                            continue
+                                        nm = re.match(r"\[(\d+),(\d+)\]\[(\d+),(\d+)\]", nd.get("bounds") or "")
+                                        if not nm:
+                                            continue
+                                        nx1, ny1, nx2, ny2 = map(int, nm.groups())
+                                        ncx, ncy = (nx1 + nx2) // 2, (ny1 + ny2) // 2
+                                        if ncx >= ex2 - 20 and abs(ncy - ecy) < 120:
+                                            cands.append((ncx, ncy, nd))
+                                    if cands:
+                                        cands.sort(key=lambda t: -t[0])
+                                        sbc = (cands[0][0], cands[0][1])
+                                        sb = cands[0][2]
+                                        log(f"yt_cmt_send_right_of_edit -> {sbc}")
                         if not sb or not sbc:
-                            log(f"yt_cmt_send_miss pn={len(pnodes)} hints={summarize_hints(pnodes, ['보내기', 'send', '게시', 'comment'])}")
+                            log(f"yt_cmt_send_miss pn={len(pnodes)} hints={summarize_hints(pnodes, ['보내기', 'send', '게시', 'comment', '작성', '등록', 'image', 'button'])}")
                             key(4, 1.0); key(4, 1.0)
                             res["comment"] = ("miss", f"send_btn_not_found(pn={len(pnodes)})")
                         else:
