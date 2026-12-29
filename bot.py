@@ -514,12 +514,15 @@ def run_youtube_event(url, actions, comment_text=""):
         if not comment_text:
             res["comment"] = ("skip", "empty_text")
         else:
-            cn, cc = find_partial_label(nodes, ["댓글", "comments", "comment"], exclude_terms=["좋아요", "구독"], y_min=900, clickable_only=True)
+            cn, cc = find_partial_label(nodes, ["댓글", "comments", "comment"], exclude_terms=["좋아요", "구독", "비디오"], y_min=900, clickable_only=False)
             if not cn:
-                shell("input swipe 540 1600 540 900 350")
-                time.sleep(1.5)
-                nodes = dump_nodes(retries=3, delay=1.2)
-                cn, cc = find_partial_label(nodes, ["댓글", "comments", "comment"], exclude_terms=["좋아요", "구독"], clickable_only=True)
+                for _ in range(2):
+                    shell("input swipe 540 1750 540 850 380")
+                    time.sleep(1.8)
+                    nodes = dump_nodes(retries=3, delay=1.2)
+                    cn, cc = find_partial_label(nodes, ["댓글", "comments", "comment"], exclude_terms=["좋아요", "구독", "비디오"], y_min=400, clickable_only=False)
+                    if cn:
+                        break
             if not cn or not cc:
                 log(f"yt_cmt_open_miss n={len(nodes)} hints={summarize_hints(nodes, ['댓글', 'comment'])}")
                 res["comment"] = ("miss", f"cmt_section_not_found(n={len(nodes)})")
@@ -564,8 +567,9 @@ def run_naver_event(url, actions, comment_text=""):
     if not open_url(url, "com.nhn.android.search", wait=8):
         return {a: ("miss", "open_failed") for a in actions}
     nodes = dump_nodes(retries=3, delay=1.8)
-    if not nodes:
-        shell("input swipe 540 1600 540 1000 300")
+    if len(nodes) < 80:
+        time.sleep(3.5)
+        shell("input swipe 540 1600 540 1100 300")
         time.sleep(2.0)
         nodes = dump_nodes(retries=3, delay=1.8)
 
@@ -626,7 +630,18 @@ def run_naver_event(url, actions, comment_text=""):
                             box = nd
                             break
                 if not box:
-                    box, bc = find_partial_label(cnodes, ["댓글을 입력", "댓글 작성", "댓글 남기기", "댓글 입력"])
+                    box, bc = find_partial_label(cnodes, ["댓글을 입력", "댓글 작성", "댓글 남기기", "댓글 입력", "댓글을 남", "쓰기", "입력해"])
+                if not box and len(cnodes) < 20:
+                    time.sleep(2.5)
+                    cnodes = dump_nodes(retries=3, delay=1.5)
+                    for nd in cnodes:
+                        if "EditText" in (nd.get("class") or ""):
+                            bc = center(nd.get("bounds"))
+                            if bc:
+                                box = nd
+                                break
+                    if not box:
+                        box, bc = find_partial_label(cnodes, ["댓글을 입력", "댓글 작성", "댓글 남기기", "댓글 입력", "댓글을 남", "쓰기", "입력해"])
                 if not box or not bc:
                     log(f"naver_cmt_box_miss cn={len(cnodes)} hints={summarize_hints(cnodes, ['댓글', 'edit', '입력', '등록'])}")
                     key(4, 1.0)
