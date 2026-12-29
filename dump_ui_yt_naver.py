@@ -8,45 +8,86 @@ TOKEN_FILE = os.path.expanduser("~/.gh_token")
 def sh(cmd):
     return subprocess.run(["adb", "shell", cmd], capture_output=True, text=True, encoding="utf-8", errors="replace").stdout or ""
 
-def dump_app(label, url, pkg, keywords, scroll_down=False):
-    out = [f"=== {label} ({pkg}) ===", f"url={url}"]
-    sh(f"am start -W -a android.intent.action.VIEW -p {pkg} -d '{url}'")
-    time.sleep(6)
-    focus = sh("dumpsys window | grep -E 'mCurrentFocus|mFocusedApp' | head -n 3").strip()
-    out.append(f"focus={focus}")
-    sh("rm -f /sdcard/ui.xml && uiautomator dump /sdcard/ui.xml")
+def dump_xml(compressed=False):
+    flag = "--compressed " if compressed else ""
+    sh("rm -f /sdcard/ui.xml")
+    res = sh(f"uiautomator dump {flag}/sdcard/ui.xml")
     raw = sh("cat /sdcard/ui.xml")
-    out.append(f"xml_len={len(raw)}")
-    hits = []
+    return raw, res.strip()[:120]
+
+def parse_nodes(raw):
+    nodes = []
     for attr in re.findall(r"<node\b([^>]+?)/?>", raw):
         d = {k: html.unescape(v) for k, v in re.findall(r'([\w-]+)="([^"]*)"', attr)}
-        t = (d.get("text") or "").strip()
-        cd = (d.get("content-desc") or "").strip()
-        rid = d.get("resource-id") or ""
-        b = d.get("bounds") or ""
-        clk = d.get("clickable") or ""
-        joined = (t + " " + cd + " " + rid).lower()
-        if any(k.lower() in joined for k in keywords) and len(t + cd) < 80:
-            hits.append(f"  {b} clk={clk} t={t!r} cd={cd!r} rid={rid}")
-    out.extend(hits[:60] if hits else ["  (no keyword hits)"])
-    if scroll_down:
-        sh("input swipe 540 1600 540 700 350")
-        time.sleep(2)
-        sh("rm -f /sdcard/ui.xml && uiautomator dump /sdcard/ui.xml")
-        raw2 = sh("cat /sdcard/ui.xml")
-        out.append(f"--- after scroll xml_len={len(raw2)} ---")
-        hits2 = []
-        for attr in re.findall(r"<node\b([^>]+?)/?>", raw2):
-            d = {k: html.unescape(v) for k, v in re.findall(r'([\w-]+)="([^"]*)"', attr)}
-            t = (d.get("text") or "").strip()
-            cd = (d.get("content-desc") or "").strip()
-            rid = d.get("resource-id") or ""
-            b = d.get("bounds") or ""
-            clk = d.get("clickable") or ""
-            joined = (t + " " + cd + " " + rid).lower()
-            if any(k.lower() in joined for k in keywords) and len(t + cd) < 80:
-                hits2.append(f"  {b} clk={clk} t={t!r} cd={cd!r} rid={rid}")
-        out.extend(hits2[:60] if hits2 else ["  (no keyword hits)"])
+        nodes.append(d)
+    return nodes
+
+def fmt(d):
+    return f"  {d.get('bounds','')} clk={d.get('clickable','')} t={d.get('text','')!r} cd={d.get('content-desc','')!r} rid={d.get('resource-id','')}"
+
+def dump_naver():
+    out = ["=== NAVER BOTTOM BAR + COMMENT ==="]
+    sh(f"am start -W -a android.intent.action.VIEW -p com.nhn.android.search -d '{NAVER_URL}'")
+    time.sleep(8)
+    raw, msg = dump_xml()
+    nodes = parse_nodes(raw)
+    out.append(f"xml_len={len(raw)} msg={msg}")
+    # Bottom bar nodes (y1 >= 2050)
+    bar = []
+    for d in nodes:
+        m = re.match(r"\[(\d+),(\d+)\]\[(\d+),(\d+)\]", d.get("bounds",""))
+        if m and int(m.group(2)) >= 2050 and int(m.group(4)) <= 2300:
+            if d.get("clickable") == "true" or d.get("text") or d.get("content-desc"):
+                bar.append(fmt(d))
+    out.append("--- bottom bar (y 2050..2300) ---")
+    out.extend(bar[:35] if bar else ["  (none)"])
+    # Try tapping comment button to inspect comment box
+    cmt = next((d for d in nodes if d.get("clickable") == "true" and re.match(r"^댓글(\s*\d+)?$", (d.get("text") or "").strip())), None)
+    if cmt:
+        m = re.match(r"\[(\d+),(\d+)\]\[(\d+),(\d+)\]", cmt["bounds"])
+        cx, cy = (int(m.group(1))+int(m.group(3)))//2, (int(m.group(2))+int(m.group(4)))//2
+        out.append(f"--- tap comment at ({cx},{cy}) ---")
+        sh(f"input tap {cx} {cy}")
+        time.sleep(3)
+        raw2, msg2 = dump_xml()
+        out.append(f"after tap xml_len={len(raw2)} msg={msg2}")
+        hits = []
+        for d in parse_nodes(raw2):
+            cls = d.get("class","")
+            j = (d.get("text","")+" "+d.get("content-desc","")+" "+d.get("resource-id","")+" "+cls).lower()
+            if any(k in j for k in ["edittext", "댓글", "등록", "입력", "작성", "write", "submit", "comment", "비밀"]):
+                hits.append(fmt(d))
+        out.extend(hits[:35] if hits else ["  (no hits)"])
+    return "\n".join(out)
+
+def dump_youtube():
+    out = ["=== YOUTUBE ==="]
+    sh(f"am start -W -a android.intent.action.VIEW -p com.google.android.youtube -d '{YT_URL}'")
+    time.sleep(6)
+    # Pause video so uiautomator dump stops blocking on playing surface
+    sh("input keyevent 127")
+    time.sleep(1.5)
+    raw, msg = dump_xml(compressed=False)
+    if len(raw) == 0:
+        sh("input keyevent 127")
+        time.sleep(1)
+        raw, msg = dump_xml(compressed=True)
+    if len(raw) == 0:
+        # Try tapping player center then pause button
+        sh("input tap 540 350")
+        time.sleep(1)
+        sh("input tap 540 350")
+        time.sleep(1)
+        raw, msg = dump_xml(compressed=True)
+    focus = sh("dumpsys window | grep -E 'mCurrentFocus' | head -n 2").strip()
+    out.append(f"focus={focus} xml_len={len(raw)} msg={msg}")
+    nodes = parse_nodes(raw)
+    hits = []
+    for d in nodes:
+        j = (d.get("text","")+" "+d.get("content-desc","")+" "+d.get("resource-id","")).lower()
+        if any(k in j for k in ["구독", "좋아요", "댓글", "subscribe", "like", "comment"]):
+            hits.append(fmt(d))
+    out.extend(hits[:40] if hits else ["  (no keyword hits)"])
     return "\n".join(out)
 
 def upload(text):
@@ -62,19 +103,14 @@ def upload(text):
             sha = json.loads(r.read().decode()).get("sha")
     except urllib.error.HTTPError as e:
         if e.code != 404:
-            print(f"[upload] sha err {e.code}")
             return
-    payload = {"message": "g82 ui dump (yt+naver)", "content": base64.b64encode(text.encode("utf-8")).decode("ascii"), "branch": "main"}
+    payload = {"message": "g82 ui dump v2 (yt paused + naver comment)", "content": base64.b64encode(text.encode("utf-8")).decode("ascii"), "branch": "main"}
     if sha:
         payload["sha"] = sha
     with urllib.request.urlopen(urllib.request.Request(api, data=json.dumps(payload).encode("utf-8"), headers=h, method="PUT"), timeout=20) as r:
         print(f"[upload] HTTP {r.status}")
 
-parts = [
-    dump_app("NAVER", NAVER_URL, "com.nhn.android.search", ["이웃", "공감", "좋아요", "댓글", "sympathy", "comment", "buddy", "like", "follow"], scroll_down=True),
-    dump_app("YOUTUBE", YT_URL, "com.google.android.youtube", ["구독", "좋아요", "댓글", "subscribe", "like", "comment", "reply", "input"], scroll_down=False),
-]
+result = dump_naver() + "\n\n" + dump_youtube() + "\n"
 sh("am start -n com.termux/.app.TermuxActivity")
-result = "\n\n".join(parts) + "\n"
 print(result)
 upload(result)
