@@ -1,0 +1,26 @@
+=== NAVER (com.nhn.android.search) ===
+url=https://m.blog.naver.com/cuckoo_official/224525405018
+focus=mCurrentFocus=Window{9fad3d0 u0 com.nhn.android.search/com.nhn.android.search.browser.InAppBrowserActivity}
+  mFocusedApp=ActivityRecord{e24766b u0 com.nhn.android.search/.browser.InAppBrowserActivity} t186}
+xml_len=16682
+  (no keyword hits)
+--- after scroll xml_len=136739 ---
+  [770,100][980,100] clk=true t='' cd='이웃추가' rid=
+  [825,100][945,100] clk=false t='이웃추가' cd='' rid=
+  [50,2280][687,2280] clk=false t='🎁 12월 월간 쿠레이션 댓글 EVENT' cd='' rid=SE-cfcf60f7-5adf-4af3-9fbf-f1bb74d310ea
+  [50,2280][892,2280] clk=false t='함께 나누고 싶은 홈파티 메뉴를 댓글로 남겨주세요!' cd='' rid=SE-d0baa8e9-0b0b-443f-81f9-d6ba8735c5b6
+  [50,2280][757,2280] clk=false t='1. 쿠쿠 블로그 이웃 추가 후 게시글 좋아요!' cd='' rid=SE-0f0c382b-e23f-4e42-8e53-6058c607f767
+  [50,2280][935,2280] clk=false t='2. 함께 나누고 싶은 홈파티 메뉴를 댓글로 남겨주세요.' cd='' rid=SE-1d14631c-57d6-4b88-b14f-26973d4f6afd
+  [275,2280][485,2280] clk=false t='#댓글이벤트' cd='' rid=
+  [267,2280][432,2280] clk=true t='댓글 827' cd='' rid=
+  [267,2170][432,2267] clk=true t='댓글 827' cd='' rid=
+  [750,2280][1007,2280] clk=true t='이웃추가' cd='' rid=
+  [72,2280][787,2280] clk=true t='' cd='쿠쿠CUCKOO 공식블로그 일상·생각 이웃 2,537 명 취향이 되는 가전, 쿠쿠' rid=
+  [610,2280][672,2280] clk=false t='이웃' cd='' rid=
+
+=== YOUTUBE (com.google.android.youtube) ===
+url=https://www.youtube.com/watch?v=lcxo9XyvcF8
+focus=mCurrentFocus=Window{439be6f u0 com.google.android.youtube/com.google.android.apps.youtube.app.watchwhile.InternalMainActivity}
+  mFocusedApp=ActivityRecord{69eb954 u0 com.google.android.youtube/com.google.android.apps.youtube.app.watchwhile.InternalMainActivity} t187}
+xml_len=0
+  (no keyword hits)
