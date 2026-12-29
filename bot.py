@@ -328,6 +328,49 @@ def check_dm_wins():
                         return hits
     return hits
 
+
+def _scan_nodes_for_wins(nodes, limit=10):
+    hits = []
+    seen = set()
+    for nd in nodes:
+        for raw in ((nd.get("text") or ""), (nd.get("content-desc") or "")):
+            s = raw.replace("\n", " ").strip()
+            if not s or len(s) < 3:
+                continue
+            low = s.lower()
+            if any(k in low for k in DM_KEYWORDS):
+                s_short = s[:120]
+                if s_short not in seen:
+                    seen.add(s_short)
+                    hits.append(s_short)
+                    if len(hits) >= limit:
+                        return hits
+    return hits
+
+def check_yt_wins():
+    # Open YouTube app home and tap notification bell (알림 / Notifications)
+    open_url("https://www.youtube.com/feed/subscriptions", "com.google.android.youtube", wait=5)
+    nodes = dump_nodes(retries=3, delay=1.5)
+    bell, bc = find_partial_label(nodes, ["알림", "notifications"], exclude_terms=["설정", "수신", "변경"], clickable_only=True)
+    if bell and bc:
+        tap(bc[0], bc[1], 3.0)
+        nn = dump_nodes(retries=3, delay=1.5)
+        return _scan_nodes_for_wins(nn)
+    return _scan_nodes_for_wins(nodes)
+
+def check_naver_wins():
+    # Check Naver mobile notifications page inside Naver app
+    hits = []
+    open_url("https://m.blog.naver.com/MyBlog.naver", "com.nhn.android.search", wait=5)
+    nodes = dump_nodes(retries=3, delay=1.5)
+    hits.extend(_scan_nodes_for_wins(nodes))
+    open_url("https://m.naver.com/my/", "com.nhn.android.search", wait=5)
+    nodes2 = dump_nodes(retries=3, delay=1.5)
+    for h in _scan_nodes_for_wins(nodes2):
+        if h not in hits:
+            hits.append(h)
+    return hits[:10]
+
 def run_insta_event(url, actions, comment_text=""):
     is_reel = ("/reel/" in url or "/reels/" in url)
     open_url(url, "com.instagram.android", wait=8 if is_reel else 6)
