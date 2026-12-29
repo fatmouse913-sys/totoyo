@@ -1,0 +1,8 @@
+# G82 네이버 블로그 이벤트 큐 (회차당 최대 10건 · 실행 11:00 / 16:00 / 19:00)
+# 형식: naver|URL|마감|제목|actions|comment_text
+# 최종 갱신: 2026-12-30 01:46 (초기 테스트 5건)
+naver|https://m.blog.naver.com/cuckoo_official/224525405018|12/31|쿠쿠 12월 월간 쿠레이션 댓글 이벤트|follow,like,comment|따뜻한 연말 홈파티 메뉴로 스테이크랑 파스타 함께 나누고 싶어요!
+naver|https://m.blog.naver.com/liber10/224518786267|12/30|한국 에머슨 블로그 이벤트|follow,like,comment|② 수소 공급의 안정성과 정밀한 압력 제어! 유익한 정보 감사합니다.
+naver|https://m.blog.naver.com/isugroup/224123342153|01/01|이수그룹 블로그 출석 댓글 이벤트|follow,like,comment|좋은 소식 잘 보고 갑니다! 새해에도 응원할게요.
+naver|https://m.blog.naver.com/nosmokeguide9030/224516705427|12/30|금연길라잡이 새해 다짐 댓글 이벤트|follow,like,comment|2027년에는 더욱 건강한 습관 만들어 보겠습니다!
+naver|https://m.blog.naver.com/ocean_khoa|01/08|국립해양조사원 공식 블로그|follow||
