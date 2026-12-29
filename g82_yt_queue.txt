@@ -1,0 +1,8 @@
+# G82 YouTube 이벤트 큐 (회차당 최대 10건 · 실행 10:00 / 15:00 / 17:00)
+# 형식: youtube|URL|마감|제목|actions|comment_text
+# 최종 갱신: 2026-12-30 01:45 (초기 테스트 5건)
+youtube|https://www.youtube.com/watch?v=jAgs7Y77WIE|12/31|바람의나라 유튜브 이벤트|sub,like,comment|좋은 영상 잘 봤습니다! 새해에도 기대할게요.
+youtube|https://www.youtube.com/watch?v=VxX0Cb2WvAM|12/31|포스코이앤씨TV 유튜브 이벤트|sub,like,comment|유익한 영상 감사합니다! 2027년도 응원합니다.
+youtube|https://www.youtube.com/watch?v=I1pV09j0btY|01/05|부산광역시 부산튜브 이벤트|sub,like,comment|재미있게 시청했습니다! 앞으로도 좋은 콘텐츠 기대할게요.
+youtube|https://youtu.be/-XKcXtpF1cA|01/06|식품의약품안전처 캠페인 영상|sub,like,comment|유익한 정보 감사합니다! 새해에도 건강하게 응원할게요.
+youtube|https://youtu.be/C0PoS3Oxmcg|01/20|한국재정정보원 모두의 재정|sub,like,comment|이해하기 쉽게 설명해 주셔서 감사합니다!
