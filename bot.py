@@ -590,8 +590,20 @@ def run_naver_event(url, actions, comment_text=""):
             tap(lc[0], lc[1], 1.2)
             res["like"] = ("ok", f"tap({lc[0]},{lc[1]})")
         else:
-            log(f"naver_like_miss n={len(nodes)} hints={summarize_hints(nodes, ['공감', 'sympathy', '좋아요', 'like'])}")
-            res["like"] = ("miss", f"like_not_found(n={len(nodes)})")
+            # Fallback: on Naver mobile blog bottom bar, the heart/sympathy button sits immediately left of '댓글 N'
+            cn_bar, cc_bar = find_partial_label(nodes, ["댓글"], exclude_terms=["댓글이벤트", "#댓글", "남겨주세요", "공감"], y_min=1900, clickable_only=True)
+            if cn_bar and cc_bar:
+                m = re.match(r"\[(\d+),(\d+)\]\[(\d+),(\d+)\]", cn_bar.get("bounds") or "")
+                if m:
+                    lx = max(60, int(m.group(1)) - 110)
+                    ly = cc_bar[1]
+                    tap(lx, ly, 1.2)
+                    res["like"] = ("ok", f"bar_left_of_cmt({lx},{ly})")
+                else:
+                    res["like"] = ("miss", "like_bar_bounds_fail")
+            else:
+                log(f"naver_like_miss n={len(nodes)} hints={summarize_hints(nodes, ['공감', 'sympathy', '좋아요', 'like', '댓글'])}")
+                res["like"] = ("miss", f"like_not_found(n={len(nodes)})")
 
     if "comment" in actions:
         if not comment_text:
