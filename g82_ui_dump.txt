@@ -15,7 +15,7 @@ xml_len=144448
   [750,2155][1007,2155] clk=true t='이웃추가' cd='' rid=
   [72,2155][787,2155] clk=true t='' cd='쿠쿠CUCKOO 공식블로그 일상·생각 이웃 2,537 명 취향이 되는 가전, 쿠쿠' rid=
   [610,2155][672,2155] clk=false t='이웃' cd='' rid=
---- after scroll xml_len=136738 ---
+--- after scroll xml_len=136739 ---
   [770,100][980,100] clk=true t='' cd='이웃추가' rid=
   [825,100][945,100] clk=false t='이웃추가' cd='' rid=
   [50,2280][687,2280] clk=false t='🎁 12월 월간 쿠레이션 댓글 EVENT' cd='' rid=SE-cfcf60f7-5adf-4af3-9fbf-f1bb74d310ea
