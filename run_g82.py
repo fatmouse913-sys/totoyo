@@ -169,27 +169,37 @@ def main():
                 details.append(line_out)
                 ran += 1
                 time.sleep(random.uniform(7, 13))
-            elif kind == "naver":
-                res = bot.run_naver_open(url)
-                st = res["open"][0]
-                if st == "ok":
+            elif kind in ("youtube", "naver"):
+                if kind == "naver" and not actions:
+                    res = bot.run_naver_open(url)
+                    statuses = [res["open"][0]]
+                    summary = f"open={res['open'][0]}({res['open'][1]})"
+                else:
+                    if not actions:
+                        no_spec += 1
+                        continue
+                    fn = bot.run_youtube_event if kind == "youtube" else bot.run_naver_event
+                    res = fn(url, actions, comment_text)
+                    statuses = [v[0] for v in res.values()]
+                    summary = " ".join(f"{k}={v[0]}({v[1]})" for k, v in res.items())
+                if any(s == "miss" for s in statuses):
+                    fail += 1
+                    fails[url] = int(fails.get(url, 0)) + 1
+                    save_fails(fails)
+                    tag = f"PARTIAL/MISS(try={fails[url]})"
+                else:
                     ok += 1
+                    tag = "OK"
                     if url in fails:
                         del fails[url]
                         save_fails(fails)
                     save_done(url)
                     done.add(url)
-                    tag = "OK"
-                else:
-                    fail += 1
-                    fails[url] = int(fails.get(url, 0)) + 1
-                    save_fails(fails)
-                    tag = f"MISS(try={fails[url]})"
-                line_out = f"[{tag}] naver {title[:24]} | {url}"
+                line_out = f"[{tag}] {kind} {title[:24]} | {url} | req={','.join(actions)} | {summary}"
                 log(line_out)
                 details.append(line_out)
                 ran += 1
-                time.sleep(random.uniform(3, 6))
+                time.sleep(random.uniform(6, 11))
 
         log("checking dm inbox for win keywords...")
         dm_hits = bot.check_dm_wins()
