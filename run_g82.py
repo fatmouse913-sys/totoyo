@@ -39,8 +39,8 @@ def save_fails(fails):
     with open(FAIL_FILE, "w", encoding="utf-8") as f:
         json.dump(fails, f, ensure_ascii=False, indent=2)
 
-def fetch_queue():
-    api = f"https://api.github.com/repos/{REPO}/contents/g82_queue.txt"
+def fetch_queue(queue_path="g82_queue.txt"):
+    api = f"https://api.github.com/repos/{REPO}/contents/{queue_path}"
     h = {"User-Agent": "g82-runner", "Accept": "application/vnd.github+json"}
     if os.path.exists(TOKEN_FILE):
         tk = open(TOKEN_FILE, "r", encoding="utf-8").read().strip()
@@ -49,7 +49,7 @@ def fetch_queue():
     with urllib.request.urlopen(urllib.request.Request(api, headers=h), timeout=20) as r:
         return base64.b64decode(json.loads(r.read().decode())["content"]).decode("utf-8", errors="replace").splitlines()
 
-def upload_report(text):
+def upload_report(text, report_path=REPORT_PATH):
     if not os.path.exists(TOKEN_FILE):
         log("[report] no ~/.gh_token, skip upload")
         return False
@@ -57,7 +57,7 @@ def upload_report(text):
     if not token:
         log("[report] empty ~/.gh_token, skip upload")
         return False
-    api = f"https://api.github.com/repos/{REPO}/contents/{REPORT_PATH}"
+    api = f"https://api.github.com/repos/{REPO}/contents/{report_path}"
     headers = {
         "Authorization": f"Bearer {token}",
         "Accept": "application/vnd.github+json",
@@ -112,10 +112,20 @@ def parse_line(line):
 
 def main():
     limit = DEFAULT_MAX_PER_RUN
+    queue_path = "g82_queue.txt"
+    report_path = REPORT_PATH
     if "--limit" in sys.argv:
         i = sys.argv.index("--limit")
         if i + 1 < len(sys.argv):
             limit = int(sys.argv[i + 1])
+    if "--queue" in sys.argv:
+        i = sys.argv.index("--queue")
+        if i + 1 < len(sys.argv):
+            queue_path = sys.argv[i + 1]
+    if "--report" in sys.argv:
+        i = sys.argv.index("--report")
+        if i + 1 < len(sys.argv):
+            report_path = sys.argv[i + 1]
 
     started = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     done = load_done()
@@ -127,7 +137,7 @@ def main():
     queue_lines = 0
 
     try:
-        lines = fetch_queue()
+        lines = fetch_queue(queue_path)
         items = [p for p in (parse_line(l) for l in lines) if p]
         queue_lines = len(items)
         bot.ensure_awake()
@@ -235,7 +245,7 @@ def main():
         "--- log_tail (latest 30) ---",
         *tail_lines,
     ]) + "\n"
-    upload_report(report)
+    upload_report(report, report_path)
 
 if __name__ == "__main__":
     main()
