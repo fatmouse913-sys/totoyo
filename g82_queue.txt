@@ -1,16 +1,6 @@
 # G82 Termux 앱전용 이벤트 큐 (개인정보 없음, 공개 이벤트 링크만)
 # 형식: insta|URL|마감|제목|actions|comment_text  또는  naver|URL|마감|제목||
-# 최종 갱신: 2026-12-29 09:02 (오전: 만료 60건 · 12/28 18:25 완료 4건 정리 · 실패 6건(인스타 2·스레드 4) 상단 유지)
-insta|https://www.instagram.com/reel/DggtSAynZ2g|12/30|케미프렌즈 - 크리스마스 팔로우 이벤트|follow,like,comment|올해 크리스마스에 받고 싶은 선물은 가족 모두가 함께 웃을 수 있는 따뜻한 시간이에요!
-insta|https://www.instagram.com/p/DhR_JUVCXGI/|12/31|베베허그 - 2주년 축하 댓글 이벤트|follow,comment|베베허그 2주년 축하해요! 부드러운 촉감과 좋은 품질 덕분에 2027년에도 더 기대됩니다.
-threads|https://www.threads.com/@cleare_official/post/DhZ6DQoIAFa|12/29|클레아레 - 스레드 팔로워 100명 돌파 기념 댓글 이벤트|follow,comment|올해 정말 고생 많았어, 내년에는 더 웃고 행복하자!
-threads|https://www.threads.com/@suto.co.kr/post/DhSWKxbk54D|12/29|슈퍼투데이 - 공모전·이벤트 당첨 기억 댓글 이벤트|follow,comment|이벤트에 댓글로 참여해서 기프티콘을 받아본 순간이 가장 기억에 남아요! 작은 당첨의 기쁨이 일상을 더 즐겁게 해줘서 2027년에도 좋은 이벤트 많이 만나고 싶어요.
-threads|https://www.threads.com/@toolif.official/post/DhUz3tGoVlE|12/30|툴리프 - 메리 크리스마스 홀리데이 이벤트|follow,like,comment|메리 크리스마스! 툴리프
-threads|https://www.threads.com/@haepari.corp/post/DhGrGMoDiU4|12/30|해파리코퍼레이션 - 팔로우 이벤트|follow,comment|AI 직원들이 일하는 회사라니 정말 흥미로워요! 해파리코퍼레이션 응원합니다.
-insta|https://www.instagram.com/p/DhRYsigk2v1/|12/30|현대해상 - 2026 우리 가족 연말 시상식 댓글 이벤트|follow,comment|올 한 해 아이 셋을 돌보며 고생한 아내에게 '우리 집 최고의 요리왕상'을 주고 싶어요!
-insta|https://www.instagram.com/p/DgWNqggTJCV/|12/30|닷츠 - 뽀용치크 댓글 이벤트|follow,like,comment|02 쿨 핑크 쉬폰이 가장 끌려요! 수채화 발색이 예뻐서 꼭 써보고 싶어요.
-insta|https://www.instagram.com/p/DhS5nrlg6QD/|12/31|G마켓 - SUPER 마트&라이프 연말 장보기 댓글 이벤트|follow,like,comment|연말 필수 장보기템은 가족과 함께 끓여 먹을 떡국 재료와 과일이에요!
-insta|https://www.instagram.com/p/DhO2UJJycU5/|12/31|하루틴 - 막차의 막차 연말 댓글 이벤트|follow,comment|2026년 한 해 정말 수고 많으셨어요! 2027년에는 더 건강하고 웃음 가득한 한 해가 되길 응원합니다!
+# 최종 갱신: 2026-12-29 14:02 (오후: 09:25 완료 4건 제거 · 연속 2회 실패 6건 후순위 이동)
 insta|https://www.instagram.com/p/DhO3pZSg3Lh/|12/31|지커 - 네비게이션 목적지 댓글 이벤트|follow,like,comment|겨울 바다가 펼쳐지는 해안 도로를 따라 강릉으로 떠나고 싶어요!
 insta|https://www.instagram.com/reel/DhMrU6XDesg/|12/31|엘리하이 키즈 - 우리 아이에게 칭찬 한마디 댓글 이벤트|follow,comment|올 한 해 처음으로 혼자 신발을 신고 끝까지 잘해준 우리 아이가 정말 기특하고 멋져요!
 insta|https://www.instagram.com/p/Dhe75mYIkbQ/|1/3|위틀집 - 올해도 꼼꼼하게 양치 완료 댓글 이벤트|follow,comment|#고불소치약 우리 아이 첫 치약으로 위틀집 고불소치약 챙겨주고 싶어요!
@@ -180,3 +170,9 @@ insta|https://www.instagram.com/p/DgJhqVogfGM/|12/31|샤오미 - 당신의 시�
 insta|https://www.instagram.com/p/DhFKOuKByPq/|12/31|에스아이세이퍼 - 안전 파트너 시오의 MBTI 맞히고 스벅 1만원 받자! 이벤트
 insta|https://www.instagram.com/p/DgyjXBjOc_n/|12/31|고기본연 - 고기본연 초성퀴즈 EVENT
 insta|https://www.instagram.com/p/DhNG131H3pQ/|12/31|젠스파크 - 젠스파크 포트폴리오 댓글 크레딧 이벤트
+insta|https://www.instagram.com/reel/DggtSAynZ2g|12/30|케미프렌즈 - 크리스마스 팔로우 이벤트|follow,like,comment|올해 크리스마스에 받고 싶은 선물은 가족 모두가 함께 웃을 수 있는 따뜻한 시간이에요!
+insta|https://www.instagram.com/p/DhR_JUVCXGI/|12/31|베베허그 - 2주년 축하 댓글 이벤트|follow,comment|베베허그 2주년 축하해요! 부드러운 촉감과 좋은 품질 덕분에 2027년에도 더 기대됩니다.
+threads|https://www.threads.com/@cleare_official/post/DhZ6DQoIAFa|12/29|클레아레 - 스레드 팔로워 100명 돌파 기념 댓글 이벤트|follow,comment|올해 정말 고생 많았어, 내년에는 더 웃고 행복하자!
+threads|https://www.threads.com/@suto.co.kr/post/DhSWKxbk54D|12/29|슈퍼투데이 - 공모전·이벤트 당첨 기억 댓글 이벤트|follow,comment|이벤트에 댓글로 참여해서 기프티콘을 받아본 순간이 가장 기억에 남아요! 작은 당첨의 기쁨이 일상을 더 즐겁게 해줘서 2027년에도 좋은 이벤트 많이 만나고 싶어요.
+threads|https://www.threads.com/@toolif.official/post/DhUz3tGoVlE|12/30|툴리프 - 메리 크리스마스 홀리데이 이벤트|follow,like,comment|메리 크리스마스! 툴리프
+threads|https://www.threads.com/@haepari.corp/post/DhGrGMoDiU4|12/30|해파리코퍼레이션 - 팔로우 이벤트|follow,comment|AI 직원들이 일하는 회사라니 정말 흥미로워요! 해파리코퍼레이션 응원합니다.
