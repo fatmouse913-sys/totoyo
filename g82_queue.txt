@@ -1,14 +1,6 @@
 # G82 Termux 앱전용 이벤트 큐 (개인정보 없음, 공개 이벤트 링크만)
 # 형식: insta|URL|마감|제목|actions|comment_text  또는  naver|URL|마감|제목||
-# 최종 갱신: 2026-12-29 14:02 (오후: 09:25 완료 4건 제거 · 연속 2회 실패 6건 후순위 이동)
-insta|https://www.instagram.com/p/DhO3pZSg3Lh/|12/31|지커 - 네비게이션 목적지 댓글 이벤트|follow,like,comment|겨울 바다가 펼쳐지는 해안 도로를 따라 강릉으로 떠나고 싶어요!
-insta|https://www.instagram.com/reel/DhMrU6XDesg/|12/31|엘리하이 키즈 - 우리 아이에게 칭찬 한마디 댓글 이벤트|follow,comment|올 한 해 처음으로 혼자 신발을 신고 끝까지 잘해준 우리 아이가 정말 기특하고 멋져요!
-insta|https://www.instagram.com/p/Dhe75mYIkbQ/|1/3|위틀집 - 올해도 꼼꼼하게 양치 완료 댓글 이벤트|follow,comment|#고불소치약 우리 아이 첫 치약으로 위틀집 고불소치약 챙겨주고 싶어요!
-insta|https://www.instagram.com/p/Dhe6GVAE0v3/|1/4|데일리라이크 - 네쥬 오벌 플레이트 댓글 이벤트|follow,like,comment|우아한 곡선과 레터링이 매력적인 블룸이 더 끌려요! 연말 홈파티 식탁에 올려주고 싶어요.
-insta|https://www.instagram.com/p/Dhem1RmTtf7/|1/4|하림퍼스트키친 - 2027 다짐 댓글 이벤트|follow,comment|2027년에는 매일 30분 운동하고 가족 모두 건강하게 지내는 한 해로 만들고 싶어요!
-threads|https://www.threads.com/@alzzassok/post/DhYxLX1j2Th|12/30|알짜정보쏙 - 알짜 지원금 백과 오픈 이벤트|follow,like,comment|알짜 지원금 백과 오픈을 축하드려요! 생활에 도움이 되는 알짜 정보 많이 기대할게요.
-threads|https://www.threads.com/@bodylab.official/post/DhSGV8ilidG|1/6|바디랩 - 두유가 필요한 이유 댓글 이벤트|comment|아이 셋 키우는 아빠라 아침마다 정신없이 바빠서, 간편하게 영양을 챙길 수 있는 바디랩 두유가 꼭 필요해요!
-threads|https://www.threads.com/@kkaeal.news/post/DhbiXbUE0MN|1/15|깨알뉴스 - 메가MGC커피 아메리카노 5명 추첨 이벤트 2탄|follow,like,comment|참여완료! 깨알뉴스 응원합니다.
+# 최종 갱신: 2026-12-29 18:01 (저녁: 14:25 완료 6건 제거 · 실패 4건 후순위 이동)
 insta|https://www.instagram.com/p/DhU7BIqElpl/|12/31|트립홀릭 - 2027 여행지 댓글 EVENT|follow,comment|2027년에 가장 떠나고 싶은 여행지는 일본 홋카이도예요! 가족과 함께 눈꽃을 보며 따뜻한 온천도 즐기고 싶습니다.
 insta|https://www.instagram.com/p/DhPQIJXhzIW/|12/31|LG CNS - 크리스마스 선물 댓글 이벤트|follow,like,comment|매일 아침 일찍 출근하는 아빠에게 따뜻한 목도리를 선물하고 싶어요!
 insta|https://www.instagram.com/p/DhR5C3YqZZZ|12/31|커버앤커버 - 연말 팔로우 & 댓글 이벤트|follow,like,comment|커버앤커버 올 한 해 수고 많으셨어요! 2027년에도 늘 응원합니다.
@@ -30,8 +22,6 @@ insta|https://www.instagram.com/p/DhPU3a8GKsI/|12/31|푸르지오 - 2026 연말�
 insta|https://www.instagram.com/p/DhR9p6ntKoE|12/30|HS효성더클래스 - 연말 소원 댓글 이벤트|follow,like,comment|2027년에는 가족 모두 건강하고 행복하게 지내는 한 해가 되길 바라요!
 insta|https://www.instagram.com/p/DhUgkQ-D24r/|12/30|부천시 - 크리스마스 받고 싶은 선물 댓글 이벤트|follow,comment|크리스마스에 받고 싶은 선물은 가족 모두 함께하는 따뜻한 시간이에요!
 insta|https://www.instagram.com/p/DhNI83GRbYG|12/30|청담추어정 - 따뜻한 안부 전하기 댓글 이벤트|follow,like,comment|부모님, 올해도 고생 많으셨어요! 내년에는 더 자주 찾아가고 건강하자고요❤️
-insta|https://www.instagram.com/p/DhUFgc2hEjw|12/30|자일렉 - 크리스마스 에어프라이어 선물 이벤트|follow,like,comment|참여 완료!
-insta|https://www.instagram.com/p/DhSr7_vEw-9/|12/31|비스킷 X BAS - 냄새 고민 공간 댓글 이벤트|comment|집 안에서 냄새 때문에 가장 고민인 공간은 주방이에요. 요리 냄새가 배어서 환기해도 금방 남아 있거든요.
 insta|https://www.instagram.com/p/DhSD99vPcm7|12/31|오트리푸드 - 크리스마스 딸기 위시리스트 댓글 이벤트|follow,like,comment|산타 할아버지! 딸기 청크잼으로 맛있는 딸기 케이크를 만들고 싶어요! 🍰
 insta|https://www.instagram.com/p/DhUGPkrhG9P|12/31|스니커즈 코리아 - 크리스마스 소원 댓글 이벤트|follow,comment|2027년에는 가족 모두 건강하고 행복하게 지내는 한 해가 되길 바라요!
 insta|https://www.instagram.com/p/DhU1O-LMRzF/|12/31|CU - 치트키 튀김폭탄튀김우동 기대평 댓글 이벤트|follow,comment|튀김폭탄튀김우동 기대돼요! 튀김 토핑이 듬뿍 올라가서 더 고소하고 맛있을 것 같아요.
@@ -176,3 +166,7 @@ threads|https://www.threads.com/@cleare_official/post/DhZ6DQoIAFa|12/29|클레�
 threads|https://www.threads.com/@suto.co.kr/post/DhSWKxbk54D|12/29|슈퍼투데이 - 공모전·이벤트 당첨 기억 댓글 이벤트|follow,comment|이벤트에 댓글로 참여해서 기프티콘을 받아본 순간이 가장 기억에 남아요! 작은 당첨의 기쁨이 일상을 더 즐겁게 해줘서 2027년에도 좋은 이벤트 많이 만나고 싶어요.
 threads|https://www.threads.com/@toolif.official/post/DhUz3tGoVlE|12/30|툴리프 - 메리 크리스마스 홀리데이 이벤트|follow,like,comment|메리 크리스마스! 툴리프
 threads|https://www.threads.com/@haepari.corp/post/DhGrGMoDiU4|12/30|해파리코퍼레이션 - 팔로우 이벤트|follow,comment|AI 직원들이 일하는 회사라니 정말 흥미로워요! 해파리코퍼레이션 응원합니다.
+insta|https://www.instagram.com/p/Dhe75mYIkbQ/|1/3|위틀집 - 올해도 꼼꼼하게 양치 완료 댓글 이벤트|follow,comment|#고불소치약 우리 아이 첫 치약으로 위틀집 고불소치약 챙겨주고 싶어요!
+threads|https://www.threads.com/@alzzassok/post/DhYxLX1j2Th|12/30|알짜정보쏙 - 알짜 지원금 백과 오픈 이벤트|follow,like,comment|알짜 지원금 백과 오픈을 축하드려요! 생활에 도움이 되는 알짜 정보 많이 기대할게요.
+threads|https://www.threads.com/@bodylab.official/post/DhSGV8ilidG|1/6|바디랩 - 두유가 필요한 이유 댓글 이벤트|comment|아이 셋 키우는 아빠라 아침마다 정신없이 바빠서, 간편하게 영양을 챙길 수 있는 바디랩 두유가 꼭 필요해요!
+threads|https://www.threads.com/@kkaeal.news/post/DhbiXbUE0MN|1/15|깨알뉴스 - 메가MGC커피 아메리카노 5명 추첨 이벤트 2탄|follow,like,comment|참여완료! 깨알뉴스 응원합니다.
