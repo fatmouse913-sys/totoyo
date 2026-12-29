@@ -515,16 +515,18 @@ def run_youtube_event(url, actions, comment_text=""):
             res["comment"] = ("skip", "empty_text")
         else:
             cn, cc = find_partial_label(nodes, ["댓글", "comments", "comment"], exclude_terms=["좋아요", "구독", "비디오"], y_min=900, clickable_only=False)
-            if not cn:
-                for _ in range(2):
-                    shell("input swipe 540 1750 540 850 380")
-                    time.sleep(1.8)
-                    nodes = dump_nodes(retries=3, delay=1.2)
-                    cn, cc = find_partial_label(nodes, ["댓글", "comments", "comment"], exclude_terms=["좋아요", "구독", "비디오"], y_min=400, clickable_only=False)
-                    if cn:
-                        break
             if not cn or not cc:
-                log(f"yt_cmt_open_miss n={len(nodes)} hints={summarize_hints(nodes, ['댓글', 'comment'])}")
+                # YouTube Litho/Elements leaves the comments preview strip unlabeled in XML.
+                # On G82, it sits directly below the action bar (좋아요/싫어요/공유/추가 작업): y_bar_bottom + ~130px.
+                bar_node, _ = find_partial_label(nodes, ["동영상에 싫어요 표시", "좋아요 표시", "공유", "추가 작업"], clickable_only=True)
+                if bar_node:
+                    m = re.match(r"\[(\d+),(\d+)\]\[(\d+),(\d+)\]", bar_node.get("bounds") or "")
+                    if m:
+                        bar_bottom = int(m.group(4))
+                        cn, cc = bar_node, (540, bar_bottom + 130)
+                        log(f"yt_cmt_geom_tap bar_bottom={bar_bottom} -> {cc}")
+            if not cn or not cc:
+                log(f"yt_cmt_open_miss n={len(nodes)} hints={summarize_hints(nodes, ['댓글', 'comment', '공유'])}")
                 res["comment"] = ("miss", f"cmt_section_not_found(n={len(nodes)})")
             else:
                 tap(cc[0], cc[1], 2.0)
