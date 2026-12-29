@@ -211,8 +211,15 @@ def main():
                 ran += 1
                 time.sleep(random.uniform(6, 11))
 
-        log("checking dm inbox for win keywords...")
-        dm_hits = bot.check_dm_wins()
+        if "yt" in queue_path:
+            log("checking youtube notifications for win keywords...")
+            dm_hits = bot.check_yt_wins()
+        elif "naver" in queue_path:
+            log("checking naver blog notifications for win keywords...")
+            dm_hits = bot.check_naver_wins()
+        else:
+            log("checking dm inbox for win keywords...")
+            dm_hits = bot.check_dm_wins()
         log(f"dm_hits={len(dm_hits)}")
     except Exception as e:
         err = str(e)
