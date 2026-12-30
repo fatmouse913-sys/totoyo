@@ -1,3 +1,5 @@
+insta|https://www.instagram.com/p/DhM5zCHvjKE/|12/31|울트라인 - OX 퀴즈 댓글 이벤트 (네이버페이 1만원 15명)|follow,like,comment|O
+insta|https://www.instagram.com/p/Dg9ZxzqNwX7/|01/03|THE GAMRO - 팔로우 새해 소원 댓글 이벤트 (스타벅스 10명)|follow,comment|2027년 새해에는 가족 모두 건강하고 웃을 일 가득한 한 해가 되길 소망합니다!
 # G82 Termux 앱전용 이벤트 큐 (개인정보 없음, 공개 이벤트 링크만)
 # 형식: insta|URL|마감|제목|actions|comment_text  또는  naver|URL|마감|제목||
 # 최종 갱신: 2026-12-30 09:00 (00:13 성공 5건·만료 <=12/29 제거, 실패 5건 후순위 이동)
@@ -50,7 +52,6 @@ insta|https://www.instagram.com/p/DhFQnPrEfpY/|12/31|용자라이브 - 연말 �
 insta|https://www.instagram.com/p/DhFLsTjEV0L/|12/31|메종드구르메 - 이즈니 생메르 갈레트 데 루아 기대평 이벤트|follow,comment|성수베이킹스튜디오의 갈레트 데 루아를 가장 맛보고 싶어요! 겹겹이 살아있는 푀이타주와 진한 버터 풍미가 기대됩니다.
 insta|https://www.instagram.com/p/DhAD44ov_Qg/|12/31|론지 - 모공꿀보습세트 팔로우 이벤트|follow,comment|론지 공식 계정 팔로우 완료했습니다! 핑크애플퓨어 토너와 마누카 허니 마스크팩 모공꿀보습세트 기대됩니다.
 insta|https://www.instagram.com/p/DhFcWTXSWAS/|1/3|하이트진로음료 - [하이트제로] 연말 파티 메뉴 댓글 이벤트|follow,comment|뿌링클치킨이요! 연말 파티에 하이트제로랑 딱 잘 어울릴 것 같아요
-insta|https://www.instagram.com/p/Dg9ZxzqNwX7/|1/3|더 감로 - THE GAMRO FOLLOW EVENT|follow,comment|2027년에는 가족 모두 건강하고 행복한 한 해가 되길 바랍니다!
 insta|https://www.instagram.com/p/DhFTr80szZO/|1/18|푸코초코 - [푸코초코] 재정비 기념 팔로우 이벤트|follow,like,comment|A세트 참여합니다! 재정비 축하드려요
 insta|https://www.instagram.com/p/DhMZGoRDhlg/|12/31|하나카드 - 나라사랑카드 특별 혜택 댓글 이벤트|comment|나라사랑카드 특별 혜택으로 연말을 더 알차게 보내고 싶습니다!
 insta|https://www.instagram.com/p/Dgd2bS2IxKT|1/3|갤럭시아원 - [갤럭시아원] 앱 리뷰와 친구초대로 상품권 5만원 노리자 이벤트
@@ -129,4 +130,3 @@ insta|https://www.instagram.com/reel/DggtSAynZ2g|12/30|케미프렌즈 - 크리�
 insta|https://www.instagram.com/p/DhR_JUVCXGI/|12/31|베베허그 - 2주년 축하 댓글 이벤트|follow,comment|베베허그 2주년 축하해요! 부드러운 촉감과 좋은 품질 덕분에 2027년에도 더 기대됩니다.
 insta|https://www.instagram.com/p/Dhe75mYIkbQ/|1/3|위틀집 - 올해도 꼼꼼하게 양치 완료 댓글 이벤트|follow,comment|#고불소치약 우리 아이 첫 치약으로 위틀집 고불소치약 챙겨주고 싶어요!
 threads|https://www.threads.com/@kkaeal.news/post/DhbiXbUE0MN|1/15|깨알뉴스 - 메가MGC커피 아메리카노 5명 추첨 이벤트 2탄|follow,like,comment|참여완료! 깨알뉴스 응원합니다.
-threads|https://www.threads.com/@haepari.corp/post/DhGrGMoDiU4|12/30|해파리코퍼레이션 - 팔로우 이벤트|follow,comment|AI 직원들이 일하는 회사라니 정말 흥미로워요! 해파리코퍼레이션 응원합니다.
