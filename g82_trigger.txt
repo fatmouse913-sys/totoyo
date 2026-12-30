@@ -1,9 +1,9 @@
 {
-  "id": "20261230-rerun-all",
+  "id": "20261230-2218-rerun",
   "reset_fails": true,
   "targets": [
-    "insta",
+    "yt",
     "naver",
-    "yt"
+    "insta"
   ]
 }
