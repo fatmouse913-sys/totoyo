@@ -1,0 +1,16 @@
+{
+  "id": "20261230-rerun-all",
+  "started": "2026-12-30 21:51:36",
+  "ended": "2026-12-30 22:01:16",
+  "targets": [
+    "insta",
+    "naver",
+    "yt"
+  ],
+  "reset_fails": true,
+  "results": {
+    "insta": "rc=0",
+    "naver": "rc=0",
+    "yt": "rc=0"
+  }
+}
