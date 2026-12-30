@@ -1,6 +1,8 @@
 # G82 YouTube 이벤트 큐 (회차당 최대 10건 · 실행 10:00 / 15:00 / 17:00)
 # 형식: youtube|URL|마감|제목|actions|comment_text
-# 최종 갱신: 2026-12-30 01:45 (초기 테스트 5건)
+# 최종 갱신: 2026-12-30 09:53 (신규 2건 최상단 + 기존 5건 재시도 배치 = 총 7건)
+youtube|https://www.youtube.com/watch?v=lcxo9XyvcF8|01/17|교보문고 오늘부터 1권 김재경 작가 편 독서대 이벤트|sub,like,comment|김재경 작가님 편 너무 잘 봤습니다! 새해에도 좋은 책 많이 읽고 싶어요.
+youtube|https://www.youtube.com/watch?v=XaQHAGA-I1A|01/02|하이라이프PC 구독자 감사 라이브 추첨|sub,like,comment|하이라이프PC 늘 응원합니다! 1월 2일 라이브 추첨도 기대할게요.
 youtube|https://www.youtube.com/watch?v=jAgs7Y77WIE|12/31|바람의나라 유튜브 이벤트|sub,like,comment|좋은 영상 잘 봤습니다! 새해에도 기대할게요.
 youtube|https://www.youtube.com/watch?v=VxX0Cb2WvAM|12/31|포스코이앤씨TV 유튜브 이벤트|sub,like,comment|유익한 영상 감사합니다! 2027년도 응원합니다.
 youtube|https://www.youtube.com/watch?v=I1pV09j0btY|01/05|부산광역시 부산튜브 이벤트|sub,like,comment|재미있게 시청했습니다! 앞으로도 좋은 콘텐츠 기대할게요.
