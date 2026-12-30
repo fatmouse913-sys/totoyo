@@ -1,8 +1,7 @@
-insta|https://www.instagram.com/p/DhM5zCHvjKE/|12/31|울트라인 - OX 퀴즈 댓글 이벤트 (네이버페이 1만원 15명)|follow,like,comment|O
-insta|https://www.instagram.com/p/Dg9ZxzqNwX7/|01/03|THE GAMRO - 팔로우 새해 소원 댓글 이벤트 (스타벅스 10명)|follow,comment|2027년 새해에는 가족 모두 건강하고 웃을 일 가득한 한 해가 되길 소망합니다!
 # G82 Termux 앱전용 이벤트 큐 (개인정보 없음, 공개 이벤트 링크만)
 # 형식: insta|URL|마감|제목|actions|comment_text  또는  naver|URL|마감|제목||
-# 최종 갱신: 2026-12-30 09:00 (00:13 성공 5건·만료 <=12/29 제거, 실패 5건 후순위 이동)
+# 최종 갱신: 2026-12-30 18:00 (14:25 성공 울트라인 제거, THE GAMRO 최상단 배치)
+insta|https://www.instagram.com/p/Dg9ZxzqNwX7/|01/03|THE GAMRO - 팔로우 새해 소원 댓글 이벤트 (스타벅스 10명)|follow,comment|2027년 새해에는 가족 모두 건강하고 웃을 일 가득한 한 해가 되길 소망합니다!
 insta|https://www.instagram.com/p/DhU7BIqElpl/|12/31|트립홀릭 - 2027 여행지 댓글 EVENT|follow,comment|2027년에 가장 떠나고 싶은 여행지는 일본 홋카이도예요! 가족과 함께 눈꽃을 보며 따뜻한 온천도 즐기고 싶습니다.
 insta|https://www.instagram.com/p/DhPQIJXhzIW/|12/31|LG CNS - 크리스마스 선물 댓글 이벤트|follow,like,comment|매일 아침 일찍 출근하는 아빠에게 따뜻한 목도리를 선물하고 싶어요!
 insta|https://www.instagram.com/p/DhR5C3YqZZZ|12/31|커버앤커버 - 연말 팔로우 & 댓글 이벤트|follow,like,comment|커버앤커버 올 한 해 수고 많으셨어요! 2027년에도 늘 응원합니다.
