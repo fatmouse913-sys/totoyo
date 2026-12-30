@@ -1,5 +1,5 @@
-started=2026-12-30 21:54:18
-ended=2026-12-30 21:56:35
+started=2026-12-30 22:23:50
+ended=2026-12-30 22:26:04
 queue_lines=4
 ok=0
 fail=4
@@ -7,45 +7,45 @@ skipped=0
 skip_fail_limit=0
 no_spec=0
 dm_hits=0
-total_done=567
+total_done=572
 error=
-bot_update=same(sha=d9678b3d13fc)
+bot_update=same(sha=97f0fd014739)
 fail_dumps=3
 --- dm_check ---
 (none)
 --- item_results (latest 40) ---
-[PARTIAL/MISS(try=1)] naver 쿠쿠 12월 월간 쿠레이션 댓글 이벤트 | https://m.blog.naver.com/cuckoo_official/224525405018 | req=follow,like,comment | follow=ok(tap_confirm(875,796->995,170)) like=miss(like_not_found(n=73)) comment=miss(cmt_btn_not_found(n=73))
-[PARTIAL/MISS(try=1)] naver 한국 에머슨 블로그 이벤트 | https://m.blog.naver.com/liber10/224518786267 | req=follow,like,comment | follow=ok(tap_confirm(875,796->995,170)) like=miss(like_not_found(n=73)) comment=miss(cmt_btn_not_found(n=73))
-[PARTIAL/MISS(try=1)] naver 이수그룹 블로그 출석 댓글 이벤트 | https://m.blog.naver.com/isugroup/224123342153 | req=follow,like,comment | follow=ok(tap_confirm(875,796->995,170)) like=miss(like_not_found(n=113)) comment=miss(cmt_btn_not_found(n=113))
-[PARTIAL/MISS(try=1)] naver 금연길라잡이 새해 다짐 댓글 이벤트 | https://m.blog.naver.com/nosmokeguide9030/224516705427 | req=follow,like,comment | follow=ok(tap_confirm(540,987->995,170)) like=miss(like_not_found(n=73)) comment=miss(cmt_btn_not_found(n=73))
+[PARTIAL/MISS(try=1)] naver 쿠쿠 12월 월간 쿠레이션 댓글 이벤트 | https://m.blog.naver.com/cuckoo_official/224525405018 | req=follow,like,comment | follow=miss(follow_not_found(n=405)) like=miss(like_btn_overlaps_home(157,2155)) comment=miss(cmt_box_not_found(cn=67))
+[PARTIAL/MISS(try=1)] naver 한국 에머슨 블로그 이벤트 | https://m.blog.naver.com/liber10/224518786267 | req=follow,like,comment | follow=miss(follow_not_found(n=341)) like=miss(like_btn_overlaps_home(140,2155)) comment=miss(cmt_box_not_found(cn=56))
+[PARTIAL/MISS(try=1)] naver 이수그룹 블로그 출석 댓글 이벤트 | https://m.blog.naver.com/isugroup/224123342153 | req=follow,like,comment | follow=miss(follow_not_found(n=238)) like=miss(like_btn_overlaps_home(157,2155)) comment=miss(cmt_box_not_found(cn=72))
+[PARTIAL/MISS(try=1)] naver 금연길라잡이 새해 다짐 댓글 이벤트 | https://m.blog.naver.com/nosmokeguide9030/224516705427 | req=follow,like,comment | follow=miss(follow_not_found(n=246)) like=miss(like_btn_overlaps_home(157,2155)) comment=miss(cmt_box_not_found(cn=72))
 --- log_tail (latest 30) ---
-[2026-12-30 21:54:41] [fail_dump] captured naver https://m.blog.naver.com/cuckoo_official/224525405018 (1/3)
-[2026-12-30 21:54:41] [PARTIAL/MISS(try=1)] naver 쿠쿠 12월 월간 쿠레이션 댓글 이벤트 | https://m.blog.naver.com/cuckoo_official/224525405018 | req=follow,like,comment | follow=ok(tap_confirm(875,796->995,170)) like=miss(like_not_found(n=73)) comment=miss(cmt_btn_not_found(n=73))
+[2026-12-30 22:24:12] [fail_dump] captured naver https://m.blog.naver.com/cuckoo_official/224525405018 (1/3)
+[2026-12-30 22:24:12] [PARTIAL/MISS(try=1)] naver 쿠쿠 12월 월간 쿠레이션 댓글 이벤트 | https://m.blog.naver.com/cuckoo_official/224525405018 | req=follow,like,comment | follow=miss(follow_not_found(n=405)) like=miss(like_btn_overlaps_home(157,2155)) comment=miss(cmt_box_not_found(cn=67))
 [bot] awake pwr=
 [bot] open https://m.blog.naver.com/liber10/224518786267 (pkg=com.nhn.android.search)
-[bot] naver_follow_confirm tap(995,170)
-[bot] naver_like_miss n=73 hints=[]
-[bot] naver_cmt_btn_miss n=73 hints=[]
-[2026-12-30 21:55:11] [fail_dump] captured naver https://m.blog.naver.com/liber10/224518786267 (2/3)
-[2026-12-30 21:55:11] [PARTIAL/MISS(try=1)] naver 한국 에머슨 블로그 이벤트 | https://m.blog.naver.com/liber10/224518786267 | req=follow,like,comment | follow=ok(tap_confirm(875,796->995,170)) like=miss(like_not_found(n=73)) comment=miss(cmt_btn_not_found(n=73))
+[bot] naver_follow_miss n=341 hints=['View:::이웃', 'TextView::이웃:', 'Button::이웃:', 'View:::한국 에머슨 비즈니스·경제 이웃 3,', 'TextView::이웃:']
+[bot] naver_like_skip_home_btn (140,2155)
+[bot] naver_cmt_box_miss cn=56 hints=[]
+[2026-12-30 22:24:42] [fail_dump] captured naver https://m.blog.naver.com/liber10/224518786267 (2/3)
+[2026-12-30 22:24:42] [PARTIAL/MISS(try=1)] naver 한국 에머슨 블로그 이벤트 | https://m.blog.naver.com/liber10/224518786267 | req=follow,like,comment | follow=miss(follow_not_found(n=341)) like=miss(like_btn_overlaps_home(140,2155)) comment=miss(cmt_box_not_found(cn=56))
 [bot] awake pwr=
 [bot] open https://m.blog.naver.com/isugroup/224123342153 (pkg=com.nhn.android.search)
-[bot] naver_follow_confirm tap(995,170)
-[bot] naver_like_miss n=113 hints=[]
-[bot] naver_cmt_btn_miss n=113 hints=[]
-[2026-12-30 21:55:40] [fail_dump] captured naver https://m.blog.naver.com/isugroup/224123342153 (3/3)
-[2026-12-30 21:55:40] [PARTIAL/MISS(try=1)] naver 이수그룹 블로그 출석 댓글 이벤트 | https://m.blog.naver.com/isugroup/224123342153 | req=follow,like,comment | follow=ok(tap_confirm(875,796->995,170)) like=miss(like_not_found(n=113)) comment=miss(cmt_btn_not_found(n=113))
+[bot] naver_follow_miss n=238 hints=['View:::이웃', 'TextView::이웃:', 'TextView:SE-93942150-d8dc-493a-9bd7-3cab21399d0b:서로이웃:', 'Button::이웃:', 'TextView::이웃:']
+[bot] naver_like_skip_home_btn (157,2155)
+[bot] naver_cmt_box_miss cn=72 hints=[]
+[2026-12-30 22:25:11] [fail_dump] captured naver https://m.blog.naver.com/isugroup/224123342153 (3/3)
+[2026-12-30 22:25:11] [PARTIAL/MISS(try=1)] naver 이수그룹 블로그 출석 댓글 이벤트 | https://m.blog.naver.com/isugroup/224123342153 | req=follow,like,comment | follow=miss(follow_not_found(n=238)) like=miss(like_btn_overlaps_home(157,2155)) comment=miss(cmt_box_not_found(cn=72))
 [bot] awake pwr=
 [bot] open https://m.blog.naver.com/nosmokeguide9030/224516705427 (pkg=com.nhn.android.search)
-[bot] naver_follow_confirm tap(995,170)
-[bot] naver_like_miss n=73 hints=[]
-[bot] naver_cmt_btn_miss n=73 hints=[]
-[2026-12-30 21:56:08] [PARTIAL/MISS(try=1)] naver 금연길라잡이 새해 다짐 댓글 이벤트 | https://m.blog.naver.com/nosmokeguide9030/224516705427 | req=follow,like,comment | follow=ok(tap_confirm(540,987->995,170)) like=miss(like_not_found(n=73)) comment=miss(cmt_btn_not_found(n=73))
-[2026-12-30 21:56:17] checking naver blog notifications for win keywords...
+[bot] naver_follow_miss n=246 hints=['View:::이웃', 'TextView::이웃:', 'TextView:SE-edea93cb-2515-4085-b72f-afe449e4baec:이웃 추가하기:', 'TextView:SE-19681e9b-6214-4564-8f30-adabe6e664f4:블로그 이웃 태그(소문내기):', 'Button::이웃:', 'TextView::이웃:']
+[bot] naver_like_skip_home_btn (157,2155)
+[bot] naver_cmt_box_miss cn=72 hints=[]
+[2026-12-30 22:25:38] [PARTIAL/MISS(try=1)] naver 금연길라잡이 새해 다짐 댓글 이벤트 | https://m.blog.naver.com/nosmokeguide9030/224516705427 | req=follow,like,comment | follow=miss(follow_not_found(n=246)) like=miss(like_btn_overlaps_home(157,2155)) comment=miss(cmt_box_not_found(cn=72))
+[2026-12-30 22:25:46] checking naver blog notifications for win keywords...
 [bot] awake pwr=
 [bot] open https://m.blog.naver.com/MyBlog.naver (pkg=com.nhn.android.search)
 [bot] awake pwr=
 [bot] open https://m.naver.com/my/ (pkg=com.nhn.android.search)
-[2026-12-30 21:56:35] dm_hits=0
-[2026-12-30 21:56:35] end ok=0 fail=4 skip=0 skip_fail_limit=0 no_spec=0 dm_hits=0 total_done=567
-[2026-12-30 21:56:38] [report] uploaded g82_fail_dumps.txt HTTP 200
+[2026-12-30 22:26:04] dm_hits=0
+[2026-12-30 22:26:04] end ok=0 fail=4 skip=0 skip_fail_limit=0 no_spec=0 dm_hits=0 total_done=572
+[2026-12-30 22:26:06] [report] uploaded g82_fail_dumps.txt HTTP 200
