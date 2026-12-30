@@ -1,50 +1,54 @@
-started=2026-12-30 01:44:39
-ended=2026-12-30 01:47:13
-queue_lines=5
-ok=0
-fail=5
+started=2026-12-30 21:56:40
+ended=2026-12-30 22:01:12
+queue_lines=7
+ok=1
+fail=6
 skipped=0
 skip_fail_limit=0
 no_spec=0
 dm_hits=0
-total_done=564
+total_done=568
 error=
+bot_update=same(sha=d9678b3d13fc)
+fail_dumps=3
 --- dm_check ---
 (none)
 --- item_results (latest 40) ---
-[PARTIAL/MISS(try=1)] youtube 바람의나라 유튜브 이벤트 | https://www.youtube.com/watch?v=jAgs7Y77WIE | req=sub,like,comment | sub=ok(tap(188,940)) like=ok(tap(616,938)) comment=miss(cmt_section_not_found(n=122))
-[PARTIAL/MISS(try=1)] youtube 포스코이앤씨TV 유튜브 이벤트 | https://www.youtube.com/watch?v=VxX0Cb2WvAM | req=sub,like,comment | sub=ok(tap(188,940)) like=ok(tap(616,938)) comment=miss(cmt_section_not_found(n=132))
-[PARTIAL/MISS(try=1)] youtube 부산광역시 부산튜브 이벤트 | https://www.youtube.com/watch?v=I1pV09j0btY | req=sub,like,comment | sub=ok(tap(188,940)) like=ok(tap(616,938)) comment=miss(cmt_section_not_found(n=129))
-[PARTIAL/MISS(try=1)] youtube 식품의약품안전처 캠페인 영상 | https://youtu.be/-XKcXtpF1cA | req=sub,like,comment | sub=ok(tap(188,1147)) like=ok(tap(616,1145)) comment=miss(cmt_section_not_found(n=122))
-[PARTIAL/MISS(try=1)] youtube 한국재정정보원 모두의 재정 | https://youtu.be/C0PoS3Oxmcg | req=sub,like,comment | sub=ok(tap(188,940)) like=ok(tap(616,938)) comment=miss(cmt_section_not_found(n=122))
+[PARTIAL/MISS(try=1)] youtube 교보문고 오늘부터 1권 김재경 작가 편 독서 | https://www.youtube.com/watch?v=lcxo9XyvcF8 | req=sub,like,comment | sub=miss(sub_not_found(n=189)) like=ok(tap(616,938)) comment=ok(posted(김재경 작가님 편 너무 잘 봤습니다!))
+[OK] youtube 하이라이프PC 구독자 감사 라이브 추첨 | https://www.youtube.com/watch?v=XaQHAGA-I1A | req=sub,like,comment | sub=ok(tap(188,940)) like=ok(tap(616,938)) comment=ok(posted(하이라이프PC 늘 응원합니다! 1월 ))
+[PARTIAL/MISS(try=1)] youtube 바람의나라 유튜브 이벤트 | https://www.youtube.com/watch?v=jAgs7Y77WIE | req=sub,like,comment | sub=miss(sub_not_found(n=175)) like=ok(tap(616,938)) comment=ok(posted(좋은 영상 잘 봤습니다! 새해에도 기))
+[PARTIAL/MISS(try=1)] youtube 포스코이앤씨TV 유튜브 이벤트 | https://www.youtube.com/watch?v=VxX0Cb2WvAM | req=sub,like,comment | sub=miss(sub_not_found(n=160)) like=ok(tap(616,938)) comment=ok(posted(유익한 영상 감사합니다! 2027년도))
+[PARTIAL/MISS(try=1)] youtube 부산광역시 부산튜브 이벤트 | https://www.youtube.com/watch?v=I1pV09j0btY | req=sub,like,comment | sub=miss(sub_not_found(n=161)) like=ok(tap(616,938)) comment=ok(posted(재미있게 시청했습니다! 앞으로도 좋은))
+[PARTIAL/MISS(try=1)] youtube 식품의약품안전처 캠페인 영상 | https://youtu.be/-XKcXtpF1cA | req=sub,like,comment | sub=miss(sub_not_found(n=153)) like=ok(tap(616,1145)) comment=miss(send_btn_not_found(pn=26))
+[PARTIAL/MISS(try=1)] youtube 한국재정정보원 모두의 재정 | https://youtu.be/C0PoS3Oxmcg | req=sub,like,comment | sub=miss(sub_not_found(n=152)) like=ok(tap(616,938)) comment=ok(posted(이해하기 쉽게 설명해 주셔서 감사합니))
 --- log_tail (latest 30) ---
-[bot] open https://www.instagram.com/reel/DhRUSucg16h
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
+[bot] yt_sub_miss n=160 hints=['ViewGroup:::포스코이앤씨TV 구독자 4.28만명']
+[bot] yt_cmt_geom_tap bar_bottom=998 -> (540, 1128)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-29 18:28:40] [OK] insta 이사부크루즈 - 연말 팔로우 EVENT | https://www.instagram.com/reel/DhRUSucg16h | req=follow,comment | follow=ok(post_tap(590,1938)) comment=ok(posted(참여완료))
+[2026-12-30 21:59:02] [fail_dump] captured youtube https://www.youtube.com/watch?v=VxX0Cb2WvAM (3/3)
+[2026-12-30 21:59:02] [PARTIAL/MISS(try=1)] youtube 포스코이앤씨TV 유튜브 이벤트 | https://www.youtube.com/watch?v=VxX0Cb2WvAM | req=sub,like,comment | sub=miss(sub_not_found(n=160)) like=ok(tap(616,938)) comment=ok(posted(유익한 영상 감사합니다! 2027년도))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhT_8R4CJPZ
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(542, 2225)
+[bot] open https://www.youtube.com/watch?v=I1pV09j0btY (pkg=com.google.android.youtube)
+[bot] yt_sub_miss n=161 hints=[]
+[bot] yt_cmt_geom_tap bar_bottom=998 -> (540, 1128)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-29 18:29:13] [OK] insta 현대리바트 - 크리스마스 디저트 고르기 댓글 | https://www.instagram.com/p/DhT_8R4CJPZ | req=comment | comment=ok(posted(찐빵 산타 케이크를 직접 만들어 보고))
+[2026-12-30 21:59:38] [PARTIAL/MISS(try=1)] youtube 부산광역시 부산튜브 이벤트 | https://www.youtube.com/watch?v=I1pV09j0btY | req=sub,like,comment | sub=miss(sub_not_found(n=161)) like=ok(tap(616,938)) comment=ok(posted(재미있게 시청했습니다! 앞으로도 좋은))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhNRWhzE5HU/
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(530, 1345)
+[bot] open https://youtu.be/-XKcXtpF1cA (pkg=com.google.android.youtube)
+[bot] yt_sub_miss n=153 hints=['ViewGroup:::식품의약품안전처 구독자 10.8만명']
+[bot] yt_cmt_geom_tap bar_bottom=1205 -> (540, 1335)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-29 18:29:59] [PARTIAL/MISS] insta 두호코퍼레이션 - 팔로워 7,000명 감사  | https://www.instagram.com/p/DhNRWhzE5HU/ | req=follow,comment | follow=miss(follow_btn_not_found_on_profile(pn=70)) comment=ok(posted(두픽 콘텐츠가 제일 재미있었어요! 앞))
+[bot] yt_cmt_send_miss pn=26 hints=['ImageView:::', 'ImageView:::Action menu', 'ImageView:::드래그 핸들']
+[2026-12-30 22:00:13] [PARTIAL/MISS(try=1)] youtube 식품의약품안전처 캠페인 영상 | https://youtu.be/-XKcXtpF1cA | req=sub,like,comment | sub=miss(sub_not_found(n=153)) like=ok(tap(616,1145)) comment=miss(send_btn_not_found(pn=26))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/reel/DggtSAynZ2g
-[2026-12-29 18:30:26] [PARTIAL/MISS] insta 케미프렌즈 - 크리스마스 팔로우 이벤트 | https://www.instagram.com/reel/DggtSAynZ2g | req=follow,like,comment | dump=miss(0_nodes focus=mCurrentFocus=Window{8d98192 u0 com.instagram.android/instagram.features.clips.urlhandlers.clips.Cli)
-[bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhR_JUVCXGI/
-[2026-12-29 18:30:50] [PARTIAL/MISS] insta 베베허그 - 2주년 축하 댓글 이벤트 | https://www.instagram.com/p/DhR_JUVCXGI/ | req=follow,comment | follow=miss(profile_not_found(n=27)) comment=miss(comment_btn_not_found(n=27))
-[bot] awake pwr=
-[bot] open https://www.threads.com/@cleare_official/post/DhZ6DQoIAFa
+[bot] open https://youtu.be/C0PoS3Oxmcg (pkg=com.google.android.youtube)
+[bot] yt_sub_miss n=152 hints=['ViewGroup:::한국재정정보원 구독자 3.07천명']
+[bot] yt_cmt_geom_tap bar_bottom=998 -> (540, 1128)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-29 18:31:22] [PARTIAL/MISS] threads 클레아레 - 스레드 팔로워 100명 돌파 기 | https://www.threads.com/@cleare_official/post/DhZ6DQoIAFa | req=follow,comment | follow=miss(follow_not_found(n=92)) comment=miss(post_btn_not_found(pn=51))
-[2026-12-29 18:31:34] checking dm inbox for win keywords...
+[2026-12-30 22:00:48] [PARTIAL/MISS(try=1)] youtube 한국재정정보원 모두의 재정 | https://youtu.be/C0PoS3Oxmcg | req=sub,like,comment | sub=miss(sub_not_found(n=152)) like=ok(tap(616,938)) comment=ok(posted(이해하기 쉽게 설명해 주셔서 감사합니))
+[2026-12-30 22:00:57] checking youtube notifications for win keywords...
 [bot] awake pwr=
-[bot] open https://www.instagram.com/direct/inbox/
-[2026-12-29 18:31:44] dm_hits=0
-[2026-12-29 18:31:44] end ok=6 fail=4 skip=132 no_spec=20 dm_hits=0 total_done=559
-[2026-12-29 18:31:45] [report] uploaded HTTP 200
+[bot] open https://www.youtube.com/feed/subscriptions (pkg=com.google.android.youtube)
+[2026-12-30 22:01:12] dm_hits=0
+[2026-12-30 22:01:12] end ok=1 fail=6 skip=0 skip_fail_limit=0 no_spec=0 dm_hits=0 total_done=568
+[2026-12-30 22:01:14] [report] uploaded g82_fail_dumps.txt HTTP 200
