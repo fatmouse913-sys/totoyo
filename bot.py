@@ -50,10 +50,18 @@ def ensure_awake():
 
 def open_url(url, pkg="com.instagram.android", wait=6):
     ensure_awake()
-    log(f"open {url}")
+    log(f"open {url} (pkg={pkg})")
     r = shell(f"am start -W -a android.intent.action.VIEW -p {pkg} -d '{url}'")
-    if r.returncode != 0:
-        r = shell(f"am start -W -a android.intent.action.VIEW -d '{url}'")
+    out_l = ((r.stdout or "") + " " + (r.stderr or "")).lower()
+    if r.returncode != 0 or "unable to resolve" in out_l or "error:" in out_l:
+        # Force explicit component/package retry without dropping to Naver in-app browser
+        if pkg == "com.instagram.android":
+            log(f"open_url_retry pkg={pkg} rc={r.returncode} out={out_l[:80].strip()}")
+            r = shell(f"am start -W -a android.intent.action.VIEW -d '{url}' {pkg}")
+            out_l = ((r.stdout or "") + " " + (r.stderr or "")).lower()
+        if r.returncode != 0 or "unable to resolve" in out_l or "error:" in out_l:
+            log(f"open_url_fallback_no_pkg rc={r.returncode}")
+            r = shell(f"am start -W -a android.intent.action.VIEW -d '{url}'")
     time.sleep(wait)
     return r.returncode == 0
 
@@ -375,13 +383,38 @@ def check_naver_wins():
             hits.append(h)
     return hits[:10]
 
+def _escape_inapp_browser_to_insta(nodes):
+    """If an IG URL landed in Naver/Chrome in-app browser, tap '앱으로 이동' / 'Instagram 열기'."""
+    focus = get_focus()
+    if "com.instagram.android" in focus:
+        return nodes, focus
+    btn, bc = find_exact_label(nodes, ["앱으로 이동", "Instagram 열기", "앱에서 열기", "Open in app", "Open Instagram"])
+    if not btn:
+        btn, bc = find_partial_label(nodes, ["앱으로 이동", "Instagram 열기", "앱에서 열기"])
+    if btn and bc:
+        log(f"escape_browser tap '{btn.get('text') or btn.get('desc')}' at {bc} (focus={focus[:40]})")
+        tap(bc[0], bc[1], wait=5.0)
+        new_nodes = dump_nodes(retries=4, delay=2.0)
+        return (new_nodes or nodes), get_focus()
+    return nodes, focus
+
 def run_insta_event(url, actions, comment_text=""):
     is_reel = ("/reel/" in url or "/reels/" in url)
     open_url(url, "com.instagram.android", wait=8 if is_reel else 6)
     res = {}
     nodes = dump_nodes(retries=4, delay=2.0)
     if not nodes:
-        return {"dump": ("miss", f"0_nodes focus={get_focus()}")}
+        foc = get_focus()
+        if "ClipsUrlHandler" in foc or "UrlHandler" in foc:
+            log(f"insta_handler_wait focus={foc[:60]}")
+            time.sleep(4.0)
+            nodes = dump_nodes(retries=4, delay=2.0)
+            foc = get_focus()
+        if not nodes:
+            return {"dump": ("miss", f"0_nodes focus={foc}")}
+    nodes, foc = _escape_inapp_browser_to_insta(nodes)
+    if "com.instagram.android" not in foc and any("페이지를 찾을 수 없습니다" in (n.get("text", "") or "") for n in nodes):
+        return {"dump": ("miss", f"inapp_browser_not_found focus={foc[:60]}")}
     if "follow" in actions:
         res["follow"] = do_follow(nodes)
         nodes = dump_nodes(retries=3, delay=1.5)
