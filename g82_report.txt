@@ -1,5 +1,5 @@
-started=2026-12-30 18:51:42
-ended=2026-12-30 18:54:36
+started=2026-12-30 21:51:37
+ended=2026-12-30 21:54:14
 queue_lines=128
 ok=0
 fail=4
@@ -9,43 +9,43 @@ no_spec=20
 dm_hits=0
 total_done=567
 error=
-bot_update=updated(sha=798c648a16a5 prev_local=9478aeb417d4 bytes=34978)
+bot_update=updated(sha=d9678b3d13fc prev_local=0bf823fa3573 bytes=38686)
 fail_dumps=3
 --- dm_check ---
 (none)
 --- item_results (latest 40) ---
-[PARTIAL/MISS(try=1)] insta 케미프렌즈 - 크리스마스 팔로우 이벤트 | https://www.instagram.com/reel/DggtSAynZ2g | req=follow,like,comment | dump=miss(0_nodes focus=mCurrentFocus=Window{15e3786 u0 com.instagram.android/instagram.features.clips.urlhandlers.clips.Cli)
-[PARTIAL/MISS(try=1)] insta 베베허그 - 2주년 축하 댓글 이벤트 | https://www.instagram.com/p/DhR_JUVCXGI/ | req=follow,comment | follow=miss(profile_not_found(n=75)) comment=miss(comment_btn_not_found(n=75))
-[PARTIAL/MISS(try=1)] insta 위틀집 - 올해도 꼼꼼하게 양치 완료 댓글  | https://www.instagram.com/p/Dhe75mYIkbQ/ | req=follow,comment | follow=miss(profile_not_found(n=75)) comment=miss(comment_btn_not_found(n=75))
-[PARTIAL/MISS(try=1)] threads 깨알뉴스 - 메가MGC커피 아메리카노 5명  | https://www.threads.com/@kkaeal.news/post/DhbiXbUE0MN | req=follow,like,comment | follow=miss(follow_not_found(n=76)) like=ok(tap(191,2369)) comment=miss(reply_input_not_found(cn=75))
+[PARTIAL/MISS(try=1)] insta 케미프렌즈 - 크리스마스 팔로우 이벤트 | https://www.instagram.com/reel/DggtSAynZ2g | req=follow,like,comment | follow=miss(profile_not_found(n=1)) like=miss(like_not_found(n=1)) comment=miss(comment_btn_not_found(n=1))
+[PARTIAL/MISS(try=1)] insta 베베허그 - 2주년 축하 댓글 이벤트 | https://www.instagram.com/p/DhR_JUVCXGI/ | req=follow,comment | follow=ok(post_tap(940,669)) comment=miss(comment_input_not_found(cn=113))
+[PARTIAL/MISS(try=1)] insta 위틀집 - 올해도 꼼꼼하게 양치 완료 댓글  | https://www.instagram.com/p/Dhe75mYIkbQ/ | req=follow,comment | follow=ok(profile_tap(619,733)) comment=miss(comment_btn_not_found(n=159))
+[PARTIAL/MISS(try=1)] threads 깨알뉴스 - 메가MGC커피 아메리카노 5명  | https://www.threads.com/@kkaeal.news/post/DhbiXbUE0MN | req=follow,like,comment | follow=miss(follow_not_found(n=76)) like=ok(tap(194,2369)) comment=miss(reply_input_not_found(cn=159))
 --- log_tail (latest 30) ---
-[2026-12-30 18:51:42] bot_update=updated(sha=798c648a16a5 prev_local=9478aeb417d4 bytes=34978)
 [bot] awake pwr=
-[2026-12-30 18:51:44] start queue=128 done=567 fails_tracked=0 limit=10
+[bot] open https://www.instagram.com/reel/DggtSAynZ2g (pkg=com.instagram.android)
+[bot] insta_follow_miss n=1 hints=[]
+[bot] insta_like_miss n=1 hints=[]
+[bot] insta_comment_btn_miss n=1 hints=[]
+[2026-12-30 21:51:56] [PARTIAL/MISS(try=1)] insta 케미프렌즈 - 크리스마스 팔로우 이벤트 | https://www.instagram.com/reel/DggtSAynZ2g | req=follow,like,comment | follow=miss(profile_not_found(n=1)) like=miss(like_not_found(n=1)) comment=miss(comment_btn_not_found(n=1))
+[2026-12-30 21:51:56] [fail_dump] captured insta https://www.instagram.com/reel/DggtSAynZ2g (1/3)
 [bot] awake pwr=
-[bot] open https://www.instagram.com/reel/DggtSAynZ2g
-[2026-12-30 18:52:46] [PARTIAL/MISS(try=1)] insta 케미프렌즈 - 크리스마스 팔로우 이벤트 | https://www.instagram.com/reel/DggtSAynZ2g | req=follow,like,comment | dump=miss(0_nodes focus=mCurrentFocus=Window{15e3786 u0 com.instagram.android/instagram.features.clips.urlhandlers.clips.Cli)
-[2026-12-30 18:52:58] [fail_dump] captured insta https://www.instagram.com/reel/DggtSAynZ2g (1/3)
+[bot] open https://www.instagram.com/p/DhR_JUVCXGI/ (pkg=com.instagram.android)
+[bot] escape_browser tap '앱으로 이동' at (539, 747) (focus=mCurrentFocus=Window{cf050ce u0 com.nhn.)
+[bot] comment_box_miss cn=113 hints=[]
+[2026-12-30 21:52:43] [PARTIAL/MISS(try=1)] insta 베베허그 - 2주년 축하 댓글 이벤트 | https://www.instagram.com/p/DhR_JUVCXGI/ | req=follow,comment | follow=ok(post_tap(940,669)) comment=miss(comment_input_not_found(cn=113))
+[2026-12-30 21:52:43] [fail_dump] captured insta https://www.instagram.com/p/DhR_JUVCXGI/ (2/3)
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhR_JUVCXGI/
-[bot] insta_follow_miss n=75 hints=[]
-[bot] insta_comment_btn_miss n=75 hints=[]
-[2026-12-30 18:53:19] [PARTIAL/MISS(try=1)] insta 베베허그 - 2주년 축하 댓글 이벤트 | https://www.instagram.com/p/DhR_JUVCXGI/ | req=follow,comment | follow=miss(profile_not_found(n=75)) comment=miss(comment_btn_not_found(n=75))
-[2026-12-30 18:53:19] [fail_dump] captured insta https://www.instagram.com/p/DhR_JUVCXGI/ (2/3)
+[bot] open https://www.instagram.com/p/Dhe75mYIkbQ/ (pkg=com.instagram.android)
+[bot] escape_browser tap '앱으로 이동' at (539, 747) (focus=mCurrentFocus=Window{cf050ce u0 com.nhn.)
+[bot] insta_comment_btn_miss n=159 hints=[]
+[2026-12-30 21:53:20] [PARTIAL/MISS(try=1)] insta 위틀집 - 올해도 꼼꼼하게 양치 완료 댓글  | https://www.instagram.com/p/Dhe75mYIkbQ/ | req=follow,comment | follow=ok(profile_tap(619,733)) comment=miss(comment_btn_not_found(n=159))
+[2026-12-30 21:53:20] [fail_dump] captured insta https://www.instagram.com/p/Dhe75mYIkbQ/ (3/3)
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/Dhe75mYIkbQ/
-[bot] insta_follow_miss n=75 hints=[]
-[bot] insta_comment_btn_miss n=75 hints=[]
-[2026-12-30 18:53:41] [PARTIAL/MISS(try=1)] insta 위틀집 - 올해도 꼼꼼하게 양치 완료 댓글  | https://www.instagram.com/p/Dhe75mYIkbQ/ | req=follow,comment | follow=miss(profile_not_found(n=75)) comment=miss(comment_btn_not_found(n=75))
-[2026-12-30 18:53:41] [fail_dump] captured insta https://www.instagram.com/p/Dhe75mYIkbQ/ (3/3)
-[bot] awake pwr=
-[bot] open https://www.threads.com/@kkaeal.news/post/DhbiXbUE0MN
+[bot] open https://www.threads.com/@kkaeal.news/post/DhbiXbUE0MN (pkg=com.instagram.barcelona)
 [bot] threads_follow_miss n=76 hints=['View:barcelona_tab_profile::']
-[bot] threads_reply_input_miss cn=75 hints=[]
-[2026-12-30 18:54:16] [PARTIAL/MISS(try=1)] threads 깨알뉴스 - 메가MGC커피 아메리카노 5명  | https://www.threads.com/@kkaeal.news/post/DhbiXbUE0MN | req=follow,like,comment | follow=miss(follow_not_found(n=76)) like=ok(tap(191,2369)) comment=miss(reply_input_not_found(cn=75))
-[2026-12-30 18:54:27] checking dm inbox for win keywords...
+[bot] threads_reply_input_miss cn=159 hints=[]
+[2026-12-30 21:53:57] [PARTIAL/MISS(try=1)] threads 깨알뉴스 - 메가MGC커피 아메리카노 5명  | https://www.threads.com/@kkaeal.news/post/DhbiXbUE0MN | req=follow,like,comment | follow=miss(follow_not_found(n=76)) like=ok(tap(194,2369)) comment=miss(reply_input_not_found(cn=159))
+[2026-12-30 21:54:05] checking dm inbox for win keywords...
 [bot] awake pwr=
-[bot] open https://www.instagram.com/direct/inbox/
-[2026-12-30 18:54:36] dm_hits=0
-[2026-12-30 18:54:36] end ok=0 fail=4 skip=104 skip_fail_limit=0 no_spec=20 dm_hits=0 total_done=567
-[2026-12-30 18:54:38] [report] uploaded g82_fail_dumps.txt HTTP 201
+[bot] open https://www.instagram.com/direct/inbox/ (pkg=com.instagram.android)
+[2026-12-30 21:54:14] dm_hits=0
+[2026-12-30 21:54:14] end ok=0 fail=4 skip=104 skip_fail_limit=0 no_spec=20 dm_hits=0 total_done=567
+[2026-12-30 21:54:15] [report] uploaded g82_fail_dumps.txt HTTP 200
