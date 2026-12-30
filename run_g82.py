@@ -460,7 +460,16 @@ def main():
                 f"bot_update={bot_update_summary()}",
                 f"run_fail={fail} dumped={len(fail_dumps)} (max {MAX_FAIL_DUMPS})",
             ])
-            upload_report(dump_header + "\n" + "\n".join(fail_dumps) + "\n", FAIL_DUMP_PATH,
+            ch_tag = "insta"
+            if "naver" in report_path:
+                ch_tag = "naver"
+            elif "yt" in report_path or "youtube" in report_path:
+                ch_tag = "yt"
+            ch_dump_path = f"g82_fail_dumps_{ch_tag}.txt"
+            dump_body = dump_header + "\n" + "\n".join(fail_dumps) + "\n"
+            upload_report(dump_body, ch_dump_path,
+                          message=f"g82 fail dumps ({ch_tag}) {datetime.datetime.now().strftime('%Y-%m-%d %H:%M')}")
+            upload_report(dump_body, FAIL_DUMP_PATH,
                           message=f"g82 fail dumps {datetime.datetime.now().strftime('%Y-%m-%d %H:%M')}")
         except Exception as e:
             log(f"[fail_dump] upload error: {e}")
