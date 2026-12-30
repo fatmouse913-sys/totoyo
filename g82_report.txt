@@ -1,7 +1,7 @@
-started=2026-12-30 14:25:00
-ended=2026-12-30 14:26:03
-queue_lines=129
-ok=1
+started=2026-12-30 18:25:00
+ended=2026-12-30 18:25:13
+queue_lines=128
+ok=0
 fail=0
 skipped=104
 skip_fail_limit=4
@@ -12,16 +12,7 @@ error=
 --- dm_check ---
 (none)
 --- item_results (latest 40) ---
-[OK] insta 울트라인 - OX 퀴즈 댓글 이벤트 (네이버 | https://www.instagram.com/p/DhM5zCHvjKE/ | req=follow,like,comment | follow=ok(profile_tap(257,706)) like=ok(tap(60,1777)) comment=ok(posted(O))
 --- log_tail (latest 30) ---
-[bot] insta_follow_miss n=75 hints=[]
-[bot] insta_comment_btn_miss n=75 hints=[]
-[2026-12-30 09:26:52] [PARTIAL/MISS(try=2)] insta 위틀집 - 올해도 꼼꼼하게 양치 완료 댓글  | https://www.instagram.com/p/Dhe75mYIkbQ/ | req=follow,comment | follow=miss(profile_not_found(n=75)) comment=miss(comment_btn_not_found(n=75))
-[bot] awake pwr=
-[bot] open https://www.threads.com/@kkaeal.news/post/DhbiXbUE0MN
-[bot] threads_follow_miss n=76 hints=['View:barcelona_tab_profile::']
-[bot] threads_reply_input_miss cn=75 hints=[]
-[2026-12-30 09:27:30] [PARTIAL/MISS(try=2)] threads 깨알뉴스 - 메가MGC커피 아메리카노 5명  | https://www.threads.com/@kkaeal.news/post/DhbiXbUE0MN | req=follow,like,comment | follow=miss(follow_not_found(n=76)) like=ok(tap(194,2369)) comment=miss(reply_input_not_found(cn=75))
 [bot] awake pwr=
 [bot] open https://www.threads.com/@haepari.corp/post/DhGrGMoDiU4
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
@@ -44,3 +35,11 @@ error=
 [bot] open https://www.instagram.com/direct/inbox/
 [2026-12-30 14:26:03] dm_hits=0
 [2026-12-30 14:26:03] end ok=1 fail=0 skip=104 skip_fail_limit=4 no_spec=20 dm_hits=0 total_done=567
+[2026-12-30 14:26:04] [report] uploaded HTTP 200
+[bot] awake pwr=
+[2026-12-30 18:25:03] start queue=128 done=567 fails_tracked=14 limit=10
+[2026-12-30 18:25:03] checking dm inbox for win keywords...
+[bot] awake pwr=
+[bot] open https://www.instagram.com/direct/inbox/
+[2026-12-30 18:25:13] dm_hits=0
+[2026-12-30 18:25:13] end ok=0 fail=0 skip=104 skip_fail_limit=4 no_spec=20 dm_hits=0 total_done=567
