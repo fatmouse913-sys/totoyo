@@ -688,8 +688,22 @@ def run_naver_event(url, actions, comment_text=""):
             if not fn:
                 fn, fc = find_partial_label(nodes, ["이웃추가"], exclude_terms=["취소"], clickable_only=True)
             if fn and fc:
-                tap(fc[0], fc[1], 1.5)
-                res["follow"] = ("ok", f"tap({fc[0]},{fc[1]})")
+                tap(fc[0], fc[1], 2.0)
+                fnodes = dump_nodes(retries=3, delay=1.2)
+                if any(nd.get("rid") == "buddyAddForm" or "이웃으로 추가합니다" in (nd.get("text") or "") or (nd.get("text") or "") == "이웃추가" for nd in fnodes):
+                    ok_btn, ok_c = find_exact_label(fnodes, ["확인"])
+                    if ok_btn and ok_c:
+                        tap(ok_c[0], ok_c[1], 2.0)
+                        log(f"naver_follow_confirm tap({ok_c[0]},{ok_c[1]})")
+                        res["follow"] = ("ok", f"tap_confirm({fc[0]},{fc[1]}->{ok_c[0]},{ok_c[1]})")
+                        nodes = dump_nodes(retries=3, delay=1.5)
+                    else:
+                        key(4, 1.5)
+                        res["follow"] = ("miss", "buddy_confirm_not_found")
+                        nodes = dump_nodes(retries=3, delay=1.2)
+                else:
+                    res["follow"] = ("ok", f"tap({fc[0]},{fc[1]})")
+                    nodes = fnodes or nodes
             else:
                 log(f"naver_follow_miss n={len(nodes)} hints={summarize_hints(nodes, ['이웃', 'buddy'])}")
                 res["follow"] = ("miss", f"follow_not_found(n={len(nodes)})")
@@ -707,8 +721,21 @@ def run_naver_event(url, actions, comment_text=""):
                 if m:
                     lx = max(60, int(m.group(1)) - 110)
                     ly = cc_bar[1]
-                    tap(lx, ly, 1.2)
-                    res["like"] = ("ok", f"bar_left_of_cmt({lx},{ly})")
+                    # Guard against Naver bottom toolbar Home button (x<185, y>=2130)
+                    home_hit = any(
+                        "홈 버튼" in (nd.get("desc") or "") and nd.get("bounds")
+                        and (lambda b: b and b[0] <= lx <= b[2] and b[1] <= ly <= b[3])(
+                            tuple(map(int, re.match(r"\[(\d+),(\d+)\]\[(\d+),(\d+)\]", nd["bounds"]).groups()))
+                            if re.match(r"\[(\d+),(\d+)\]\[(\d+),(\d+)\]", nd["bounds"]) else None
+                        )
+                        for nd in nodes
+                    )
+                    if home_hit or (lx < 185 and ly >= 2130):
+                        log(f"naver_like_skip_home_btn ({lx},{ly})")
+                        res["like"] = ("miss", f"like_btn_overlaps_home({lx},{ly})")
+                    else:
+                        tap(lx, ly, 1.2)
+                        res["like"] = ("ok", f"bar_left_of_cmt({lx},{ly})")
                 else:
                     res["like"] = ("miss", "like_bar_bounds_fail")
             else:
@@ -730,7 +757,7 @@ def run_naver_event(url, actions, comment_text=""):
                 cnodes = dump_nodes(retries=3, delay=1.5)
                 box, bc = None, None
                 for nd in cnodes:
-                    if "EditText" in (nd.get("class") or ""):
+                    if "EditText" in (nd.get("class") or "") and (nd.get("rid") or "") != "groupAddText":
                         bc = center(nd.get("bounds"))
                         if bc:
                             box = nd
@@ -741,7 +768,7 @@ def run_naver_event(url, actions, comment_text=""):
                     time.sleep(2.5)
                     cnodes = dump_nodes(retries=3, delay=1.5)
                     for nd in cnodes:
-                        if "EditText" in (nd.get("class") or ""):
+                        if "EditText" in (nd.get("class") or "") and (nd.get("rid") or "") != "groupAddText":
                             bc = center(nd.get("bounds"))
                             if bc:
                                 box = nd
