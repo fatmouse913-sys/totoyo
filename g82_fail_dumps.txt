@@ -1,0 +1,111 @@
+# g82 failure UI dumps 2026-12-30 18:54:36
+queue=g82_queue.txt report=g82_report.txt
+bot_update=updated(sha=798c648a16a5 prev_local=9478aeb417d4 bytes=34978)
+run_fail=4 dumped=3 (max 3)
+=== FAIL ===
+time=2026-12-30 18:52:58
+kind=insta | title=케미프렌즈 - 크리스마스 팔로우 이벤트 | url=https://www.instagram.com/reel/DggtSAynZ2g
+req=follow,like,comment
+result=dump=miss(0_nodes focus=mCurrentFocus=Window{15e3786 u0 com.instagram.android/instagram.features.clips.urlhandlers.clips.Cli)
+focus=mCurrentFocus=Window{15e3786 u0 com.instagram.android/instagram.features.clips.urlhandlers.clips.Cli
+nodes_total=0 (dump empty - screen off/locked or app not rendered)
+=== FAIL ===
+time=2026-12-30 18:53:19
+kind=insta | title=베베허그 - 2주년 축하 댓글 이벤트 | url=https://www.instagram.com/p/DhR_JUVCXGI/
+req=follow,comment
+result=follow=miss(profile_not_found(n=75)) comment=miss(comment_btn_not_found(n=75))
+focus=mCurrentFocus=Window{49f8e5 u0 com.nhn.android.search/com.nhn.android.search.browser.InAppBrowserAct
+nodes_total=75 nodes_kept=43
+  003 b=[0,0][1080,2400] clk=0 cls=LinearLayout rid=com.nhn.android.search:id/action_bar_root t='' cd=''
+  004 b=[0,0][1080,2400] clk=0 cls=FrameLayout rid=android:id/content t='' cd=''
+  005 b=[0,0][1080,2400] clk=0 cls=RelativeLayout rid=com.nhn.android.search.InAppBrowser:id/browserBody t='' cd=''
+  006 b=[0,0][1080,2400] clk=0 cls=FrameLayout rid=com.nhn.android.search.InAppBrowser:id/pepContainer t='' cd=''
+  007 b=[0,0][1080,2400] clk=0 cls=FrameLayout rid=com.nhn.android.search:id/modalContainer t='' cd=''
+  008 b=[0,0][1080,2400] clk=0 cls=FrameLayout rid=com.nhn.android.search.InAppBrowser:id/toolbarModalContainer t='' cd=''
+  009 b=[0,0][1080,2400] clk=0 cls=FrameLayout rid=com.nhn.android.search.InAppBrowser:id/inappMiniAssistantContainer t='' cd=''
+  010 b=[0,0][1080,2400] clk=0 cls=FrameLayout rid=com.nhn.android.search.InAppBrowser:id/keepView t='' cd=''
+  011 b=[0,100][1080,2280] clk=0 cls=FrameLayout rid=com.nhn.android.search:id/keepModalContainer t='' cd=''
+  012 b=[0,0][1080,2400] clk=0 cls=FrameLayout rid=com.nhn.android.search.InAppBrowser:id/inappWebView t='' cd=''
+  015 b=[0,100][1080,2280] clk=0 cls=FrameLayout rid=com.nhn.android.search:id/bodyView t='' cd=''
+  018 b=[0,100][1080,2155] clk=0 cls=WebView rid= t='페이지를 찾을 수 없습니다 • Instagram' cd=''
+  020 b=[0,100][1080,100] clk=0 cls=View rid=mount_0_0_KQ t='' cd=''
+  028 b=[970,125][1055,210] clk=1 cls=Button rid= t='닫기' cd=''
+  030 b=[52,525][1027,1545] clk=0 cls=Dialog rid= t='모든 기능을 이용해보세요' cd=''
+  032 b=[162,645][917,850] clk=1 cls=Button rid= t='앱으로 이동' cd=''
+  033 b=[182,897][822,972] clk=0 cls=TextView rid= t='모든 기능을 이용해보세요' cd=''
+  034 b=[182,992][880,1082] clk=0 cls=TextView rid= t='Instagram 앱에서 더 많은 사진과 동영상을 확인해보세요.' cd=''
+  035 b=[182,1107][445,1145] clk=0 cls=TextView rid= t='계속하면 Instagram' cd=''
+  036 b=[442,1107][565,1145] clk=1 cls=View rid= t='' cd='이용 약관'
+  037 b=[442,1107][565,1145] clk=0 cls=TextView rid= t='이용 약관' cd=''
+  038 b=[560,1107][607,1145] clk=0 cls=TextView rid= t='및' cd=''
+  039 b=[605,1107][827,1145] clk=1 cls=View rid= t='' cd='개인정보처리방침'
+  040 b=[605,1107][827,1145] clk=0 cls=TextView rid= t='개인정보처리방침' cd=''
+  041 b=[182,1107][890,1185] clk=0 cls=TextView rid= t='에 동의하게 됩니다.' cd=''
+  042 b=[162,1240][917,1350] clk=1 cls=Button rid= t='Instagram 열기' cd=''
+  043 b=[475,1380][605,1425] clk=1 cls=Button rid= t='가입하기' cd=''
+  049 b=[0,2155][1080,2280] clk=0 cls=FrameLayout rid=com.nhn.android.search:id/tailView t='' cd=''
+  053 b=[0,2155][180,2280] clk=1 cls=ViewGroup rid= t='' cd='홈 버튼'
+  055 b=[53,2180][128,2255] clk=0 cls=ImageView rid=com.nhn.android.search.InAppBrowser:id/toolbarIconView t='' cd=''
+  056 b=[180,2155][360,2280] clk=1 cls=ViewGroup rid= t='' cd='이전 페이지 버튼'
+  058 b=[233,2180][308,2255] clk=0 cls=ImageView rid=com.nhn.android.search.InAppBrowser:id/toolbarIconView t='' cd=''
+  059 b=[360,2155][540,2280] clk=1 cls=ViewGroup rid= t='' cd='다음 페이지 버튼'
+  061 b=[413,2180][488,2255] clk=0 cls=ImageView rid=com.nhn.android.search.InAppBrowser:id/toolbarIconView t='' cd=''
+  062 b=[540,2155][720,2280] clk=1 cls=ViewGroup rid= t='' cd='통합검색 버튼'
+  064 b=[593,2180][668,2255] clk=0 cls=ImageView rid=com.nhn.android.search.InAppBrowser:id/toolbarIconView t='' cd=''
+  065 b=[720,2155][900,2280] clk=1 cls=ViewGroup rid= t='' cd='새로고침 버튼'
+  067 b=[773,2180][848,2255] clk=0 cls=ImageView rid=com.nhn.android.search.InAppBrowser:id/toolbarIconView t='' cd=''
+  068 b=[900,2155][1080,2280] clk=1 cls=ViewGroup rid= t='' cd='메뉴 더보기 버튼'
+  070 b=[963,2205][1018,2230] clk=0 cls=ImageView rid=com.nhn.android.search.InAppBrowser:id/toolbarIconView t='' cd=''
+  072 b=[0,0][1080,100] clk=0 cls=View rid=com.nhn.android.search.InAppBrowser:id/inapp_status_bar t='' cd=''
+  073 b=[0,0][1080,100] clk=0 cls=View rid=android:id/statusBarBackground t='' cd=''
+  074 b=[0,2280][1080,2400] clk=0 cls=View rid=android:id/navigationBarBackground t='' cd=''
+=== FAIL ===
+time=2026-12-30 18:53:41
+kind=insta | title=위틀집 - 올해도 꼼꼼하게 양치 완료 댓글 이벤트 | url=https://www.instagram.com/p/Dhe75mYIkbQ/
+req=follow,comment
+result=follow=miss(profile_not_found(n=75)) comment=miss(comment_btn_not_found(n=75))
+focus=mCurrentFocus=Window{49f8e5 u0 com.nhn.android.search/com.nhn.android.search.browser.InAppBrowserAct
+nodes_total=75 nodes_kept=43
+  003 b=[0,0][1080,2400] clk=0 cls=LinearLayout rid=com.nhn.android.search:id/action_bar_root t='' cd=''
+  004 b=[0,0][1080,2400] clk=0 cls=FrameLayout rid=android:id/content t='' cd=''
+  005 b=[0,0][1080,2400] clk=0 cls=RelativeLayout rid=com.nhn.android.search.InAppBrowser:id/browserBody t='' cd=''
+  006 b=[0,0][1080,2400] clk=0 cls=FrameLayout rid=com.nhn.android.search.InAppBrowser:id/pepContainer t='' cd=''
+  007 b=[0,0][1080,2400] clk=0 cls=FrameLayout rid=com.nhn.android.search:id/modalContainer t='' cd=''
+  008 b=[0,0][1080,2400] clk=0 cls=FrameLayout rid=com.nhn.android.search.InAppBrowser:id/toolbarModalContainer t='' cd=''
+  009 b=[0,0][1080,2400] clk=0 cls=FrameLayout rid=com.nhn.android.search.InAppBrowser:id/inappMiniAssistantContainer t='' cd=''
+  010 b=[0,0][1080,2400] clk=0 cls=FrameLayout rid=com.nhn.android.search.InAppBrowser:id/keepView t='' cd=''
+  011 b=[0,100][1080,2280] clk=0 cls=FrameLayout rid=com.nhn.android.search:id/keepModalContainer t='' cd=''
+  012 b=[0,0][1080,2400] clk=0 cls=FrameLayout rid=com.nhn.android.search.InAppBrowser:id/inappWebView t='' cd=''
+  015 b=[0,100][1080,2280] clk=0 cls=FrameLayout rid=com.nhn.android.search:id/bodyView t='' cd=''
+  018 b=[0,100][1080,2155] clk=0 cls=WebView rid= t='페이지를 찾을 수 없습니다 • Instagram' cd=''
+  020 b=[0,100][1080,100] clk=0 cls=View rid=mount_0_0_df t='' cd=''
+  030 b=[970,125][1055,210] clk=1 cls=Button rid= t='닫기' cd=''
+  032 b=[52,525][1027,1545] clk=0 cls=Dialog rid= t='모든 기능을 이용해보세요' cd=''
+  034 b=[162,645][917,850] clk=1 cls=Button rid= t='앱으로 이동' cd=''
+  035 b=[182,897][822,972] clk=0 cls=TextView rid= t='모든 기능을 이용해보세요' cd=''
+  036 b=[182,992][880,1082] clk=0 cls=TextView rid= t='Instagram 앱에서 더 많은 사진과 동영상을 확인해보세요.' cd=''
+  037 b=[182,1107][445,1145] clk=0 cls=TextView rid= t='계속하면 Instagram' cd=''
+  038 b=[442,1107][565,1145] clk=1 cls=View rid= t='' cd='이용 약관'
+  039 b=[442,1107][565,1145] clk=0 cls=TextView rid= t='이용 약관' cd=''
+  040 b=[560,1107][607,1145] clk=0 cls=TextView rid= t='및' cd=''
+  041 b=[605,1107][827,1145] clk=1 cls=View rid= t='' cd='개인정보처리방침'
+  042 b=[605,1107][827,1145] clk=0 cls=TextView rid= t='개인정보처리방침' cd=''
+  043 b=[182,1107][890,1185] clk=0 cls=TextView rid= t='에 동의하게 됩니다.' cd=''
+  044 b=[162,1240][917,1350] clk=1 cls=Button rid= t='Instagram 열기' cd=''
+  045 b=[475,1380][605,1425] clk=1 cls=Button rid= t='가입하기' cd=''
+  049 b=[0,2155][1080,2280] clk=0 cls=FrameLayout rid=com.nhn.android.search:id/tailView t='' cd=''
+  053 b=[0,2155][180,2280] clk=1 cls=ViewGroup rid= t='' cd='홈 버튼'
+  055 b=[53,2180][128,2255] clk=0 cls=ImageView rid=com.nhn.android.search.InAppBrowser:id/toolbarIconView t='' cd=''
+  056 b=[180,2155][360,2280] clk=1 cls=ViewGroup rid= t='' cd='이전 페이지 버튼'
+  058 b=[233,2180][308,2255] clk=0 cls=ImageView rid=com.nhn.android.search.InAppBrowser:id/toolbarIconView t='' cd=''
+  059 b=[360,2155][540,2280] clk=1 cls=ViewGroup rid= t='' cd='다음 페이지 버튼'
+  061 b=[413,2180][488,2255] clk=0 cls=ImageView rid=com.nhn.android.search.InAppBrowser:id/toolbarIconView t='' cd=''
+  062 b=[540,2155][720,2280] clk=1 cls=ViewGroup rid= t='' cd='통합검색 버튼'
+  064 b=[593,2180][668,2255] clk=0 cls=ImageView rid=com.nhn.android.search.InAppBrowser:id/toolbarIconView t='' cd=''
+  065 b=[720,2155][900,2280] clk=1 cls=ViewGroup rid= t='' cd='새로고침 버튼'
+  067 b=[773,2180][848,2255] clk=0 cls=ImageView rid=com.nhn.android.search.InAppBrowser:id/toolbarIconView t='' cd=''
+  068 b=[900,2155][1080,2280] clk=1 cls=ViewGroup rid= t='' cd='메뉴 더보기 버튼'
+  070 b=[963,2205][1018,2230] clk=0 cls=ImageView rid=com.nhn.android.search.InAppBrowser:id/toolbarIconView t='' cd=''
+  072 b=[0,0][1080,100] clk=0 cls=View rid=com.nhn.android.search.InAppBrowser:id/inapp_status_bar t='' cd=''
+  073 b=[0,0][1080,100] clk=0 cls=View rid=android:id/statusBarBackground t='' cd=''
+  074 b=[0,2280][1080,2400] clk=0 cls=View rid=android:id/navigationBarBackground t='' cd=''
