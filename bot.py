@@ -3,6 +3,7 @@ import os, re, sys, time, json, html, base64, subprocess
 UI_XML = "/sdcard/ui.xml"
 ADB_IME = "com.android.adbkeyboard/.AdbIME"
 DM_KEYWORDS = ["당첨", "축하", "선정", "기프티콘", "경품", "발송", "쿠폰", "수령", "winner", "congrat"]
+LAST_NODES = []  # 마지막으로 성공한 uiautomator 덤프 노드 (run_g82.py 실패 덤프용)
 
 def log(msg):
     print(f"[bot] {msg}", flush=True)
@@ -79,6 +80,7 @@ def center(bounds):
     return ((x1 + x2) // 2, (y1 + y2) // 2)
 
 def dump_nodes(retries=3, delay=1.8):
+    global LAST_NODES
     for attempt in range(max(1, retries)):
         shell(f"rm -f {UI_XML}")
         shell(f"uiautomator dump {UI_XML}")
@@ -92,9 +94,11 @@ def dump_nodes(retries=3, delay=1.8):
                     d[k] = html.unescape(v)
                 nodes.append(d)
             if nodes:
+                LAST_NODES = nodes
                 return nodes
         if attempt + 1 < retries:
             time.sleep(delay)
+    LAST_NODES = []
     return []
 
 def summarize_hints(nodes, keywords, limit=8):
