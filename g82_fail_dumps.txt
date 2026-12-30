@@ -1,85 +1,86 @@
-# g82 failure UI dumps 2026-12-30 22:01:12
+# g82 failure UI dumps 2026-12-30 22:23:46
 queue=g82_yt_queue.txt report=g82_yt_report.txt
-bot_update=same(sha=d9678b3d13fc)
-run_fail=6 dumped=3 (max 3)
+bot_update=updated(sha=97f0fd014739 prev_local=0896a36285e1 bytes=40594)
+run_fail=2 dumped=2 (max 3)
 === FAIL ===
-time=2026-12-30 21:57:16
+time=2026-12-30 22:20:17
 kind=youtube | title=교보문고 오늘부터 1권 김재경 작가 편 독서대 이벤트 | url=https://www.youtube.com/watch?v=lcxo9XyvcF8
 req=sub,like,comment
-result=sub=miss(sub_not_found(n=189)) like=ok(tap(616,938)) comment=ok(posted(김재경 작가님 편 너무 잘 봤습니다!))
+result=sub=miss(sub_not_found(n=82)) like=miss(like_not_found(n=82)) comment=miss(cmt_section_not_found(n=82))
 focus=mCurrentFocus=Window{9180745 u0 com.google.android.youtube/com.google.android.apps.youtube.app.watch
-nodes_total=30 nodes_kept=20
-  003 b=[0,0][1080,2280] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/action_bar_root t='' cd=''
-  004 b=[0,0][1080,2280] clk=0 cls=FrameLayout rid=android:id/content t='' cd=''
-  005 b=[0,0][1080,2280] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/container t='' cd=''
-  006 b=[0,100][1080,1400] clk=0 cls=ViewGroup rid=com.google.android.youtube:id/coordinator t='' cd=''
-  007 b=[0,100][1080,1400] clk=1 cls=View rid=com.google.android.youtube:id/touch_outside t='' cd=''
-  008 b=[0,1026][1080,1400] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/design_bottom_sheet t='' cd=''
-  009 b=[0,1026][1080,1400] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/interstitials_container t='' cd=''
-  014 b=[153,1067][896,1152] clk=1 cls=EditText rid= t='김재경 작가님 편 너무 잘 봤습니다! 새해에도 좋은 책 많이 읽고 싶어요.' cd='김재경 작가님 편 너무 잘 봤습니다! 새해에도 좋은 책 많이 읽고 싶어요.'
-  016 b=[716,1172][806,1262] clk=0 cls=ViewGroup rid= t='' cd='타임스탬프 추가, 사용 중지됨'
-  017 b=[731,1187][791,1247] clk=0 cls=ImageView rid= t='' cd='타임스탬프를 추가하세요.'
-  018 b=[821,1172][911,1262] clk=1 cls=ViewGroup rid= t='' cd='GIF 추가'
-  020 b=[959,1174][1050,1265] clk=1 cls=ViewGroup rid= t='' cd='댓글 올리기'
-  022 b=[0,1280][154,1400] clk=1 cls=ViewGroup rid= t='' cd='❤'
-  023 b=[154,1280][309,1400] clk=1 cls=ViewGroup rid= t='' cd='😂'
-  024 b=[309,1280][463,1400] clk=1 cls=ViewGroup rid= t='' cd='🎉'
-  025 b=[463,1280][617,1400] clk=1 cls=ViewGroup rid= t='' cd='😢'
-  026 b=[617,1280][771,1400] clk=1 cls=ViewGroup rid= t='' cd='😮'
-  027 b=[771,1280][926,1400] clk=1 cls=ViewGroup rid= t='' cd='😅'
-  028 b=[926,1280][1080,1400] clk=1 cls=ViewGroup rid= t='' cd='😊'
-  029 b=[0,2280][1080,2400] clk=0 cls=View rid=android:id/navigationBarBackground t='' cd=''
+nodes_total=82 nodes_kept=57
+  003 b=[0,0][1080,2400] clk=0 cls=LinearLayout rid=com.google.android.youtube:id/action_bar_root t='' cd=''
+  004 b=[0,0][1080,2400] clk=0 cls=FrameLayout rid=android:id/content t='' cd=''
+  005 b=[0,0][1080,2400] clk=0 cls=DrawerLayout rid=com.google.android.youtube:id/more_drawer_container t='' cd=''
+  006 b=[0,0][1080,2400] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/slim_status_bar_player_container t='' cd=''
+  007 b=[0,0][1080,2280] clk=0 cls=ViewGroup rid=com.google.android.youtube:id/navigation_bar_divider_frame t='' cd=''
+  008 b=[0,0][1080,2280] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/global_slim_status_bar_container t='' cd=''
+  009 b=[0,0][1080,2280] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/accessibility_layer_container t='' cd=''
+  010 b=[0,0][1080,2280] clk=0 cls=ViewGroup rid=com.google.android.youtube:id/next_gen_watch_container_layout t='' cd=''
+  011 b=[0,0][1080,2280] clk=0 cls=ViewGroup rid=com.google.android.youtube:id/next_gen_watch_layout_no_player_fragment_container t='' cd=''
+  012 b=[540,1848][1060,2183] clk=0 cls=ViewGroup rid=com.google.android.youtube:id/watch_while_time_bar_view t='' cd=''
+  013 b=[540,1848][1060,2183] clk=0 cls=ViewGroup rid=com.google.android.youtube:id/floaty_bar_time_bar_view t='' cd=''
+  014 b=[540,2093][1060,2183] clk=1 cls=SeekBar rid=com.google.android.youtube:id/floaty_bar_time_bar_view t='' cd='0분 40초 중 0분 5초'
+  015 b=[540,1848][1060,2140] clk=1 cls=FrameLayout rid=com.google.android.youtube:id/floaty_bar_controls_view t='' cd='최소화된 플레이어'
+  016 b=[540,1848][1060,2140] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/watch_player t='' cd='동영상 플레이어'
+  017 b=[540,1848][1060,2140] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/player_fragment_container t='' cd=''
+  018 b=[540,1848][1060,2140] clk=0 cls=ViewGroup rid=com.google.android.youtube:id/player_view t='' cd=''
+  022 b=[540,1848][1060,2140] clk=1 cls=ViewGroup rid=com.google.android.youtube:id/player_overlays t='' cd=''
+  023 b=[540,1848][1060,2140] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/player_overlays_custom_views_container t='' cd=''
+  034 b=[540,1848][1060,2140] clk=0 cls=ViewGroup rid= t='' cd='최소화된 플레이어'
+  035 b=[540,1848][660,1968] clk=1 cls=ImageView rid=com.google.android.youtube:id/modern_miniplayer_overlay_action_button t='' cd='동영상 재생'
+  036 b=[940,1848][1060,1968] clk=1 cls=ImageView rid=com.google.android.youtube:id/modern_miniplayer_close t='' cd='최소화된 플레이어 닫기'
+  037 b=[560,2073][580,2120] clk=0 cls=LinearLayout rid=com.google.android.youtube:id/modern_miniplayer_subtitle_bar t='' cd=''
+  038 b=[560,2073][580,2120] clk=0 cls=TextView rid=com.google.android.youtube:id/modern_miniplayer_subtitle_text t='' cd=''
+  041 b=[0,0][1080,2280] clk=0 cls=ViewGroup rid=com.google.android.youtube:id/watch_while_layout_coordinator_layout t='' cd=''
+  042 b=[0,0][1080,2280] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/fab_container t='' cd=''
+  043 b=[0,0][1080,2280] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/pane_fragment_container t='' cd=''
+  044 b=[0,100][1080,2160] clk=0 cls=ScrollView rid=com.google.android.youtube:id/browse_fragment_layout_coordinator_layout t='' cd=''
+  045 b=[0,100][1080,340] clk=0 cls=LinearLayout rid=com.google.android.youtube:id/appbar_layout t='' cd=''
+  046 b=[0,100][1080,220] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/toolbar_container t='' cd=''
+  047 b=[0,100][1080,220] clk=0 cls=ViewGroup rid=com.google.android.youtube:id/toolbar t='' cd=''
+  048 b=[0,100][140,220] clk=1 cls=ImageButton rid= t='' cd='위로 이동'
+  049 b=[150,123][242,196] clk=0 cls=TextView rid= t='알림' cd=''
+  051 b=[860,100][980,220] clk=1 cls=Button rid=com.google.android.youtube:id/menu_search t='' cd='검색'
+  052 b=[980,100][1080,220] clk=1 cls=ImageView rid= t='' cd='옵션 더보기'
+  053 b=[0,220][1080,340] clk=0 cls=LinearLayout rid=com.google.android.youtube:id/filter_bar t='' cd=''
+  054 b=[0,220][1080,340] clk=0 cls=RecyclerView rid= t='' cd='필터'
+  055 b=[30,240][154,320] clk=1 cls=Button rid= t='' cd=''
+  056 b=[30,240][154,320] clk=0 cls=TextView rid=com.google.android.youtube:id/chip_cloud_chip_modern_text t='전체' cd=''
+  057 b=[174,240][298,320] clk=1 cls=Button rid= t='' cd=''
+  058 b=[174,240][298,320] clk=0 cls=TextView rid=com.google.android.youtube:id/chip_cloud_chip_modern_text t='멘션' cd=''
+  059 b=[0,340][1080,2160] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/pane_fragment_contents t='' cd=''
+  060 b=[0,340][1080,2160] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/loading_layout t='' cd=''
+  062 b=[0,340][1080,2160] clk=0 cls=RecyclerView rid=com.google.android.youtube:id/results t='' cd=''
+  065 b=[0,2160][1080,2280] clk=0 cls=LinearLayout rid=com.google.android.youtube:id/bottom_bar_container t='' cd=''
+  066 b=[0,2160][1080,2280] clk=0 cls=HorizontalScrollView rid=com.google.android.youtube:id/pivot_bar t='' cd=''
+  068 b=[0,2160][270,2280] clk=1 cls=Button rid= t='' cd='홈'
+  069 b=[105,2210][165,2270] clk=0 cls=ImageView rid=com.google.android.youtube:id/image t='' cd=''
+  070 b=[270,2160][540,2280] clk=1 cls=Button rid= t='' cd='Shorts'
+  071 b=[375,2210][435,2270] clk=0 cls=ImageView rid=com.google.android.youtube:id/image t='' cd=''
+  072 b=[540,2160][810,2280] clk=1 cls=Button rid= t='' cd='만들기'
+  073 b=[645,2210][705,2270] clk=0 cls=ImageView rid=com.google.android.youtube:id/image t='' cd=''
+  074 b=[810,2160][1080,2280] clk=1 cls=Button rid= t='' cd='내 페이지'
+  075 b=[915,2210][975,2270] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/thumbnail_layout t='' cd=''
+  076 b=[915,2210][975,2270] clk=0 cls=ImageView rid=com.google.android.youtube:id/pivot_bar_thumbnail t='' cd=''
+  078 b=[0,0][1080,100] clk=0 cls=View rid=com.google.android.youtube:id/global_status_bar_view t='' cd=''
+  079 b=[0,0][1080,100] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/watch_status_bar_view t='' cd=''
+  081 b=[0,2280][1080,2400] clk=0 cls=View rid=android:id/navigationBarBackground t='' cd=''
 === FAIL ===
-time=2026-12-30 21:58:28
-kind=youtube | title=바람의나라 유튜브 이벤트 | url=https://www.youtube.com/watch?v=jAgs7Y77WIE
+time=2026-12-30 22:22:45
+kind=youtube | title=식품의약품안전처 캠페인 영상 | url=https://youtu.be/-XKcXtpF1cA
 req=sub,like,comment
-result=sub=miss(sub_not_found(n=175)) like=ok(tap(616,938)) comment=ok(posted(좋은 영상 잘 봤습니다! 새해에도 기))
+result=sub=ok(tap(188,1145)) like=ok(tap(616,1145)) comment=miss(send_btn_not_found(pn=26))
 focus=mCurrentFocus=Window{9180745 u0 com.google.android.youtube/com.google.android.apps.youtube.app.watch
-nodes_total=30 nodes_kept=20
-  003 b=[0,0][1080,2280] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/action_bar_root t='' cd=''
-  004 b=[0,0][1080,2280] clk=0 cls=FrameLayout rid=android:id/content t='' cd=''
-  005 b=[0,0][1080,2280] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/container t='' cd=''
-  006 b=[0,100][1080,1400] clk=0 cls=ViewGroup rid=com.google.android.youtube:id/coordinator t='' cd=''
-  007 b=[0,100][1080,1400] clk=1 cls=View rid=com.google.android.youtube:id/touch_outside t='' cd=''
-  008 b=[0,1151][1080,1400] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/design_bottom_sheet t='' cd=''
-  009 b=[0,1151][1080,1400] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/interstitials_container t='' cd=''
-  015 b=[153,1172][686,1262] clk=1 cls=EditText rid= t='좋은 영상 잘 봤습니다! 새해에도 기대할게요.' cd='좋은 영상 잘 봤습니다! 새해에도 기대할게요.'
-  016 b=[716,1172][806,1262] clk=0 cls=ViewGroup rid= t='' cd='타임스탬프 추가, 사용 중지됨'
-  017 b=[731,1187][791,1247] clk=0 cls=ImageView rid= t='' cd='타임스탬프를 추가하세요.'
-  018 b=[821,1172][911,1262] clk=1 cls=ViewGroup rid= t='' cd='GIF 추가'
-  020 b=[959,1174][1050,1265] clk=1 cls=ViewGroup rid= t='' cd='댓글 올리기'
-  022 b=[0,1280][154,1400] clk=1 cls=ViewGroup rid= t='' cd='❤'
-  023 b=[154,1280][309,1400] clk=1 cls=ViewGroup rid= t='' cd='😂'
-  024 b=[309,1280][463,1400] clk=1 cls=ViewGroup rid= t='' cd='🎉'
-  025 b=[463,1280][617,1400] clk=1 cls=ViewGroup rid= t='' cd='😢'
-  026 b=[617,1280][771,1400] clk=1 cls=ViewGroup rid= t='' cd='😮'
-  027 b=[771,1280][926,1400] clk=1 cls=ViewGroup rid= t='' cd='😅'
-  028 b=[926,1280][1080,1400] clk=1 cls=ViewGroup rid= t='' cd='😊'
-  029 b=[0,2280][1080,2400] clk=0 cls=View rid=android:id/navigationBarBackground t='' cd=''
-=== FAIL ===
-time=2026-12-30 21:59:02
-kind=youtube | title=포스코이앤씨TV 유튜브 이벤트 | url=https://www.youtube.com/watch?v=VxX0Cb2WvAM
-req=sub,like,comment
-result=sub=miss(sub_not_found(n=160)) like=ok(tap(616,938)) comment=ok(posted(유익한 영상 감사합니다! 2027년도))
-focus=mCurrentFocus=Window{9180745 u0 com.google.android.youtube/com.google.android.apps.youtube.app.watch
-nodes_total=30 nodes_kept=20
-  003 b=[0,0][1080,2280] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/action_bar_root t='' cd=''
-  004 b=[0,0][1080,2280] clk=0 cls=FrameLayout rid=android:id/content t='' cd=''
-  005 b=[0,0][1080,2280] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/container t='' cd=''
-  006 b=[0,100][1080,1400] clk=0 cls=ViewGroup rid=com.google.android.youtube:id/coordinator t='' cd=''
-  007 b=[0,100][1080,1400] clk=1 cls=View rid=com.google.android.youtube:id/touch_outside t='' cd=''
-  008 b=[0,1026][1080,1400] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/design_bottom_sheet t='' cd=''
-  009 b=[0,1026][1080,1400] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/interstitials_container t='' cd=''
-  014 b=[153,1067][896,1152] clk=1 cls=EditText rid= t='유익한 영상 감사합니다! 2027년도 응원합니다.' cd='유익한 영상 감사합니다! 2027년도 응원합니다.'
-  016 b=[716,1172][806,1262] clk=0 cls=ViewGroup rid= t='' cd='타임스탬프 추가, 사용 중지됨'
-  017 b=[731,1187][791,1247] clk=0 cls=ImageView rid= t='' cd='타임스탬프를 추가하세요.'
-  018 b=[821,1172][911,1262] clk=1 cls=ViewGroup rid= t='' cd='GIF 추가'
-  020 b=[959,1174][1050,1265] clk=1 cls=ViewGroup rid= t='' cd='댓글 올리기'
-  022 b=[0,1280][154,1400] clk=1 cls=ViewGroup rid= t='' cd='❤'
-  023 b=[154,1280][309,1400] clk=1 cls=ViewGroup rid= t='' cd='😂'
-  024 b=[309,1280][463,1400] clk=1 cls=ViewGroup rid= t='' cd='🎉'
-  025 b=[463,1280][617,1400] clk=1 cls=ViewGroup rid= t='' cd='😢'
-  026 b=[617,1280][771,1400] clk=1 cls=ViewGroup rid= t='' cd='😮'
-  027 b=[771,1280][926,1400] clk=1 cls=ViewGroup rid= t='' cd='😅'
-  028 b=[926,1280][1080,1400] clk=1 cls=ViewGroup rid= t='' cd='😊'
-  029 b=[0,2280][1080,2400] clk=0 cls=View rid=android:id/navigationBarBackground t='' cd=''
+nodes_total=26 nodes_kept=11
+  003 b=[0,0][1080,2400] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/action_bar_root t='' cd=''
+  004 b=[0,0][1080,2400] clk=0 cls=FrameLayout rid=android:id/content t='' cd=''
+  005 b=[0,0][1080,2400] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/container t='' cd=''
+  006 b=[0,0][1080,2400] clk=0 cls=ViewGroup rid=com.google.android.youtube:id/coordinator t='' cd=''
+  007 b=[0,0][1080,2400] clk=1 cls=View rid=com.google.android.youtube:id/touch_outside t='' cd=''
+  008 b=[0,1092][1080,2400] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/design_bottom_sheet t='' cd=''
+  011 b=[20,1192][1060,1960] clk=0 cls=RecyclerView rid=com.google.android.youtube:id/bottom_sheet_list t='' cd=''
+  015 b=[970,1272][1030,1332] clk=1 cls=ImageView rid= t='' cd='Action menu'
+  020 b=[490,1192][590,1222] clk=1 cls=ImageView rid= t='' cd='드래그 핸들'
+  023 b=[50,1990][1030,2090] clk=1 cls=ViewGroup rid= t='' cd='확인'
+  025 b=[0,2280][1080,2400] clk=0 cls=View rid=android:id/navigationBarBackground t='' cd=''
