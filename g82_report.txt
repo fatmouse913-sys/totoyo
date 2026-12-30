@@ -1,36 +1,19 @@
-started=2026-12-30 09:25:01
-ended=2026-12-30 09:28:40
+started=2026-12-30 14:25:00
+ended=2026-12-30 14:26:03
 queue_lines=129
 ok=1
-fail=4
+fail=0
 skipped=104
-skip_fail_limit=0
+skip_fail_limit=4
 no_spec=20
 dm_hits=0
-total_done=566
+total_done=567
 error=
 --- dm_check ---
 (none)
 --- item_results (latest 40) ---
-[PARTIAL/MISS(try=2)] insta 케미프렌즈 - 크리스마스 팔로우 이벤트 | https://www.instagram.com/reel/DggtSAynZ2g | req=follow,like,comment | dump=miss(0_nodes focus=mCurrentFocus=Window{ab06942 u0 com.instagram.android/instagram.features.clips.urlhandlers.clips.Cli)
-[PARTIAL/MISS(try=2)] insta 베베허그 - 2주년 축하 댓글 이벤트 | https://www.instagram.com/p/DhR_JUVCXGI/ | req=follow,comment | follow=miss(profile_not_found(n=47)) comment=miss(comment_btn_not_found(n=75))
-[PARTIAL/MISS(try=2)] insta 위틀집 - 올해도 꼼꼼하게 양치 완료 댓글  | https://www.instagram.com/p/Dhe75mYIkbQ/ | req=follow,comment | follow=miss(profile_not_found(n=75)) comment=miss(comment_btn_not_found(n=75))
-[PARTIAL/MISS(try=2)] threads 깨알뉴스 - 메가MGC커피 아메리카노 5명  | https://www.threads.com/@kkaeal.news/post/DhbiXbUE0MN | req=follow,like,comment | follow=miss(follow_not_found(n=76)) like=ok(tap(194,2369)) comment=miss(reply_input_not_found(cn=75))
-[OK] threads 해파리코퍼레이션 - 팔로우 이벤트 | https://www.threads.com/@haepari.corp/post/DhGrGMoDiU4 | req=follow,comment | follow=ok(tap(600,760)) comment=ok(posted(AI 직원들이 일하는 회사라니 정말 ))
+[OK] insta 울트라인 - OX 퀴즈 댓글 이벤트 (네이버 | https://www.instagram.com/p/DhM5zCHvjKE/ | req=follow,like,comment | follow=ok(profile_tap(257,706)) like=ok(tap(60,1777)) comment=ok(posted(O))
 --- log_tail (latest 30) ---
-[2026-12-29 18:31:45] [report] uploaded HTTP 200
-[bot] awake pwr=
-[2026-12-30 09:25:03] start queue=129 done=565 fails_tracked=15 limit=10
-[bot] awake pwr=
-[bot] open https://www.instagram.com/reel/DggtSAynZ2g
-[2026-12-30 09:26:06] [PARTIAL/MISS(try=2)] insta 케미프렌즈 - 크리스마스 팔로우 이벤트 | https://www.instagram.com/reel/DggtSAynZ2g | req=follow,like,comment | dump=miss(0_nodes focus=mCurrentFocus=Window{ab06942 u0 com.instagram.android/instagram.features.clips.urlhandlers.clips.Cli)
-[bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhR_JUVCXGI/
-[bot] insta_follow_miss n=47 hints=[]
-[bot] insta_comment_btn_miss n=75 hints=[]
-[2026-12-30 09:26:28] [PARTIAL/MISS(try=2)] insta 베베허그 - 2주년 축하 댓글 이벤트 | https://www.instagram.com/p/DhR_JUVCXGI/ | req=follow,comment | follow=miss(profile_not_found(n=47)) comment=miss(comment_btn_not_found(n=75))
-[bot] awake pwr=
-[bot] open https://www.instagram.com/p/Dhe75mYIkbQ/
 [bot] insta_follow_miss n=75 hints=[]
 [bot] insta_comment_btn_miss n=75 hints=[]
 [2026-12-30 09:26:52] [PARTIAL/MISS(try=2)] insta 위틀집 - 올해도 꼼꼼하게 양치 완료 댓글  | https://www.instagram.com/p/Dhe75mYIkbQ/ | req=follow,comment | follow=miss(profile_not_found(n=75)) comment=miss(comment_btn_not_found(n=75))
@@ -48,3 +31,16 @@ error=
 [bot] open https://www.instagram.com/direct/inbox/
 [2026-12-30 09:28:40] dm_hits=0
 [2026-12-30 09:28:40] end ok=1 fail=4 skip=104 skip_fail_limit=0 no_spec=20 dm_hits=0 total_done=566
+[2026-12-30 09:28:41] [report] uploaded HTTP 200
+[bot] awake pwr=
+[2026-12-30 14:25:02] start queue=129 done=566 fails_tracked=14 limit=10
+[bot] awake pwr=
+[bot] open https://www.instagram.com/p/DhM5zCHvjKE/
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
+[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
+[2026-12-30 14:25:42] [OK] insta 울트라인 - OX 퀴즈 댓글 이벤트 (네이버 | https://www.instagram.com/p/DhM5zCHvjKE/ | req=follow,like,comment | follow=ok(profile_tap(257,706)) like=ok(tap(60,1777)) comment=ok(posted(O))
+[2026-12-30 14:25:53] checking dm inbox for win keywords...
+[bot] awake pwr=
+[bot] open https://www.instagram.com/direct/inbox/
+[2026-12-30 14:26:03] dm_hits=0
+[2026-12-30 14:26:03] end ok=1 fail=0 skip=104 skip_fail_limit=4 no_spec=20 dm_hits=0 total_done=567
