@@ -567,6 +567,41 @@ def run_youtube_event(url, actions, comment_text=""):
             )
             if not sn:
                 sn, sc = find_exact_label(nodes, ["구독", "subscribe"])
+            if not sn:
+                # G82 YouTube Litho/Elements sometimes omits the subscribe label while keeping it on the same row as Like.
+                ln_row, lc_row = find_partial_label(
+                    nodes,
+                    ["이 동영상에 좋아요 표시", "좋아요 표시", "like this video"],
+                    exclude_terms=["안함", "취소", "dislike", "unlike"],
+                    clickable_only=True,
+                )
+                if not ln_row:
+                    ln_row, lc_row = find_exact_label(nodes, ["좋아요", "like"])
+                if lc_row:
+                    like_cy = lc_row[1]
+                    cands = []
+                    for nd in nodes:
+                        if nd.get("clickable") != "true":
+                            continue
+                        b = nd.get("bounds") or ""
+                        m = re.match(r"\[(\d+),(\d+)\]\[(\d+),(\d+)\]", b)
+                        if not m:
+                            continue
+                        x1, y1, x2, y2 = map(int, m.groups())
+                        cx, cy = (x1 + x2) // 2, (y1 + y2) // 2
+                        txt = ((nd.get("text") or "") + " " + (nd.get("content-desc") or "")).lower()
+                        if any(skip in txt for skip in ("채널", "구독자", "구독 중", "subscribed", "좋아요", "싫어요", "공유")):
+                            continue
+                        if x2 <= 420 and (x2 - x1) >= 80 and abs(cy - like_cy) <= 55:
+                            cands.append((abs(cx - 188), cx, cy, nd))
+                    if cands:
+                        cands.sort(key=lambda t: t[0])
+                        sn, sc = cands[0][3], (cands[0][1], cands[0][2])
+                        log(f"yt_sub_row_node -> {sc} (like_cy={like_cy})")
+                    else:
+                        sc = (188, like_cy)
+                        sn = ln_row
+                        log(f"yt_sub_geom_tap -> {sc} (like_cy={like_cy})")
             if sn and sc:
                 tap(sc[0], sc[1], 1.5)
                 res[ak] = ("ok", f"tap({sc[0]},{sc[1]})")
