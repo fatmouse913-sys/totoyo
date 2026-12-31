@@ -1,57 +1,56 @@
-started=2026-12-31 14:25:01
-ended=2026-12-31 14:32:06
-queue_lines=116
+started=2026-12-31 18:25:01
+ended=2026-12-31 18:31:40
+queue_lines=110
 ok=8
-fail=2
-skipped=0
+fail=1
+skipped=81
 skip_fail_limit=0
-no_spec=0
+no_spec=20
 dm_hits=0
-total_done=584
+total_done=595
 error=
-bot_update=updated(sha=6d1623a35388 prev_local=d05b8ed52da7 bytes=44158)
-fail_dumps=2
+bot_update=same(sha=058a1c268721)
+fail_dumps=1
 --- dm_check ---
 (none)
 --- item_results (latest 40) ---
-[PARTIAL/MISS(try=1)] threads 깨알뉴스 - 메가MGC커피 아메리카노 5명  | https://www.threads.com/@kkaeal.news/post/DhbiXbUE0MN | req=follow,like,comment | follow=miss(follow_not_found(n=75)) like=ok(tap(194,2367)) comment=miss(reply_input_not_found(cn=48))
-[PARTIAL/MISS(try=1)] insta 대한민국 국방부 - 국군장병 응원 댓글 이벤 | https://www.instagram.com/p/Dhj2kXBHT6N/ | req=follow,like,comment | follow=ok(post_tap(555,2082)) like=ok(tap(60,1827)) comment=miss(comment_input_not_found(cn=97))
-[OK] insta 연천군 - 2029 세계 구석기 엑스포 퀴즈 | https://www.instagram.com/p/DhjmEhKh9kg/ | req=follow,comment | follow=ok(post_tap(555,2057)) comment=ok(posted(2029 연천 세계 구석기 엑스포 성))
-[OK] insta 신한카드 - 2027년 PLAN 댓글 이벤트 | https://www.instagram.com/p/DhkLGYDCVWa/ | req=comment | comment=ok(posted(2027년 PLAN은 가족들과 건강하))
-[OK] insta CU - 스뀨샤우유샌드 좋아하는 과일 댓글  | https://www.instagram.com/p/DhkOgVVNeNp/ | req=follow,comment | follow=ok(post_tap(555,2082)) comment=ok(posted(딸기요! 상큼달콤한 딸기 우유샌드 꼭))
-[OK] insta 서울푸드 2027 - 예상 푸드 트렌드 댓글 | https://www.instagram.com/p/Dhcfdx9Evdh/ | req=follow,like,comment | follow=ok(post_tap(555,2082)) like=ok(tap(60,1827)) comment=ok(posted(2027년에는 저당·고단백 간편 건강))
-[OK] insta 이마트 - 고래잇 페스타 글자판 댓글 이벤트 | https://www.instagram.com/p/DhUeL5Jgrm8/ | req=follow,comment | follow=ok(profile_tap(195,770)) comment=ok(posted(고래잇 페스타! 새해에도 알찬 혜택 ))
-[OK] insta 닥터그루트 - 아쿠아 PDRN 앰플 댓글 이 | https://www.instagram.com/p/DhfBfJnESfV/ | req=follow,comment | follow=ok(post_tap(555,2125)) comment=ok(posted(🐑 2027년에는 두피도 모발도 건강))
-[OK] insta 아이리스코리아 - 료쿠 녹차 2행시 댓글 이 | https://www.instagram.com/p/DhhGSbHvt42/ | req=follow,comment | follow=ok(post_tap(555,2057)) comment=ok(posted(녹: 녹색빛 싱그러운 하루의 시작, ))
-[OK] insta 세르프(XERF) - 굿바이 2026 빈칸  | https://www.instagram.com/p/DhebwgExmt-/ | req=follow,like,comment | follow=ok(profile_tap(257,796)) like=ok(tap(60,1856)) comment=ok(posted(세르프 하면 피부 속 깊은 곳까지 편))
+[PARTIAL/MISS(try=1)] threads 깨알뉴스 - 메가MGC커피 아메리카노 5명  | https://www.threads.com/@kkaeal.news/post/DhbiXbUE0MN | req=follow,like,comment | follow=miss(follow_not_found(n=75)) like=miss(like_in_navbar(196,2367)) comment=ok(posted(참여완료! 깨알뉴스 응원합니다.))
+[OK] insta 대한민국 국방부 - 국군장병 응원 댓글 이벤 | https://www.instagram.com/p/Dhj2kXBHT6N/ | req=follow,like,comment | follow=ok(post_tap(555,2082)) like=ok(tap(60,1827)) comment=ok(posted(항상 나라를 지켜주시는 국군장병 여러))
+[OK] insta 노루페인트 - 스마트컬러 인테리어 AI 댓글 | https://www.instagram.com/p/DheYgWWT8R-/ | req=follow,comment | follow=ok(profile_tap(179,806)) comment=ok(posted(거실 분위기를 화사하게 바꿔보고 싶어))
+[OK] insta 글라스락 - 2027년 하지 않겠습니다 댓글 | https://www.instagram.com/p/DheWK0lgZZC/ | req=follow,comment | follow=ok(profile_tap(195,886)) comment=ok(posted(2027년에는 밤늦은 야식과 충동구매))
+[OK] insta 빙그레 - 2027 새해 다짐 댓글 이벤트  | https://www.instagram.com/p/DhjeC7rvl7U/ | req=follow,comment | follow=ok(post_tap(555,2049)) comment=ok(posted(2027년에는 매일 꾸준히 운동하고 ))
+[OK] insta 메트라이프생명 - 새해 목표 댓글 이벤트 ( | https://www.instagram.com/p/Dhj2d1CMyhw/ | req=follow,like,comment | follow=ok(post_tap(555,2057)) like=ok(tap(60,1777)) comment=ok(posted(2027년 새해 목표는 가족 모두 건))
+[OK] insta 올리브영 - 2027 새해 소원 댓글 이벤트 | https://www.instagram.com/p/DhlyEVaEjbm/ | req=comment | comment=ok(posted(2027년에는 가족 모두 건강하고 계))
+[OK] insta 삼성웰스토리 - 올해의 침샘폭발상 투표 댓글 | https://www.instagram.com/p/Dhe6nOyn6zn/ | req=follow,comment | follow=ok(post_tap(555,2127)) comment=ok(posted(이름만 들어도 군침이 도는 핫치킨당근))
+[OK] insta 바른척추연구소 - 인스타그램 오픈 축하 댓글 | https://www.instagram.com/p/Dhg4clII_cg/ | req=follow,comment | follow=ok(post_tap(555,2057)) comment=ok(posted(공식 인스타그램 오픈을 진심으로 축하))
 --- log_tail (latest 30) ---
-[bot] open https://www.instagram.com/p/Dhcfdx9Evdh/ (pkg=com.instagram.android)
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(530, 1345)
-[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-31 14:28:49] [OK] insta 서울푸드 2027 - 예상 푸드 트렌드 댓글 | https://www.instagram.com/p/Dhcfdx9Evdh/ | req=follow,like,comment | follow=ok(post_tap(555,2082)) like=ok(tap(60,1827)) comment=ok(posted(2027년에는 저당·고단백 간편 건강))
-[bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhUeL5Jgrm8/ (pkg=com.instagram.android)
+[bot] open https://www.instagram.com/p/DhjeC7rvl7U/ (pkg=com.instagram.android)
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(542, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-31 14:29:36] [OK] insta 이마트 - 고래잇 페스타 글자판 댓글 이벤트 | https://www.instagram.com/p/DhUeL5Jgrm8/ | req=follow,comment | follow=ok(profile_tap(195,770)) comment=ok(posted(고래잇 페스타! 새해에도 알찬 혜택 ))
+[2026-12-31 18:28:38] [OK] insta 빙그레 - 2027 새해 다짐 댓글 이벤트  | https://www.instagram.com/p/DhjeC7rvl7U/ | req=follow,comment | follow=ok(post_tap(555,2049)) comment=ok(posted(2027년에는 매일 꾸준히 운동하고 ))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhfBfJnESfV/ (pkg=com.instagram.android)
+[bot] open https://www.instagram.com/p/Dhj2d1CMyhw/ (pkg=com.instagram.android)
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(530, 1345)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-31 14:30:17] [OK] insta 닥터그루트 - 아쿠아 PDRN 앰플 댓글 이 | https://www.instagram.com/p/DhfBfJnESfV/ | req=follow,comment | follow=ok(post_tap(555,2125)) comment=ok(posted(🐑 2027년에는 두피도 모발도 건강))
+[2026-12-31 18:29:22] [OK] insta 메트라이프생명 - 새해 목표 댓글 이벤트 ( | https://www.instagram.com/p/Dhj2d1CMyhw/ | req=follow,like,comment | follow=ok(post_tap(555,2057)) like=ok(tap(60,1777)) comment=ok(posted(2027년 새해 목표는 가족 모두 건))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhhGSbHvt42/ (pkg=com.instagram.android)
+[bot] open https://www.instagram.com/p/DhlyEVaEjbm/ (pkg=com.instagram.android)
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(542, 2225)
+[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
+[2026-12-31 18:30:00] [OK] insta 올리브영 - 2027 새해 소원 댓글 이벤트 | https://www.instagram.com/p/DhlyEVaEjbm/ | req=comment | comment=ok(posted(2027년에는 가족 모두 건강하고 계))
+[bot] awake pwr=
+[bot] open https://www.instagram.com/p/Dhe6nOyn6zn/ (pkg=com.instagram.android)
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(530, 1345)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-31 14:31:00] [OK] insta 아이리스코리아 - 료쿠 녹차 2행시 댓글 이 | https://www.instagram.com/p/DhhGSbHvt42/ | req=follow,comment | follow=ok(post_tap(555,2057)) comment=ok(posted(녹: 녹색빛 싱그러운 하루의 시작, ))
+[2026-12-31 18:30:40] [OK] insta 삼성웰스토리 - 올해의 침샘폭발상 투표 댓글 | https://www.instagram.com/p/Dhe6nOyn6zn/ | req=follow,comment | follow=ok(post_tap(555,2127)) comment=ok(posted(이름만 들어도 군침이 도는 핫치킨당근))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhebwgExmt-/ (pkg=com.instagram.android)
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
+[bot] open https://www.instagram.com/p/Dhg4clII_cg/ (pkg=com.instagram.android)
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(530, 1345)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-31 14:31:45] [OK] insta 세르프(XERF) - 굿바이 2026 빈칸  | https://www.instagram.com/p/DhebwgExmt-/ | req=follow,like,comment | follow=ok(profile_tap(257,796)) like=ok(tap(60,1856)) comment=ok(posted(세르프 하면 피부 속 깊은 곳까지 편))
-[2026-12-31 14:31:57] checking dm inbox for win keywords...
+[2026-12-31 18:31:22] [OK] insta 바른척추연구소 - 인스타그램 오픈 축하 댓글 | https://www.instagram.com/p/Dhg4clII_cg/ | req=follow,comment | follow=ok(post_tap(555,2057)) comment=ok(posted(공식 인스타그램 오픈을 진심으로 축하))
+[2026-12-31 18:31:30] checking dm inbox for win keywords...
 [bot] awake pwr=
 [bot] open https://www.instagram.com/direct/inbox/ (pkg=com.instagram.android)
-[2026-12-31 14:32:06] dm_hits=0
-[2026-12-31 14:32:06] end ok=8 fail=2 skip=0 skip_fail_limit=0 no_spec=0 dm_hits=0 total_done=584
-[2026-12-31 14:32:08] [report] uploaded g82_fail_dumps.txt HTTP 200
+[2026-12-31 18:31:40] dm_hits=0
+[2026-12-31 18:31:40] end ok=8 fail=1 skip=81 skip_fail_limit=0 no_spec=20 dm_hits=0 total_done=595
+[2026-12-31 18:31:42] [report] uploaded g82_fail_dumps.txt HTTP 200
