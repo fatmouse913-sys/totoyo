@@ -687,6 +687,13 @@ def run_youtube_event(url, actions, comment_text=""):
                         res["comment"] = ("miss", "adb_ime_input_failed")
                     else:
                         pnodes = dump_nodes(retries=3, delay=1.2)
+                        # Dismiss YouTube bottom-sheet confirmation (e.g. "확인" dialog on campaign/info videos) if it covers the send button
+                        if any("design_bottom_sheet" in (nd.get("resource-id") or "") for nd in pnodes):
+                            ok_nd, ok_c = find_partial_label(pnodes, ["확인", "계속", "ok", "continue"], clickable_only=True)
+                            if ok_nd and ok_c:
+                                log(f"yt_cmt_dismiss_sheet -> {ok_c}")
+                                tap(ok_c[0], ok_c[1], 1.5)
+                                pnodes = dump_nodes(retries=2, delay=1.0)
                         sb, sbc = find_partial_label(pnodes, ["댓글 보내기", "보내기", "send", "댓글 게시", "작성", "올리기", "등록", "submit", "post"], exclude_terms=["취소", "cancel", "댓글 추가"], clickable_only=True)
                         if not sb:
                             sb, sbc = find_by_rid(pnodes, ["send_button", "comment_send_button", "submit_button"])
