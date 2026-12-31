@@ -745,6 +745,15 @@ def run_naver_event(url, actions, comment_text=""):
 
     if "follow" in actions:
         already, _ = find_partial_label(nodes, ["이웃 중", "이웃관리", "서로이웃 중"])
+        if not already:
+            for nd in nodes:
+                t = (nd.get("text") or "").strip()
+                d = (nd.get("desc") or "").strip()
+                if t == "이웃" or d == "이웃":
+                    c = center(nd.get("bounds"))
+                    if c and c[0] >= 700 and c[1] <= 450:
+                        already = nd
+                        break
         if already:
             res["follow"] = ("ok", "already_neighbor")
         else:
@@ -772,6 +781,28 @@ def run_naver_event(url, actions, comment_text=""):
                 log(f"naver_follow_miss n={len(nodes)} hints={summarize_hints(nodes, ['이웃', 'buddy'])}")
                 res["follow"] = ("miss", f"follow_not_found(n={len(nodes)})")
 
+    def _find_visible_cmt_btn(nds):
+        best = (None, None)
+        for nd in nds:
+            if not nd.get("clickable"):
+                continue
+            txt = f"{nd.get('text') or ''} {nd.get('desc') or ''}".strip()
+            if "댓글" not in txt:
+                continue
+            if any(ex in txt for ex in ["댓글이벤트", "#댓글", "남겨주세요", "공감"]):
+                continue
+            m = re.match(r"\[(\d+),(\d+)\]\[(\d+),(\d+)\]", nd.get("bounds") or "")
+            if not m:
+                continue
+            x1, y1, x2, y2 = map(int, m.groups())
+            if y2 - y1 < 30 or y1 >= 2250:
+                continue
+            if y1 >= 1900:
+                return nd, ((x1 + x2) // 2, (y1 + y2) // 2)
+            if best[0] is None:
+                best = (nd, ((x1 + x2) // 2, (y1 + y2) // 2))
+        return best
+
     if "like" in actions:
         ln, lc = find_partial_label(nodes, ["공감", "sympathy"], exclude_terms=["취소"], clickable_only=True)
         if ln and lc:
@@ -779,39 +810,50 @@ def run_naver_event(url, actions, comment_text=""):
             res["like"] = ("ok", f"tap({lc[0]},{lc[1]})")
         else:
             # Fallback: on Naver mobile blog bottom bar, the heart/sympathy button sits immediately left of '댓글 N'
-            cn_bar, cc_bar = find_partial_label(nodes, ["댓글"], exclude_terms=["댓글이벤트", "#댓글", "남겨주세요", "공감"], y_min=1900, clickable_only=True)
-            if cn_bar and cc_bar:
-                m = re.match(r"\[(\d+),(\d+)\]\[(\d+),(\d+)\]", cn_bar.get("bounds") or "")
-                if m:
-                    lx = max(60, int(m.group(1)) - 110)
-                    ly = cc_bar[1]
-                    # Guard against Naver bottom toolbar Home button (x<185, y>=2130)
-                    home_hit = any(
-                        "홈 버튼" in (nd.get("desc") or "") and nd.get("bounds")
-                        and (lambda b: b and b[0] <= lx <= b[2] and b[1] <= ly <= b[3])(
-                            tuple(map(int, re.match(r"\[(\d+),(\d+)\]\[(\d+),(\d+)\]", nd["bounds"]).groups()))
-                            if re.match(r"\[(\d+),(\d+)\]\[(\d+),(\d+)\]", nd["bounds"]) else None
-                        )
-                        for nd in nodes
-                    )
-                    if home_hit or (lx < 185 and ly >= 2130):
-                        log(f"naver_like_skip_home_btn ({lx},{ly})")
-                        res["like"] = ("miss", f"like_btn_overlaps_home({lx},{ly})")
-                    else:
-                        tap(lx, ly, 1.2)
-                        res["like"] = ("ok", f"bar_left_of_cmt({lx},{ly})")
+            cn_bar, cc_bar = _find_visible_cmt_btn(nodes)
+            if not cn_bar:
+                shell("input swipe 540 1850 540 850 350")
+                time.sleep(1.5)
+                nodes = dump_nodes(retries=2, delay=1.2)
+                ln, lc = find_partial_label(nodes, ["공감", "sympathy"], exclude_terms=["취소"], clickable_only=True)
+                if ln and lc:
+                    tap(lc[0], lc[1], 1.2)
+                    res["like"] = ("ok", f"tap_after_scroll({lc[0]},{lc[1]})")
                 else:
-                    res["like"] = ("miss", "like_bar_bounds_fail")
-            else:
-                log(f"naver_like_miss n={len(nodes)} hints={summarize_hints(nodes, ['공감', 'sympathy', '좋아요', 'like', '댓글'])}")
-                res["like"] = ("miss", f"like_not_found(n={len(nodes)})")
+                    cn_bar, cc_bar = _find_visible_cmt_btn(nodes)
+            if "like" not in res:
+                if cn_bar and cc_bar:
+                    m = re.match(r"\[(\d+),(\d+)\]\[(\d+),(\d+)\]", cn_bar.get("bounds") or "")
+                    if m:
+                        lx = max(60, int(m.group(1)) - 110)
+                        ly = cc_bar[1]
+                        # Guard against Naver bottom toolbar Home button (x<185, y>=2130)
+                        home_hit = any(
+                            "홈 버튼" in (nd.get("desc") or "") and nd.get("bounds")
+                            and (lambda b: b and b[0] <= lx <= b[2] and b[1] <= ly <= b[3])(
+                                tuple(map(int, re.match(r"\[(\d+),(\d+)\]\[(\d+),(\d+)\]", nd["bounds"]).groups()))
+                                if re.match(r"\[(\d+),(\d+)\]\[(\d+),(\d+)\]", nd["bounds"]) else None
+                            )
+                            for nd in nodes
+                        )
+                        if home_hit or (lx < 185 and ly >= 2130):
+                            log(f"naver_like_skip_home_btn ({lx},{ly})")
+                            res["like"] = ("miss", f"like_btn_overlaps_home({lx},{ly})")
+                        else:
+                            tap(lx, ly, 1.2)
+                            res["like"] = ("ok", f"bar_left_of_cmt({lx},{ly})")
+                    else:
+                        res["like"] = ("miss", "like_bar_bounds_fail")
+                else:
+                    log(f"naver_like_miss n={len(nodes)} hints={summarize_hints(nodes, ['공감', 'sympathy', '좋아요', 'like', '댓글'])}")
+                    res["like"] = ("miss", f"like_not_found(n={len(nodes)})")
 
     if "comment" in actions:
         if not comment_text:
             res["comment"] = ("skip", "empty_text")
         else:
-            cn, cc = find_partial_label(nodes, ["댓글"], exclude_terms=["댓글이벤트", "#댓글", "남겨주세요", "공감"], y_min=1900, clickable_only=True)
-            if not cn:
+            cn, cc = _find_visible_cmt_btn(nodes)
+            if not cn or not cc:
                 cn, cc = find_partial_label(nodes, ["댓글"], exclude_terms=["댓글이벤트", "#댓글", "남겨주세요"], clickable_only=True)
             if not cn or not cc:
                 log(f"naver_cmt_btn_miss n={len(nodes)} hints={summarize_hints(nodes, ['댓글', 'comment'])}")
@@ -821,7 +863,8 @@ def run_naver_event(url, actions, comment_text=""):
                 cnodes = dump_nodes(retries=3, delay=1.5)
                 box, bc = None, None
                 for nd in cnodes:
-                    if "EditText" in (nd.get("class") or "") and (nd.get("rid") or "") != "groupAddText":
+                    rid = (nd.get("rid") or "").lower()
+                    if "EditText" in (nd.get("class") or "") and rid != "groupaddtext" and "search" not in rid and "query" not in rid:
                         bc = center(nd.get("bounds"))
                         if bc:
                             box = nd
