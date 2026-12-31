@@ -433,8 +433,12 @@ def run_insta_event(url, actions, comment_text=""):
         if "com.instagram.android" not in foc:
             log(f"insta_lost_focus_after_like focus={foc[:60]}")
             open_url(url, "com.instagram.android", wait=6)
-            nodes = dump_nodes(retries=3, delay=1.5)
+        nodes = dump_nodes(retries=3, delay=1.2)
     if "comment" in actions:
+        if any("profile_header_container" in (nd.get("resource-id") or "") for nd in nodes):
+            log("insta_landed_on_profile_before_comment -> reopen post")
+            open_url(url, "com.instagram.android", wait=6)
+            nodes = dump_nodes(retries=3, delay=1.5)
         res["comment"] = do_comment(nodes, comment_text)
     return res
 
@@ -477,13 +481,22 @@ def run_threads_event(url, actions, comment_text=""):
             ln, lc = find_exact_label(nodes, ["좋아요", "like", "좋아요 취소", "unlike"])
         if not ln:
             ln, lc = find_partial_label(nodes, ["좋아요", "like"], exclude_terms=["좋아요 수", "likes"])
-        if ln and lc:
+        if ln and lc and lc[1] >= 2250:
+            log(f"threads_like_in_navbar_skip ({lc[0]},{lc[1]})")
+            res["like"] = ("miss", f"like_in_navbar({lc[0]},{lc[1]})")
+        elif ln and lc:
             desc = ((ln.get("content-desc") or "") + " " + (ln.get("text") or "")).strip()
             if "취소" in desc or "unlike" in desc.lower() or ln.get("selected") == "true":
                 res["like"] = ("skip", "already_liked")
             else:
                 tap(lc[0], lc[1], 1.0)
                 res["like"] = ("ok", f"tap({lc[0]},{lc[1]})")
+                foc = get_focus()
+                if "com.instagram.barcelona" not in foc:
+                    log(f"threads_lost_focus_after_like focus={foc[:60]}")
+                    shell(f"am start -W -f 0x10000000 -a android.intent.action.VIEW -p com.instagram.barcelona -d '{url}'")
+                    time.sleep(5)
+                nodes = dump_nodes(retries=3, delay=1.2)
         else:
             log(f"threads_like_miss n={len(nodes)} hints={summarize_hints(nodes, ['like', '좋아요', 'heart', 'ufi'])}")
             res["like"] = ("miss", f"like_not_found(n={len(nodes)})")
