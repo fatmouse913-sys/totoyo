@@ -1,6 +1,3 @@
 # G82 YouTube 이벤트 큐 (회차당 최대 10건 · 실행 10:00 / 15:00 / 17:00)
 # 형식: youtube|URL|마감|제목|actions|comment_text
-# 최종 갱신: 2026-12-31 14:58 (10:00 성공 교보문고 제거, 신규 2건 추가, 실패 식약처 후순위 유지)
-youtube|https://www.youtube.com/watch?v=PIQdnT_tspg|01/04|청년다방 - 2026 어워즈 1위 떡볶이 맞히기 이벤트|sub,like,comment|차돌떡볶이! 역시 청년다방하면 차돌떡볶이가 최고죠. 2027년에도 응원합니다!
-youtube|https://www.youtube.com/watch?v=g8WyjKO9SBg|01/12|부산튜브 - 슬기로운 부산생활 EP.8 댓글 이벤트|sub,like,comment|슬기로운 부산생활 EP.8 너무 유익하고 재미있게 봤습니다! 다음 편도 기대할게요.
-youtube|https://youtu.be/-XKcXtpF1cA|01/06|식품의약품안전처 캠페인 영상|sub,like,comment|유익한 정보 감사합니다! 새해에도 건강하게 응원할게요.
+# 최종 갱신: 2026-12-31 16:58 (15:00 성공 3건 제거 · 대기 항목 없음)
