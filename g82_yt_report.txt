@@ -1,53 +1,49 @@
-started=2026-12-30 22:20:01
-ended=2026-12-30 22:23:46
-queue_lines=7
-ok=4
-fail=2
-skipped=1
+started=2026-12-31 10:00:01
+ended=2026-12-31 10:01:39
+queue_lines=2
+ok=1
+fail=1
+skipped=0
 skip_fail_limit=0
 no_spec=0
 dm_hits=0
-total_done=572
+total_done=576
 error=
-bot_update=updated(sha=97f0fd014739 prev_local=0896a36285e1 bytes=40594)
-fail_dumps=2
+bot_update=updated(sha=d50cc617a73d prev_local=d165abf7efec bytes=41748)
+fail_dumps=1
 --- dm_check ---
 (none)
 --- item_results (latest 40) ---
-[PARTIAL/MISS(try=1)] youtube 교보문고 오늘부터 1권 김재경 작가 편 독서 | https://www.youtube.com/watch?v=lcxo9XyvcF8 | req=sub,like,comment | sub=miss(sub_not_found(n=82)) like=miss(like_not_found(n=82)) comment=miss(cmt_section_not_found(n=82))
-[OK] youtube 바람의나라 유튜브 이벤트 | https://www.youtube.com/watch?v=jAgs7Y77WIE | req=sub,like,comment | sub=ok(tap(188,938)) like=ok(tap(616,938)) comment=ok(posted(좋은 영상 잘 봤습니다! 새해에도 기))
-[OK] youtube 포스코이앤씨TV 유튜브 이벤트 | https://www.youtube.com/watch?v=VxX0Cb2WvAM | req=sub,like,comment | sub=ok(tap(188,938)) like=ok(tap(616,938)) comment=ok(posted(유익한 영상 감사합니다! 2027년도))
-[OK] youtube 부산광역시 부산튜브 이벤트 | https://www.youtube.com/watch?v=I1pV09j0btY | req=sub,like,comment | sub=ok(tap(188,938)) like=ok(tap(616,938)) comment=ok(posted(재미있게 시청했습니다! 앞으로도 좋은))
+[OK] youtube 교보문고 오늘부터 1권 김재경 작가 편 독서 | https://www.youtube.com/watch?v=lcxo9XyvcF8 | req=sub,like,comment | sub=ok(tap(188,938)) like=ok(tap(616,938)) comment=ok(posted(김재경 작가님 편 너무 잘 봤습니다!))
 [PARTIAL/MISS(try=1)] youtube 식품의약품안전처 캠페인 영상 | https://youtu.be/-XKcXtpF1cA | req=sub,like,comment | sub=ok(tap(188,1145)) like=ok(tap(616,1145)) comment=miss(send_btn_not_found(pn=26))
-[OK] youtube 한국재정정보원 모두의 재정 | https://youtu.be/C0PoS3Oxmcg | req=sub,like,comment | sub=ok(tap(188,938)) like=ok(tap(616,938)) comment=ok(posted(이해하기 쉽게 설명해 주셔서 감사합니))
 --- log_tail (latest 30) ---
-[bot] yt_sub_geom_tap -> (188, 938) (like_cy=938)
-[bot] yt_cmt_geom_tap bar_bottom=998 -> (540, 1128)
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(530, 1345)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-30 22:21:31] [OK] youtube 포스코이앤씨TV 유튜브 이벤트 | https://www.youtube.com/watch?v=VxX0Cb2WvAM | req=sub,like,comment | sub=ok(tap(188,938)) like=ok(tap(616,938)) comment=ok(posted(유익한 영상 감사합니다! 2027년도))
+[2026-12-31 09:27:51] [OK] insta 자코모 - 새해 인사 한 단어 댓글 이벤트  | https://www.instagram.com/p/Dhjhsjeitb5/ | req=follow,comment | follow=ok(post_tap(555,2080)) comment=ok(posted(행복))
 [bot] awake pwr=
-[bot] open https://www.youtube.com/watch?v=I1pV09j0btY (pkg=com.google.android.youtube)
-[bot] yt_sub_geom_tap -> (188, 938) (like_cy=938)
-[bot] yt_cmt_geom_tap bar_bottom=998 -> (540, 1128)
-[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-30 22:22:10] [OK] youtube 부산광역시 부산튜브 이벤트 | https://www.youtube.com/watch?v=I1pV09j0btY | req=sub,like,comment | sub=ok(tap(188,938)) like=ok(tap(616,938)) comment=ok(posted(재미있게 시청했습니다! 앞으로도 좋은))
+[bot] open https://www.instagram.com/p/DhkOgVVNeNp/ (pkg=com.instagram.android)
+[bot] insta_follow_miss n=34 hints=[]
+[bot] insta_comment_btn_miss n=66 hints=[]
+[2026-12-31 09:28:18] [PARTIAL/MISS(try=1)] insta CU - 스뀨샤우유샌드 좋아하는 과일 댓글  | https://www.instagram.com/p/DhkOgVVNeNp/ | req=follow,comment | follow=miss(profile_not_found(n=34)) comment=miss(comment_btn_not_found(n=66))
 [bot] awake pwr=
-[bot] open https://youtu.be/-XKcXtpF1cA (pkg=com.google.android.youtube)
-[bot] yt_sub_geom_tap -> (188, 1145) (like_cy=1145)
-[bot] yt_cmt_geom_tap bar_bottom=1205 -> (540, 1335)
-[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[bot] yt_cmt_send_miss pn=26 hints=['ImageView:::', 'ImageView:::Action menu', 'ImageView:::드래그 핸들']
-[2026-12-30 22:22:45] [fail_dump] captured youtube https://youtu.be/-XKcXtpF1cA (2/3)
-[2026-12-30 22:22:45] [PARTIAL/MISS(try=1)] youtube 식품의약품안전처 캠페인 영상 | https://youtu.be/-XKcXtpF1cA | req=sub,like,comment | sub=ok(tap(188,1145)) like=ok(tap(616,1145)) comment=miss(send_btn_not_found(pn=26))
+[bot] open https://www.instagram.com/p/Dhcfdx9Evdh/ (pkg=com.instagram.android)
+[bot] insta_follow_miss n=28 hints=[]
+[bot] insta_like_miss n=59 hints=[]
+[bot] insta_comment_btn_miss n=59 hints=[]
+[2026-12-31 09:28:45] [PARTIAL/MISS(try=1)] insta 서울푸드 2027 - 예상 푸드 트렌드 댓글 | https://www.instagram.com/p/Dhcfdx9Evdh/ | req=follow,like,comment | follow=miss(profile_not_found(n=28)) like=miss(like_not_found(n=59)) comment=miss(comment_btn_not_found(n=59))
 [bot] awake pwr=
-[bot] open https://youtu.be/C0PoS3Oxmcg (pkg=com.google.android.youtube)
-[bot] yt_sub_geom_tap -> (188, 938) (like_cy=938)
-[bot] yt_cmt_geom_tap bar_bottom=998 -> (540, 1128)
-[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2026-12-30 22:23:22] [OK] youtube 한국재정정보원 모두의 재정 | https://youtu.be/C0PoS3Oxmcg | req=sub,like,comment | sub=ok(tap(188,938)) like=ok(tap(616,938)) comment=ok(posted(이해하기 쉽게 설명해 주셔서 감사합니))
-[2026-12-30 22:23:31] checking youtube notifications for win keywords...
+[bot] open https://www.instagram.com/p/DhUeL5Jgrm8/ (pkg=com.instagram.android)
+[bot] insta_follow_miss n=1 hints=[]
+[bot] insta_comment_btn_miss n=1 hints=[]
+[2026-12-31 09:29:08] [PARTIAL/MISS(try=1)] insta 이마트 - 고래잇 페스타 글자판 댓글 이벤트 | https://www.instagram.com/p/DhUeL5Jgrm8/ | req=follow,comment | follow=miss(profile_not_found(n=1)) comment=miss(comment_btn_not_found(n=1))
 [bot] awake pwr=
-[bot] open https://www.youtube.com/feed/subscriptions (pkg=com.google.android.youtube)
-[2026-12-30 22:23:46] dm_hits=0
-[2026-12-30 22:23:46] end ok=4 fail=2 skip=1 skip_fail_limit=0 no_spec=0 dm_hits=0 total_done=572
-[2026-12-30 22:23:48] [report] uploaded g82_fail_dumps.txt HTTP 200
+[bot] open https://www.instagram.com/p/DhfBfJnESfV/ (pkg=com.instagram.android)
+[bot] insta_comment_btn_miss n=152 hints=[]
+[2026-12-31 09:29:30] [PARTIAL/MISS(try=1)] insta 닥터그루트 - 아쿠아 PDRN 앰플 댓글 이 | https://www.instagram.com/p/DhfBfJnESfV/ | req=follow,comment | follow=ok(post_tap(517,713)) comment=miss(comment_btn_not_found(n=152))
+[2026-12-31 09:29:41] checking dm inbox for win keywords...
+[bot] awake pwr=
+[bot] open https://www.instagram.com/direct/inbox/ (pkg=com.instagram.android)
+[2026-12-31 09:29:51] dm_hits=0
+[2026-12-31 09:29:51] end ok=1 fail=8 skip=81 skip_fail_limit=0 no_spec=20 dm_hits=0 total_done=575
+[2026-12-31 09:29:53] [report] uploaded g82_fail_dumps.txt HTTP 200
+[2026-12-31 09:29:55] [report] uploaded g82_report.txt HTTP 200
