@@ -1,16 +1,22 @@
 # G82 Termux 앱전용 이벤트 큐 (개인정보 없음, 공개 이벤트 링크만)
 # 형식: insta|URL|마감|제목|actions|comment_text  또는  naver|URL|마감|제목||
-# 최종 갱신: 2026-12-31 09:00 (22:26 성공 2건·만료 제거, 신규 인스타 9건 추가)
+# 최종 갱신: 2026-12-31 14:00 (09:25 성공 자코모 제거, 신규 인스타 8건 추가)
 threads|https://www.threads.com/@kkaeal.news/post/DhbiXbUE0MN|1/15|깨알뉴스 - 메가MGC커피 아메리카노 5명 추첨 이벤트 2탄|follow,like,comment|참여완료! 깨알뉴스 응원합니다.
 insta|https://www.instagram.com/p/Dhj2kXBHT6N/|01/15|대한민국 국방부 - 국군장병 응원 댓글 이벤트 (네이버페이 2만원 100명)|follow,like,comment|항상 나라를 지켜주시는 국군장병 여러분 진심으로 감사합니다! 2027년에도 건강하고 무탈하시길 응원합니다.
 insta|https://www.instagram.com/p/DhjmEhKh9kg/|01/03|연천군 - 2029 세계 구석기 엑스포 퀴즈 이벤트 (네이버페이 1만원 70명)|follow,comment|2029 연천 세계 구석기 엑스포 성공 개최를 응원합니다! 정답 참여합니다.
 insta|https://www.instagram.com/p/DhkLGYDCVWa/|01/12|신한카드 - 2027년 PLAN 댓글 이벤트 (신세계이마트 5만원 30명)|comment|2027년 PLAN은 가족들과 건강하게 여행 다니고 매일 꾸준히 운동하는 한 해 만들기입니다!
-insta|https://www.instagram.com/p/Dhjhsjeitb5/|01/05|자코모 - 새해 인사 한 단어 댓글 이벤트 (투썸 화이트 스초생 10명)|follow,comment|행복
 insta|https://www.instagram.com/p/DhkOgVVNeNp/|01/06|CU - 스뀨샤우유샌드 좋아하는 과일 댓글 이벤트 (CU 5천원권 10명)|follow,comment|딸기요! 상큼달콤한 딸기 우유샌드 꼭 먹어보고 싶어요.
 insta|https://www.instagram.com/p/Dhcfdx9Evdh/|01/03|서울푸드 2027 - 예상 푸드 트렌드 댓글 이벤트 (베이커리 5천원 30명)|follow,like,comment|2027년에는 저당·고단백 간편 건강식과 로컬 제철 재료 디저트가 크게 인기 있을 것 같아요!
 insta|https://www.instagram.com/p/DhUeL5Jgrm8/|01/03|이마트 - 고래잇 페스타 글자판 댓글 이벤트 (이마티콘 1만원 27명)|follow,comment|고래잇 페스타! 새해에도 알찬 혜택 기대합니다.
-insta|https://www.instagram.com/p/DheYhtwMdLN/|01/04|우지커피 - 700호점 달성 기념 축하 댓글 이벤트 (5천원권 10명)|follow,like,comment|우지커피 700호점 달성 진심으로 축하드립니다! 1000호점까지 쭉 응원할게요.
 insta|https://www.instagram.com/p/DhfBfJnESfV/|01/04|닥터그루트 - 아쿠아 PDRN 앰플 댓글 이벤트 (앰플 15명)|follow,comment|🐑 2027년에는 두피도 모발도 건강하고 풍성한 한 해 되길 바랍니다!
+insta|https://www.instagram.com/p/DhhGSbHvt42/|01/05|아이리스코리아 - 료쿠 녹차 2행시 댓글 이벤트 (료쿠 녹차 24병 100명)|follow,comment|녹: 녹색빛 싱그러운 하루의 시작, 차: 차분하고 깔끔한 료쿠 녹차 한 모금으로 상쾌하게 보내요!
+insta|https://www.instagram.com/p/DhebwgExmt-/|01/03|세르프(XERF) - 굿바이 2026 빈칸 채우기 댓글 이벤트 (네이버페이 1만원 100명)|follow,like,comment|세르프 하면 피부 속 깊은 곳까지 편안하게 케어해 주는 프리미엄 고주파가 가장 먼저 떠올라요!
+insta|https://www.instagram.com/p/DhjeC7rvl7U/|01/06|빙그레 - 2027 새해 다짐 댓글 이벤트 (편의점 상품권 1만원 20명)|follow,comment|2027년에는 매일 꾸준히 운동하고 소중한 사람들과 자주 안부 나누는 건강한 한 해를 만들고 싶어요!
+insta|https://www.instagram.com/p/Dhj2d1CMyhw/|01/10|메트라이프생명 - 새해 목표 댓글 이벤트 (쿠팡캐시 1만원 10명)|follow,like,comment|2027년 새해 목표는 가족 모두 건강하게 지내고 계획했던 국내외 여행도 즐겁게 다녀오는 것입니다!
+insta|https://www.instagram.com/p/DhlyEVaEjbm/|01/03|올리브영 - 2027 새해 소원 댓글 이벤트 (올리브영 기프트카드 1만원 10명)|comment|2027년에는 가족 모두 건강하고 계획한 일들이 술술 잘 풀리는 행복한 한 해가 되길 소망합니다!
+insta|https://www.instagram.com/p/Dhe6nOyn6zn/|01/04|삼성웰스토리 - 올해의 침샘폭발상 투표 댓글 이벤트 (액막이 명태 키링 10명)|follow,comment|이름만 들어도 군침이 도는 핫치킨당근버거에 소중한 한 표 투표합니다!
+insta|https://www.instagram.com/p/Dhg4clII_cg/|01/21|바른척추연구소 - 인스타그램 오픈 축하 댓글 이벤트 (네이버페이 1만원 5명)|follow,comment|공식 인스타그램 오픈을 진심으로 축하드립니다! 건강한 수면과 경추 케어 꿀팁 많이 기대할게요.
+insta|https://www.instagram.com/p/DheYhtwMdLN/|01/04|우지커피 - 700호점 달성 기념 축하 댓글 이벤트 (5천원권 10명)|follow,like,comment|우지커피 700호점 달성 진심으로 축하드립니다! 1000호점까지 쭉 응원할게요.
 insta|https://www.instagram.com/p/Dg9ZxzqNwX7/|01/03|THE GAMRO - 팔로우 새해 소원 댓글 이벤트 (스타벅스 10명)|follow,comment|2027년 새해에는 가족 모두 건강하고 웃을 일 가득한 한 해가 되길 소망합니다!
 insta|https://www.instagram.com/p/DhU7BIqElpl/|12/31|트립홀릭 - 2027 여행지 댓글 EVENT|follow,comment|2027년에 가장 떠나고 싶은 여행지는 일본 홋카이도예요! 가족과 함께 눈꽃을 보며 따뜻한 온천도 즐기고 싶습니다.
 insta|https://www.instagram.com/p/DhPQIJXhzIW/|12/31|LG CNS - 크리스마스 선물 댓글 이벤트|follow,like,comment|매일 아침 일찍 출근하는 아빠에게 따뜻한 목도리를 선물하고 싶어요!
