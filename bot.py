@@ -472,8 +472,20 @@ def run_threads_event(url, actions, comment_text=""):
             if fa:
                 res["follow"] = ("skip", "already_following")
             else:
-                log(f"threads_follow_miss n={len(nodes)} hints={summarize_hints(nodes, ['follow', '팔로우', 'profile', 'avatar'])}")
-                res["follow"] = ("miss", f"follow_not_found(n={len(nodes)})")
+                # Retry once after scrolling slightly up / re-dumping in case PermalinkScreen header wasn't settled
+                shell("input swipe 540 600 540 1200 250")
+                time.sleep(1.2)
+                nodes = dump_nodes(retries=2, delay=1.2)
+                fn, fc = find_exact_label(nodes, ["팔로우", "follow", "팔로우하기"])
+                if not fn:
+                    fn, fc = find_partial_label(nodes, ["팔로우", "follow"], exclude_terms=["팔로잉", "following", "팔로워", "follower", "취소", "unfollow"])
+                if fn and fc:
+                    tap(fc[0], fc[1], 1.2)
+                    res["follow"] = ("ok", f"tap_retry({fc[0]},{fc[1]})")
+                    nodes = dump_nodes(retries=3, delay=1.5)
+                else:
+                    log(f"threads_follow_miss n={len(nodes)} hints={summarize_hints(nodes, ['follow', '팔로우', 'profile', 'avatar'])}")
+                    res["follow"] = ("miss", f"follow_not_found(n={len(nodes)})")
 
     if "like" in actions:
         ln, lc = find_by_rid(nodes, ["feed_post_ufi_like_button", "like_button"])
@@ -481,6 +493,16 @@ def run_threads_event(url, actions, comment_text=""):
             ln, lc = find_exact_label(nodes, ["좋아요", "like", "좋아요 취소", "unlike"])
         if not ln:
             ln, lc = find_partial_label(nodes, ["좋아요", "like"], exclude_terms=["좋아요 수", "likes"])
+        if ln and lc and lc[1] >= 2250:
+            # Scroll up slightly so the UFI bar clears the Android navigation bar
+            shell("input swipe 540 1700 540 1000 300")
+            time.sleep(1.2)
+            nodes = dump_nodes(retries=2, delay=1.0)
+            ln, lc = find_by_rid(nodes, ["feed_post_ufi_like_button", "like_button"])
+            if not ln:
+                ln, lc = find_exact_label(nodes, ["좋아요", "like", "좋아요 취소", "unlike"])
+            if not ln:
+                ln, lc = find_partial_label(nodes, ["좋아요", "like"], exclude_terms=["좋아요 수", "likes"])
         if ln and lc and lc[1] >= 2250:
             log(f"threads_like_in_navbar_skip ({lc[0]},{lc[1]})")
             res["like"] = ("miss", f"like_in_navbar({lc[0]},{lc[1]})")
@@ -536,15 +558,23 @@ def run_threads_event(url, actions, comment_text=""):
                 cnodes = []
                 for _ in range(3):
                     cnodes = dump_nodes(retries=2, delay=1.2)
-                    for nd in cnodes:
-                        cls = (nd.get("class") or "")
-                        if "EditText" in cls or "AutoCompleteTextView" in cls:
-                            bc = center(nd.get("bounds"))
-                            if bc:
-                                box = nd
-                                break
+                    # Skip DM message-request box ("메시지 요청을 보낼 대상" / "messaging_send_button")
+                    has_dm_box = any(
+                        "messaging_send_button" in (n.get("resource-id") or "")
+                        or "Threads 채팅에 보내기" in (n.get("content-desc") or "")
+                        or "메시지 요청을 보낼 대상" in (n.get("text") or "")
+                        for n in cnodes
+                    )
+                    if not has_dm_box:
+                        for nd in cnodes:
+                            cls = (nd.get("class") or "")
+                            if "EditText" in cls or "AutoCompleteTextView" in cls:
+                                bc = center(nd.get("bounds"))
+                                if bc:
+                                    box = nd
+                                    break
                     if not box:
-                        box, bc = find_partial_label(cnodes, ["답글 추가", "답글 입력", "답글 달기", "reply"], y_min=300)
+                        box, bc = find_partial_label(cnodes, ["답글 추가", "답글 입력", "답글 달기", "reply"], exclude_terms=["채팅", "메시지"], y_min=300)
                     if box and bc:
                         break
                     time.sleep(1.2)
@@ -561,9 +591,10 @@ def run_threads_event(url, actions, comment_text=""):
                         pnodes = dump_nodes(retries=3, delay=1.2)
                         pb, pbc = find_exact_label(pnodes, ["게시", "post", "답글 달기", "올리기", "게시하기", "답글"])
                         if not pb:
-                            pb, pbc = find_by_rid(pnodes, ["post_button", "submit_button", "send_button", "composer_post_button"])
+                            # Do NOT match messaging_send_button (DM chat send button)
+                            pb, pbc = find_by_rid(pnodes, ["post_button", "submit_button", "composer_post_button"])
                         if not pb:
-                            pb, pbc = find_partial_label(pnodes, ["게시", "올리기", "post"], exclude_terms=["취소", "cancel", "게시물"], clickable_only=True)
+                            pb, pbc = find_partial_label(pnodes, ["게시", "올리기", "post"], exclude_terms=["취소", "cancel", "게시물", "채팅", "메시지"], clickable_only=True)
                         if not pb or not pbc:
                             log(f"threads_post_btn_miss pn={len(pnodes)} hints={summarize_hints(pnodes, ['post', 'submit', 'send', '게시', '올리', '답글', 'button'])}")
                             key(4, 1.0); key(4, 1.0)
