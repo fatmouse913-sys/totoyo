@@ -292,7 +292,8 @@ def do_comment(nodes, comment_text):
             if any(w in (rid + t + d + cls).lower() for w in ["edit", "comment", "댓글", "input", "post", "게시"]):
                 hints.append(f"{cls}:{rid}:{t}:{d}")
         log(f"comment_box_miss cn={len(cnodes)} hints={hints[:6]}")
-        key(4, 1.0)
+        if "com.instagram.android" in get_focus():
+            key(4, 1.0)
         return "miss", f"comment_input_not_found(cn={len(cnodes)})"
 
     log(f"comment_box_found via={how} at={bc}")
@@ -403,8 +404,13 @@ def run_insta_event(url, actions, comment_text=""):
     open_url(url, "com.instagram.android", wait=8 if is_reel else 6)
     res = {}
     nodes = dump_nodes(retries=4, delay=2.0)
-    if not nodes:
+    foc = get_focus()
+    if "com.instagram.android" not in foc and ("launcher" in foc.lower() or "termux" in foc.lower()):
+        log(f"insta_wrong_focus_retry focus={foc[:60]}")
+        open_url(url, "com.instagram.android", wait=8 if is_reel else 6)
+        nodes = dump_nodes(retries=4, delay=2.0)
         foc = get_focus()
+    if not nodes:
         if "ClipsUrlHandler" in foc or "UrlHandler" in foc:
             log(f"insta_handler_wait focus={foc[:60]}")
             time.sleep(4.0)
@@ -413,13 +419,21 @@ def run_insta_event(url, actions, comment_text=""):
         if not nodes:
             return {"dump": ("miss", f"0_nodes focus={foc}")}
     nodes, foc = _escape_inapp_browser_to_insta(nodes)
-    if "com.instagram.android" not in foc and any("페이지를 찾을 수 없습니다" in (n.get("text", "") or "") for n in nodes):
-        return {"dump": ("miss", f"inapp_browser_not_found focus={foc[:60]}")}
+    if "com.instagram.android" not in foc:
+        if any("페이지를 찾을 수 없습니다" in (n.get("text", "") or "") for n in nodes):
+            return {"dump": ("miss", f"inapp_browser_not_found focus={foc[:60]}")}
+        if "launcher" in foc.lower() or "termux" in foc.lower():
+            return {"dump": ("miss", f"wrong_focus focus={foc[:60]}")}
     if "follow" in actions:
         res["follow"] = do_follow(nodes)
         nodes = dump_nodes(retries=3, delay=1.5)
     if "like" in actions:
         res["like"] = do_like(nodes)
+        foc = get_focus()
+        if "com.instagram.android" not in foc:
+            log(f"insta_lost_focus_after_like focus={foc[:60]}")
+            open_url(url, "com.instagram.android", wait=6)
+            nodes = dump_nodes(retries=3, delay=1.5)
     if "comment" in actions:
         res["comment"] = do_comment(nodes, comment_text)
     return res
@@ -427,6 +441,14 @@ def run_insta_event(url, actions, comment_text=""):
 def run_threads_event(url, actions, comment_text=""):
     open_url(url, "com.instagram.barcelona", wait=7)
     res = {}
+    foc = get_focus()
+    if "com.instagram.barcelona" not in foc:
+        log(f"threads_wrong_focus_retry focus={foc[:60]}")
+        shell(f"am start -W -f 0x10000000 -a android.intent.action.VIEW -p com.instagram.barcelona -d '{url}'")
+        time.sleep(6)
+        foc = get_focus()
+    if "com.instagram.barcelona" not in foc:
+        return {"dump": ("miss", f"wrong_focus focus={foc[:60]}")}
     nodes = dump_nodes(retries=4, delay=2.0)
     if not nodes:
         return {"dump": ("miss", f"0_nodes focus={get_focus()}")}
