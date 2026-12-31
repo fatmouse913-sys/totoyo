@@ -1,7 +1,7 @@
-started=2026-12-31 15:00:01
-ended=2026-12-31 15:02:14
-queue_lines=3
-ok=3
+started=2026-12-31 17:00:01
+ended=2026-12-31 17:00:14
+queue_lines=0
+ok=0
 fail=0
 skipped=0
 skip_fail_limit=0
@@ -9,14 +9,11 @@ no_spec=0
 dm_hits=0
 total_done=587
 error=
-bot_update=updated(sha=2397f8de08b7 prev_local=c358756c262e bytes=44992)
+bot_update=updated(sha=058a1c268721 prev_local=f4c6bf0a73f7 bytes=46776)
 fail_dumps=0
 --- dm_check ---
 (none)
 --- item_results (latest 40) ---
-[OK] youtube 청년다방 - 2026 어워즈 1위 떡볶이 맞 | https://www.youtube.com/watch?v=PIQdnT_tspg | req=sub,like,comment | sub=ok(tap(188,1854)) like=ok(tap(616,1852)) comment=ok(posted(차돌떡볶이! 역시 청년다방하면 차돌떡))
-[OK] youtube 부산튜브 - 슬기로운 부산생활 EP.8 댓글 | https://www.youtube.com/watch?v=g8WyjKO9SBg | req=sub,like,comment | sub=ok(tap(188,938)) like=ok(tap(616,938)) comment=ok(posted(슬기로운 부산생활 EP.8 너무 유익))
-[OK] youtube 식품의약품안전처 캠페인 영상 | https://youtu.be/-XKcXtpF1cA | req=sub,like,comment | sub=ok(tap(188,1145)) like=ok(tap(616,1145)) comment=ok(posted(유익한 정보 감사합니다! 새해에도 건))
 --- log_tail (latest 30) ---
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(530, 1345)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
