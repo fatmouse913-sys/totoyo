@@ -747,6 +747,33 @@ def run_youtube_event(url, actions, comment_text=""):
 
 def run_naver_event(url, actions, comment_text=""):
     res = {}
+    m_url = re.search(r"blog\.naver\.com/([^/?#]+)/(\d+)", url or "")
+    target_blog_id = m_url.group(1).lower() if m_url else ""
+    target_post_id = m_url.group(2) if m_url else ""
+
+    def _naver_page_mismatch(nds):
+        wv_title = ""
+        is_blog_home = False
+        splugin_blogs = set()
+        for nd in nds:
+            rid = (nd.get("rid") or "").strip()
+            if not wv_title and "WebView" in (nd.get("class") or "") and (nd.get("text") or "").strip():
+                wv_title = (nd.get("text") or "").strip()
+            if rid == "contentslist_block":
+                is_blog_home = True
+            if rid.startswith("__splugin_") and rid != "__splugin_":
+                ms = re.match(r"__splugin_([^_]+)_(\d+)", rid)
+                if ms:
+                    splugin_blogs.add(ms.group(1).lower())
+        if is_blog_home:
+            return f"blog_home({wv_title[:30]})"
+        if target_blog_id and splugin_blogs and target_blog_id not in splugin_blogs:
+            return f"wrong_blog({','.join(sorted(splugin_blogs))[:25]}|{wv_title[:25]})"
+        return ""
+
+    # Close stale Naver InAppBrowser tabs/pages before opening the target post
+    shell("am force-stop com.nhn.android.search")
+    time.sleep(1.0)
     if not open_url(url, "com.nhn.android.search", wait=8):
         return {a: ("miss", "open_failed") for a in actions}
     nodes = dump_nodes(retries=3, delay=1.8)
@@ -755,6 +782,18 @@ def run_naver_event(url, actions, comment_text=""):
         shell("input swipe 540 1600 540 1100 300")
         time.sleep(2.0)
         nodes = dump_nodes(retries=3, delay=1.8)
+
+    mismatch = _naver_page_mismatch(nodes)
+    if mismatch:
+        log(f"naver_page_mismatch_retry {mismatch} target={target_blog_id}/{target_post_id}")
+        shell("am force-stop com.nhn.android.search")
+        time.sleep(1.0)
+        open_url(url, "com.nhn.android.search", wait=9)
+        nodes = dump_nodes(retries=3, delay=1.8)
+        mismatch = _naver_page_mismatch(nodes)
+        if mismatch:
+            log(f"naver_page_mismatch_abort {mismatch}")
+            return {a: ("miss", f"wrong_page:{mismatch}") for a in actions}
 
     if "follow" in actions:
         already, _ = find_partial_label(nodes, ["이웃 중", "이웃관리", "서로이웃 중"])
