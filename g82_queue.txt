@@ -1,11 +1,20 @@
 # G82 Termux 앱전용 이벤트 큐 (개인정보 없음, 공개 이벤트 링크만)
 # 형식: insta|URL|마감|제목|actions|comment_text  또는  naver|URL|마감|제목||
-# 최종 갱신: 2026-12-30 18:00 (14:25 성공 울트라인 제거, THE GAMRO 최상단 배치)
+# 최종 갱신: 2026-12-31 09:00 (22:26 성공 2건·만료 제거, 신규 인스타 9건 추가)
+threads|https://www.threads.com/@kkaeal.news/post/DhbiXbUE0MN|1/15|깨알뉴스 - 메가MGC커피 아메리카노 5명 추첨 이벤트 2탄|follow,like,comment|참여완료! 깨알뉴스 응원합니다.
+insta|https://www.instagram.com/p/Dhj2kXBHT6N/|01/15|대한민국 국방부 - 국군장병 응원 댓글 이벤트 (네이버페이 2만원 100명)|follow,like,comment|항상 나라를 지켜주시는 국군장병 여러분 진심으로 감사합니다! 2027년에도 건강하고 무탈하시길 응원합니다.
+insta|https://www.instagram.com/p/DhjmEhKh9kg/|01/03|연천군 - 2029 세계 구석기 엑스포 퀴즈 이벤트 (네이버페이 1만원 70명)|follow,comment|2029 연천 세계 구석기 엑스포 성공 개최를 응원합니다! 정답 참여합니다.
+insta|https://www.instagram.com/p/DhkLGYDCVWa/|01/12|신한카드 - 2027년 PLAN 댓글 이벤트 (신세계이마트 5만원 30명)|comment|2027년 PLAN은 가족들과 건강하게 여행 다니고 매일 꾸준히 운동하는 한 해 만들기입니다!
+insta|https://www.instagram.com/p/Dhjhsjeitb5/|01/05|자코모 - 새해 인사 한 단어 댓글 이벤트 (투썸 화이트 스초생 10명)|follow,comment|행복
+insta|https://www.instagram.com/p/DhkOgVVNeNp/|01/06|CU - 스뀨샤우유샌드 좋아하는 과일 댓글 이벤트 (CU 5천원권 10명)|follow,comment|딸기요! 상큼달콤한 딸기 우유샌드 꼭 먹어보고 싶어요.
+insta|https://www.instagram.com/p/Dhcfdx9Evdh/|01/03|서울푸드 2027 - 예상 푸드 트렌드 댓글 이벤트 (베이커리 5천원 30명)|follow,like,comment|2027년에는 저당·고단백 간편 건강식과 로컬 제철 재료 디저트가 크게 인기 있을 것 같아요!
+insta|https://www.instagram.com/p/DhUeL5Jgrm8/|01/03|이마트 - 고래잇 페스타 글자판 댓글 이벤트 (이마티콘 1만원 27명)|follow,comment|고래잇 페스타! 새해에도 알찬 혜택 기대합니다.
+insta|https://www.instagram.com/p/DheYhtwMdLN/|01/04|우지커피 - 700호점 달성 기념 축하 댓글 이벤트 (5천원권 10명)|follow,like,comment|우지커피 700호점 달성 진심으로 축하드립니다! 1000호점까지 쭉 응원할게요.
+insta|https://www.instagram.com/p/DhfBfJnESfV/|01/04|닥터그루트 - 아쿠아 PDRN 앰플 댓글 이벤트 (앰플 15명)|follow,comment|🐑 2027년에는 두피도 모발도 건강하고 풍성한 한 해 되길 바랍니다!
 insta|https://www.instagram.com/p/Dg9ZxzqNwX7/|01/03|THE GAMRO - 팔로우 새해 소원 댓글 이벤트 (스타벅스 10명)|follow,comment|2027년 새해에는 가족 모두 건강하고 웃을 일 가득한 한 해가 되길 소망합니다!
 insta|https://www.instagram.com/p/DhU7BIqElpl/|12/31|트립홀릭 - 2027 여행지 댓글 EVENT|follow,comment|2027년에 가장 떠나고 싶은 여행지는 일본 홋카이도예요! 가족과 함께 눈꽃을 보며 따뜻한 온천도 즐기고 싶습니다.
 insta|https://www.instagram.com/p/DhPQIJXhzIW/|12/31|LG CNS - 크리스마스 선물 댓글 이벤트|follow,like,comment|매일 아침 일찍 출근하는 아빠에게 따뜻한 목도리를 선물하고 싶어요!
 insta|https://www.instagram.com/p/DhR5C3YqZZZ|12/31|커버앤커버 - 연말 팔로우 & 댓글 이벤트|follow,like,comment|커버앤커버 올 한 해 수고 많으셨어요! 2027년에도 늘 응원합니다.
-insta|https://www.instagram.com/p/Dg-TPzHoAVv/|12/30|포포즈 - 겨울 기부 댓글 이벤트|follow,comment|🐾
 insta|https://www.instagram.com/p/DhefJ6zjh8q/|12/31|올리브영 - AMPERS&ONE 1집 응원 댓글 이벤트|comment|앰퍼샌드원 1집 [PATHFINDER] 컴백 진심으로 응원해요! 올리브영에서 만나는 단독 포토카드 특전도 기대됩니다 💙
 insta|https://www.instagram.com/p/DheZYQUmJm-/|12/31|우리은행 - 2026 우리끼리 어워즈 댓글 이벤트|follow,comment|올 한 해 월요일 아침을 이겨낸 나에게 ‘기적의 기상’ 상을 주고 싶어요! 2026년 정말 수고 많았습니다.
 insta|https://www.instagram.com/p/DheYSZuCRDv/|1/3|웅진식품 - 2026 초록매실 덕후 정산서 댓글 이벤트|follow,comment|2026 초록매실 덕후 정산서 6개 중 5개 해당돼요! 1.5L 병째 마시기는 아직 도전 중이지만 초록매실 찐 덕후 인정입니다 💚
@@ -20,18 +29,12 @@ insta|https://www.instagram.com/p/DhUow0DBWQS/|1/3|지피덤 - 2026 어워즈 �
 insta|https://www.instagram.com/p/DhVn04VAY6o|12/31|평양묵시록 - 서울 시사회 초대 댓글 이벤트|comment|2030년 평양의 권력 승계를 둘러싼 김주혜와 김여경의 후계 다툼이 어떤 구원 이야기로 이어질지 궁금해요!
 insta|https://www.instagram.com/p/DhJ7GtACLT8|1/3|호텔 더 보타닉 - 개관 2주년 팔로우·댓글 이벤트|follow,comment|호텔 더 보타닉 개관 2주년을 진심으로 축하드려요! 앞으로도 특별한 추억을 많이 만들어 주세요.
 insta|https://www.instagram.com/p/DhPU3a8GKsI/|12/31|푸르지오 - 2026 연말결산 댓글 이벤트|follow,like,comment|① 푸르지오 앰버서더가 가장 기억에 남아요! 다양한 단지와 일상 이야기를 생생하게 전해줘서 좋았습니다.
-insta|https://www.instagram.com/p/DhR9p6ntKoE|12/30|HS효성더클래스 - 연말 소원 댓글 이벤트|follow,like,comment|2027년에는 가족 모두 건강하고 행복하게 지내는 한 해가 되길 바라요!
-insta|https://www.instagram.com/p/DhUgkQ-D24r/|12/30|부천시 - 크리스마스 받고 싶은 선물 댓글 이벤트|follow,comment|크리스마스에 받고 싶은 선물은 가족 모두 함께하는 따뜻한 시간이에요!
-insta|https://www.instagram.com/p/DhNI83GRbYG|12/30|청담추어정 - 따뜻한 안부 전하기 댓글 이벤트|follow,like,comment|부모님, 올해도 고생 많으셨어요! 내년에는 더 자주 찾아가고 건강하자고요❤️
-insta|https://www.instagram.com/p/Dgg3fpxj_vA|12/30|해운대 씨클라우드호텔 - 새해 여행 이야기 댓글 이벤트|follow,like,comment|2027년 새해에는 가족과 함께 해운대 바다를 보며 따뜻한 여행을 떠나고 싶어요!
 insta|https://www.instagram.com/p/Dg9qD2Wn931|12/31|카드고릴라 - 새해 소원 댓글 이벤트|follow,comment|2027년에는 가족 모두 건강하고 행복한 한 해가 되었으면 좋겠어요!
 insta|https://www.instagram.com/p/DgYv0cwj87i|12/31|그레인온 - 연말 어워즈 댓글 이벤트|follow,comment|올해도 그레인온 덕분에 맛있게 챙겼어요. 내년에도 응원할게요!
 insta|https://www.instagram.com/p/DhPcLYak4XM/|12/31|아임에코 - 홀리데이 2027 버킷리스트 댓글 이벤트|follow,comment|2027년 다이어리 첫 장에는 가족과 함께 국내 여행을 더 많이 가기로 적어두고 싶어요!
 insta|https://www.instagram.com/p/DhSZmkkS8ps|12/31|닥터지 - 연말 선물 최애 제품·새해 소원 댓글 이벤트|follow,comment|닥터지 레드 블레미쉬 클리어 수딩 크림을 가장 좋아해요! 2027년 새해 소원은 가족 모두 건강한 한 해가 되는 것입니다.
 insta|https://www.instagram.com/p/DgXUi71EjHD|12/31|awèop - 크리스마스 기프트 댓글 이벤트|comment|참여완료!
 insta|https://www.instagram.com/p/Dg9qA0jE3mU|12/31|NC 다이노스 x NordVPN - 노드 2행시 이벤트|comment|노란 응원봉 들고 드디어 직관 가는 날!
-insta|https://www.instagram.com/p/DgzD7x0hY2L/|12/30|메노킨 - 30초 버블팩 올영 어워즈 축하 댓글 이벤트|follow,comment|2026 올영 어워즈 MD's PICK 선정 정말 축하드려요!
-insta|https://www.instagram.com/p/DhUF59uPJ-g/|12/30|하기스 - 크리스마스 행복 배달 댓글 이벤트|comment|우리 아기 애칭은 꿈돌이예요! 크리스마스에는 가족과 함께 케이크를 먹으며 따뜻한 시간을 보낼 계획이에요!
 insta|https://www.instagram.com/p/DhPB-CqAMuW/|12/31|TILTA×AVX - 새해 팔로우 이벤트|follow,comment|2027년에도 하고 싶은 건 다 해보고 더 웃는 한 해가 되자!
 insta|https://www.instagram.com/p/DhAuzKsz8A2/|12/31|유베리 - 팔로워 300명 감사 선물 이벤트|follow,like,comment|🎀
 insta|https://www.instagram.com/p/DhFVPhOswyp/|12/31|Cheese from the USA - CHEESE TREE 연말 댓글 이벤트|follow,like,comment|고소한 체다 치즈를 크림치즈와 함께 먹어보고 싶어요!
@@ -64,23 +67,6 @@ insta|https://www.instagram.com/p/DhEdrswE9wZ/|1/8|사랑의달팽이 - 다시 �
 insta|https://www.instagram.com/p/DgttzC2kr5t/|1/9|헤이데이 매거진 - [헤이데이 매거진] 르메메 퍼 자켓 선물 댓글 이벤트
 insta|https://www.instagram.com/p/Dgy4y6aEhw2/|1/9|스타크루즈·드림크루즈 - 스타크루즈·드림크루즈 새해 여행 선물 이벤트
 insta|https://www.instagram.com/p/Dg7QscShup9/|1/31|바비톡 - 바비톡 이기적 캐스팅 챌린지: 썸남 편
-insta|https://www.instagram.com/p/DgzGTRGT6hf/|12/30|정부24 - 정부24 친구 찾기 이벤트
-insta|https://www.instagram.com/p/Dgwyp7SKXO7/|12/30|대만관광청 - 대만관광청 대만 러닝 코스 캡쳐 댓글 이벤트
-insta|https://www.instagram.com/p/Dg6VK3HBd5O/|12/30|한솥 - 한솥 12월 인기 치킨메뉴 캡쳐 이벤트
-insta|https://www.instagram.com/p/DgtmuS4ICjo/|12/30|쎄듀 - 학교 시험 및 모의고사에서 유의어 반의어 이벤트
-insta|https://www.instagram.com/p/Dgv7H1mCAbI/|12/30|조텍코리아 - 조텍 크리스마스 글로벌 미션 이벤트
-insta|https://www.instagram.com/p/Dg_RBCwmZrz|12/30|민주화운동기념관 - SNS 이용 및 만족도 조사 이벤트
-insta|https://www.instagram.com/p/DhCRRX4BOU9|12/30|청도군 - 청도군 '청도:객' 유튜브 구독·댓글 이벤트
-insta|https://www.instagram.com/p/DhC0Q8Hq5rC|12/30|느린마을양조장 - 2026 느린마을양조장 AWARDS 최고의 페어링 투표
-insta|https://www.instagram.com/p/Dg9kNhEE8IF|12/30|아임보틀 - 당신의 취향을 선물합니다 텀블러 댓글 이벤트
-insta|https://www.instagram.com/p/Dg_TKn6BuNF/|12/30|한솔 노피곰 - 겨울방학 댓글 이벤트
-insta|https://www.instagram.com/p/DhAUK6WTKqu|12/30|기후에너지환경부 - 생태관광 SNS 구독 이벤트
-insta|https://www.instagram.com/p/Dg_RnIpiD-W|12/30|구미얌 - 딸기 구미스 이름 맞히기 댓글 퀴즈
-insta|https://www.instagram.com/p/Dg_i1x1RqWC/|12/30|말해보카 - 런칭 기념 팔로우 이벤트
-insta|https://www.instagram.com/p/Dg6Rm5oE-XP|12/30|러셀 - 인스타 팔로우하고 2027년 1학기 플래너 받기
-insta|https://www.instagram.com/p/DhAMfQ4kggQ/|12/30|원오브뎀 - 원오브뎀? 원하면뎀! 2027 새해 소원 이벤트
-insta|https://www.instagram.com/p/DhAILXuOxm2/|12/30|바이퀸 - 유기농 레몬즙 이벤트
-insta|https://www.instagram.com/p/DgYv9CNjH8A/|12/30|현대프리미엄아울렛 - 한 해의 마지막을 보랏빛으로 채울 고객님을 찾습니다 현대아울렛에서 보낸 일상이 여행이 되는 순간들을 인스타그램에 기록하고 H.Point도 선물로 받아보세요 이벤트
 insta|https://www.instagram.com/p/DgY9bpukpCQ|12/31|한촌설렁탕 - [한촌설렁탕] 한촌에서 식사하고 350만원 안마의자 노리자 이벤트
 insta|https://www.instagram.com/p/DgefPa4vzEh|12/31|서천군 - [서천군] 눈 속 캐릭터 맞히고 배민상품권 받자 이벤트
 insta|https://www.instagram.com/p/DgrV5RMvCHd/|12/31|광주관광공사 - [광주관광공사] 2026 비짓전남광주 SNS 만족도 조사 이벤트
@@ -125,7 +111,3 @@ insta|https://www.instagram.com/p/DgJhqVogfGM/|12/31|샤오미 - 당신의 시�
 insta|https://www.instagram.com/p/DhFKOuKByPq/|12/31|에스아이세이퍼 - 안전 파트너 시오의 MBTI 맞히고 스벅 1만원 받자! 이벤트
 insta|https://www.instagram.com/p/DgyjXBjOc_n/|12/31|고기본연 - 고기본연 초성퀴즈 EVENT
 insta|https://www.instagram.com/p/DhNG131H3pQ/|12/31|젠스파크 - 젠스파크 포트폴리오 댓글 크레딧 이벤트
-insta|https://www.instagram.com/reel/DggtSAynZ2g|12/30|케미프렌즈 - 크리스마스 팔로우 이벤트|follow,like,comment|올해 크리스마스에 받고 싶은 선물은 가족 모두가 함께 웃을 수 있는 따뜻한 시간이에요!
-insta|https://www.instagram.com/p/DhR_JUVCXGI/|12/31|베베허그 - 2주년 축하 댓글 이벤트|follow,comment|베베허그 2주년 축하해요! 부드러운 촉감과 좋은 품질 덕분에 2027년에도 더 기대됩니다.
-insta|https://www.instagram.com/p/Dhe75mYIkbQ/|1/3|위틀집 - 올해도 꼼꼼하게 양치 완료 댓글 이벤트|follow,comment|#고불소치약 우리 아이 첫 치약으로 위틀집 고불소치약 챙겨주고 싶어요!
-threads|https://www.threads.com/@kkaeal.news/post/DhbiXbUE0MN|1/15|깨알뉴스 - 메가MGC커피 아메리카노 5명 추첨 이벤트 2탄|follow,like,comment|참여완료! 깨알뉴스 응원합니다.
