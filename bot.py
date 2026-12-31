@@ -920,8 +920,28 @@ def run_naver_event(url, actions, comment_text=""):
                             for nd in nodes
                         )
                         if home_hit or (lx < 185 and ly >= 2130):
-                            log(f"naver_like_skip_home_btn ({lx},{ly})")
-                            res["like"] = ("miss", f"like_btn_overlaps_home({lx},{ly})")
+                            # Scroll down once to collapse the bottom toolbar and retry finding 공감/sympathy
+                            log(f"naver_like_overlap_scroll_retry ({lx},{ly})")
+                            shell("input swipe 540 1850 540 1000 350")
+                            time.sleep(1.2)
+                            nodes = dump_nodes(retries=2, delay=1.0)
+                            ln2, lc2 = find_partial_label(nodes, ["공감", "sympathy"], exclude_terms=["취소"], clickable_only=True)
+                            if ln2 and lc2:
+                                tap(lc2[0], lc2[1], 1.2)
+                                res["like"] = ("ok", f"tap_after_overlap_scroll({lc2[0]},{lc2[1]})")
+                            else:
+                                cn2, cc2 = _find_visible_cmt_btn(nodes)
+                                m2 = re.match(r"\[(\d+),(\d+)\]\[(\d+),(\d+)\]", (cn2.get("bounds") or "")) if cn2 else None
+                                if cn2 and cc2 and m2:
+                                    lx2 = max(60, int(m2.group(1)) - 110)
+                                    ly2 = cc2[1]
+                                    if not (lx2 < 185 and ly2 >= 2130):
+                                        tap(lx2, ly2, 1.2)
+                                        res["like"] = ("ok", f"bar_left_after_scroll({lx2},{ly2})")
+                                    else:
+                                        res["like"] = ("miss", f"like_btn_overlaps_home({lx2},{ly2})")
+                                else:
+                                    res["like"] = ("miss", f"like_btn_overlaps_home({lx},{ly})")
                         else:
                             tap(lx, ly, 1.2)
                             res["like"] = ("ok", f"bar_left_of_cmt({lx},{ly})")
