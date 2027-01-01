@@ -648,6 +648,17 @@ def run_youtube_event(url, actions, comment_text=""):
         time.sleep(1.2)
         nodes = dump_nodes(retries=3, delay=1.5)
 
+    # Dismiss any stale YouTube bottom sheet (e.g. comment sheet left open from previous video)
+    for _ in range(2):
+        has_sheet = any((nd.get("resource-id") or "").endswith((":id/design_bottom_sheet", ":id/interstitials_container")) for nd in nodes)
+        has_like = find_partial_label(nodes, ["이 동영상에 좋아요 표시", "좋아요 표시", "like this video"], exclude_terms=["안함", "취소", "dislike", "unlike"], clickable_only=True)[0] is not None
+        if has_sheet and not has_like:
+            log("yt_dismiss_stale_sheet -> key(4)")
+            key(4, 1.2)
+            nodes = dump_nodes(retries=2, delay=1.0)
+        else:
+            break
+
     if "sub" in actions or "follow" in actions:
         ak = "sub" if "sub" in actions else "follow"
         already, _ = find_partial_label(nodes, ["구독 중", "subscribed"], exclude_terms=["구독자"])
