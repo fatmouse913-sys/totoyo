@@ -1,7 +1,7 @@
-started=2027-01-01 15:00:01
-ended=2027-01-01 15:00:57
-queue_lines=1
-ok=1
+started=2027-01-01 17:00:01
+ended=2027-01-01 17:00:19
+queue_lines=0
+ok=0
 fail=0
 skipped=0
 skip_fail_limit=0
@@ -9,12 +9,11 @@ no_spec=0
 dm_hits=0
 total_done=610
 error=
-bot_update=updated(sha=f2015e287efb prev_local=aa744376be7d bytes=54582)
+bot_update=updated(sha=69ea346b99c2 prev_local=cefb898d5cb2 bytes=55509)
 fail_dumps=0
 --- dm_check ---
 (none)
 --- item_results (latest 40) ---
-[OK] youtube 숙취의정석 - 유튜브 구독 이벤트 (회식 끝 | https://www.youtube.com/watch?v=kqzNkToDQ1o | req=sub,like,comment | sub=ok(tap(188,1868)) like=ok(tap(616,1866)) comment=ok(posted(유익한 영상 잘 보고 갑니다! 회식 ))
 --- log_tail (latest 30) ---
 [bot] awake pwr=
 [bot] open https://www.instagram.com/reel/DhhYhsuoNqP/ (pkg=com.instagram.android)
