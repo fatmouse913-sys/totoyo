@@ -1,49 +1,50 @@
-started=2027-01-01 11:00:01
-ended=2027-01-01 11:02:06
-queue_lines=2
+started=2027-01-01 16:00:01
+ended=2027-01-01 16:03:23
+queue_lines=3
 ok=0
-fail=2
+fail=3
 skipped=0
 skip_fail_limit=0
 no_spec=0
 dm_hits=0
-total_done=603
+total_done=610
 error=
-bot_update=updated(sha=be7d900b5694 prev_local=2b570eb4c815 bytes=52489)
-fail_dumps=2
+bot_update=updated(sha=bb7c3696885d prev_local=01f049ead421 bytes=55006)
+fail_dumps=3
 --- dm_check ---
 (none)
 --- item_results (latest 40) ---
-[PARTIAL/MISS(try=1)] naver 파파존스 1월 블로그 이웃추가 이벤트 | https://m.blog.naver.com/papa_mania/224537807197 | req=follow,like,comment | follow=ok(tap_confirm(875,174->995,170)) like=miss(like_not_found(n=73)) comment=miss(cmt_btn_not_found(n=73))
-[PARTIAL/MISS(try=1)] naver 이수그룹 블로그 출석 댓글 이벤트 | https://m.blog.naver.com/isugroup/224123342153 | req=follow,like,comment | follow=ok(already_neighbor) like=miss(like_btn_overlaps_home(157,2217)) comment=ok(posted(좋은 소식 잘 보고 갑니다! 새해에도))
+[PARTIAL/MISS(try=1)] naver DB손해보험 2027 나의 새해 약속 블로그 | https://m.blog.naver.com/dbins_promy/224538641939 | req=follow,like,comment | follow=miss(buddy_confirm_not_found) like=ok(bar_left_of_cmt(64,280)) comment=miss(cmt_box_not_found(cn=116))
+[PARTIAL/MISS(try=1)] naver 파파존스 1월 블로그 이웃추가 이벤트 | https://m.blog.naver.com/papa_mania/224537807197 | req=follow,like,comment | follow=ok(already_neighbor) like=miss(like_btn_overlaps_home(140,2218)) comment=ok(posted(파파존스 1월 이웃추가 완료했습니다!))
+[PARTIAL/MISS(try=1)] naver 이수그룹 블로그 출석 댓글 이벤트 | https://m.blog.naver.com/isugroup/224123342153 | req=follow,like,comment | follow=ok(already_neighbor) like=miss(like_btn_overlaps_home(157,2218)) comment=ok(posted(좋은 소식 잘 보고 갑니다! 새해에도))
 --- log_tail (latest 30) ---
-[bot] threads_post_btn_miss pn=53 hints=['Button:navigation_bar_back_button::돌아가기', 'Button:::24시간 동안 스레드에 대한 알림을 ', 'View:FeedPostRow::', 'View:feed_post_header::', 'View:::jinah.nomad님이 게시함', 'Button:::jinah.nomad', 'Button:::1시간', 'Button:::팔로우']
-[2027-01-01 09:25:36] [PARTIAL/MISS(try=1)] threads 깨알뉴스 - 메가MGC커피 아메리카노 5명  | https://www.threads.com/@kkaeal.news/post/DhbiXbUE0MN | req=follow,like,comment | follow=miss(follow_not_found(n=98)) like=ok(tap(190,1653)) comment=miss(post_btn_not_found(pn=53))
-[2027-01-01 09:25:37] [fail_dump] captured threads https://www.threads.com/@kkaeal.news/post/DhbiXbUE0MN (1/3)
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhUkA_fH2hN/ (pkg=com.instagram.android)
+[bot] open https://www.instagram.com/reel/DhhYhsuoNqP/ (pkg=com.instagram.android)
+[2027-01-01 14:30:38] [PARTIAL/MISS(try=1)] insta BMW 코리아 미래재단 - 교통안전 댓글 이 | https://www.instagram.com/reel/DhhYhsuoNqP/ | req=follow,like,comment | dump=miss(0_nodes focus=mCurrentFocus=Window{f4a6cc9 u0 com.instagram.android/instagram.features.clips.urlhandlers.clips.Cli)
+[bot] awake pwr=
+[bot] open https://www.instagram.com/p/DhPBtOUlqS-/ (pkg=com.instagram.android)
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2027-01-01 09:26:29] [OK] insta 산림청 - 연말·새해 계획 댓글 이벤트 (커 | https://www.instagram.com/p/DhUkA_fH2hN/ | req=follow,like,comment | follow=ok(profile_tap(179,849)) like=ok(tap(60,1827)) comment=ok(posted(2027년 새해에는 가족들과 가까운 ))
+[2027-01-01 14:31:19] [OK] insta 맘스커리어 - 새해 소망 댓글 이벤트 (메가 | https://www.instagram.com/p/DhPBtOUlqS-/ | req=follow,like,comment | follow=ok(post_tap(540,910)) like=ok(tap(60,1557)) comment=ok(posted(2026년 한 해도 고생 많았어! 2))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhSUIcYSF3u/ (pkg=com.instagram.android)
+[bot] open https://www.instagram.com/p/DhngF4QTdMe/ (pkg=com.instagram.android)
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2027-01-01 09:27:20] [OK] insta 유한대학교 - 인근 지하철역 퀴즈 이벤트 ( | https://www.instagram.com/p/DhSUIcYSF3u/ | req=follow,like,comment | follow=ok(profile_tap(179,1084)) like=ok(tap(60,1777)) comment=ok(posted(정답은 4번입니다! 트리플 역세권 유))
+[2027-01-01 14:31:56] [OK] insta 우리금융그룹 - TV CF 새해편 응원 댓글 | https://www.instagram.com/p/DhngF4QTdMe/ | req=follow,comment | follow=ok(post_tap(555,1686)) comment=ok(posted(2027년에도 할 수 있어! 우리금융))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/reel/DhkK1wYiMIS/ (pkg=com.instagram.android)
-[bot] comment_box_miss cn=11 hints=[]
-[2027-01-01 09:28:05] [PARTIAL/MISS(try=1)] insta 한국수자원공사 - 2027 새해 소원 댓글  | https://www.instagram.com/reel/DhkK1wYiMIS/ | req=follow,comment | follow=ok(post_tap(540,1938)) comment=miss(comment_input_not_found(cn=11))
-[2027-01-01 09:28:05] [fail_dump] captured insta https://www.instagram.com/reel/DhkK1wYiMIS/ (2/3)
-[bot] awake pwr=
-[bot] open https://www.instagram.com/p/DgymxJnBlT6/ (pkg=com.instagram.android)
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(530, 1345)
+[bot] open https://www.instagram.com/p/Dhnf86jOQVy/ (pkg=com.instagram.android)
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2027-01-01 09:28:49] [OK] insta JDC - 복주머니 속 제담이 사다리타기 ( | https://www.instagram.com/p/DgymxJnBlT6/ | req=follow,like,comment | follow=ok(post_tap(555,2057)) like=ok(tap(60,1777)) comment=ok(posted(정답은 C입니다! 새해 복 많이 받으))
-[2027-01-01 09:29:01] checking dm inbox for win keywords...
+[2027-01-01 14:32:46] [OK] insta 매일유업 - 2027 새해 소원 댓글 이벤트 | https://www.instagram.com/p/Dhnf86jOQVy/ | req=follow,comment | follow=ok(profile_tap(179,930)) comment=ok(posted(2027년에는 꾸준히 운동하고 매일유))
+[bot] awake pwr=
+[bot] open https://www.instagram.com/p/Dhnf9LMqNME/ (pkg=com.instagram.android)
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(542, 2225)
+[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
+[2027-01-01 14:33:25] [OK] insta GS25 - 정미년 무무씨 새해 인사 댓글  | https://www.instagram.com/p/Dhnf9LMqNME/ | req=follow,comment | follow=ok(post_tap(555,2057)) comment=ok(posted(무무씨와 GS25 새해 복 많이 받으))
+[2027-01-01 14:33:36] checking dm inbox for win keywords...
 [bot] awake pwr=
 [bot] open https://www.instagram.com/direct/inbox/ (pkg=com.instagram.android)
-[2027-01-01 09:29:10] dm_hits=0
-[2027-01-01 09:29:10] end ok=3 fail=2 skip=26 skip_fail_limit=0 no_spec=0 dm_hits=0 total_done=598
-[2027-01-01 09:29:11] [report] uploaded g82_fail_dumps.txt HTTP 200
-[2027-01-01 09:29:13] [report] uploaded g82_report.txt HTTP 200
+[2027-01-01 14:33:46] dm_hits=0
+[2027-01-01 14:33:46] end ok=6 fail=4 skip=0 skip_fail_limit=0 no_spec=0 dm_hits=0 total_done=609
+[2027-01-01 14:33:48] [report] uploaded g82_fail_dumps.txt HTTP 200
+[2027-01-01 14:33:49] [report] uploaded g82_report.txt HTTP 200
