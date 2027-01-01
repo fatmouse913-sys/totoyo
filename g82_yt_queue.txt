@@ -1,3 +1,9 @@
 # G82 YouTube 이벤트 큐 (회차당 최대 10건 · 실행 10:00 / 15:00 / 17:00)
 # 형식: youtube|URL|마감|제목|actions|comment_text
-# 최종 갱신: 2026-12-31 16:58 (15:00 성공 3건 제거 · 대기 항목 없음)
+# 최종 갱신: 2027-01-01 09:52 (신규 6건 추가: 12/31 17:30 수집 4건 + 01/01 08:30 수집 2건)
+youtube|https://www.youtube.com/watch?v=kqzNkToDQ1o|2027-01-06|숙취의정석 - 유튜브 구독 이벤트 (회식 끝난 뒤 후회하지 않는 법)|sub,like,comment|유익한 영상 잘 보고 갑니다! 회식 후에 꼭 챙겨 봐야겠어요. 새해 복 많이 받으시고 앞으로도 좋은 콘텐츠 기대할게요!
+youtube|https://www.youtube.com/watch?v=AsT9ynBh6Ow|2027-01-16|인생미술관 - 다이클로 반포원베일리점 영상 후기 댓글 이벤트|sub,like,comment|공간 분위기가 정말 세련되고 감각적이네요! 직접 가보고 싶어지는 멋진 영상 잘 봤습니다.
+youtube|https://www.youtube.com/watch?v=OgJyvuUT_HU|2027-01-08|현대자동차 - The new SANTA FE 댓글 이벤트|sub,like,comment|새로워진 싼타페 디자인과 실내 공간 활용도가 정말 인상 깊네요! 가족들과 여행 떠나기 딱 좋을 것 같아요.
+youtube|https://www.youtube.com/watch?v=2HshhKl12gI|2027-01-06|하나TV [하나증권] - 크리스마스 특선 몰아보기 댓글 이벤트|sub,like,comment|연말에 몰아보기로 정리하니 이해가 쏙쏙 되네요! 새해에도 하나TV 유익한 투자 콘텐츠 응원합니다.
+youtube|https://www.youtube.com/watch?v=_9rt-Vw-_NM|2027-01-10|미래에셋 스마트머니 - 300만 구독자 스마트머니 콘텐츠 어워즈|sub,like,comment|300만 구독자 달성 진심으로 축하드립니다! 늘 알찬 금융·투자 정보 덕분에 많이 배우고 있어요. 새해에도 응원합니다!
+youtube|https://www.youtube.com/watch?v=rruJ5sqYvxw|2027-01-31|서울민 - 구독자 정기 댓글 이벤트 (릴스 비교 피드백)|sub,like,comment|비교해서 보니 차이점이 한눈에 들어와서 정말 보기 편했어요! 새해에도 재미있고 유용한 영상 기대할게요.
