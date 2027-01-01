@@ -876,7 +876,7 @@ def run_naver_event(url, actions, comment_text=""):
     nodes = dump_nodes(retries=3, delay=1.8)
     # Guard against another app (e.g. YouTube) staying in the foreground
     def _is_naver_fg(nds):
-        return any("com.nhn.android.search" in (nd.get("rid") or "") for nd in nds)
+        return any("com.nhn.android.search" in (nd.get("resource-id") or nd.get("rid") or "") for nd in nds)
     if not _is_naver_fg(nodes):
         log("naver_fg_guard: reopening url in com.nhn.android.search")
         open_url(url, "com.nhn.android.search", wait=10)
