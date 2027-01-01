@@ -437,8 +437,9 @@ def run_insta_event(url, actions, comment_text=""):
         if not nodes and is_reel:
             p_url = re.sub(r"/reels?/", "/p/", url)
             if p_url != url:
-                log(f"insta_reel_handler_stuck -> reopen as /p/: {p_url}")
-                open_url(p_url, "com.instagram.android", wait=7)
+                log(f"insta_reel_handler_stuck -> reset & reopen as /p/: {p_url}")
+                shell(f"am start -S -W -a android.intent.action.VIEW -p com.instagram.android -d '{p_url}'")
+                time.sleep(8)
                 nodes = dump_nodes(retries=4, delay=2.0)
                 foc = get_focus()
         if not nodes:
@@ -460,6 +461,11 @@ def run_insta_event(url, actions, comment_text=""):
             open_url(url, "com.instagram.android", wait=6)
         nodes = dump_nodes(retries=3, delay=1.2)
     if "comment" in actions:
+        if not nodes:
+            re_url = re.sub(r"/reels?/", "/p/", url) if is_reel else url
+            log(f"insta_empty_nodes_before_comment -> reopen {re_url}")
+            open_url(re_url, "com.instagram.android", wait=8)
+            nodes = dump_nodes(retries=4, delay=2.0)
         if any("profile_header_container" in (nd.get("resource-id") or "") for nd in nodes):
             log("insta_landed_on_profile_before_comment -> reopen post")
             open_url(url, "com.instagram.android", wait=6)
@@ -488,6 +494,10 @@ def run_threads_event(url, actions, comment_text=""):
             shell(f"am start -S -W -a android.intent.action.VIEW -p com.instagram.barcelona -d '{url}'")
             time.sleep(7)
             nodes = dump_nodes(retries=4, delay=2.0)
+            if nodes:
+                blob2 = " ".join(((n.get("text") or "") + " " + (n.get("content-desc") or "")).lower() for n in nodes)
+                if exp_h not in blob2 and "메시지 보내기" in blob2:
+                    return {"dump": ("miss", f"threads_wrong_post expect={exp_h}")}
     if not nodes:
         return {"dump": ("miss", f"0_nodes focus={get_focus()}")}
 
