@@ -1,63 +1,29 @@
-# g82 failure UI dumps 2027-01-01 09:29:10
-queue=g82_queue.txt report=g82_report.txt
-bot_update=updated(sha=ee7c2aba499d prev_local=085bd33dec43 bytes=50167)
-run_fail=2 dumped=2 (max 3)
+# g82 failure UI dumps 2027-01-01 10:04:03
+queue=g82_yt_queue.txt report=g82_yt_report.txt
+bot_update=updated(sha=aaa8b95393d0 prev_local=3ef744385c7d bytes=51851)
+run_fail=1 dumped=1 (max 3)
 === FAIL ===
-time=2027-01-01 09:25:37
-kind=threads | title=깨알뉴스 - 메가MGC커피 아메리카노 5명 추첨 이벤트 2탄 | url=https://www.threads.com/@kkaeal.news/post/DhbiXbUE0MN
-req=follow,like,comment
-result=follow=miss(follow_not_found(n=98)) like=ok(tap(190,1653)) comment=miss(post_btn_not_found(pn=53))
-focus=mCurrentFocus=Window{66150b4 u0 com.instagram.barcelona/com.instagram.barcelona.mainactivity.Barcelo
-nodes_total=53 nodes_kept=36
-  003 b=[0,0][1080,2400] clk=0 cls=LinearLayout rid=com.instagram.barcelona:id/action_bar_root t='' cd=''
-  004 b=[0,0][1080,2400] clk=0 cls=FrameLayout rid=android:id/content t='' cd=''
-  005 b=[0,0][1080,2400] clk=0 cls=FrameLayout rid=com.instagram.barcelona:id/layout_container_main t='' cd=''
-  006 b=[0,0][1080,2400] clk=0 cls=ComposeView rid=com.instagram.barcelona:id/compose_view t='' cd=''
-  011 b=[0,100][1080,1400] clk=0 cls=View rid=PermalinkScreen t='' cd=''
-  012 b=[0,110][150,230] clk=1 cls=Button rid=navigation_bar_back_button t='' cd='돌아가기'
-  013 b=[150,112][840,228] clk=0 cls=View rid=navigation_bar_title t='' cd=''
-  014 b=[150,112][288,184] clk=0 cls=TextView rid=ig_text t='스레드' cd=''
-  015 b=[150,184][218,228] clk=0 cls=TextView rid=ig_text t='조회' cd=''
-  016 b=[218,184][259,228] clk=0 cls=TextView rid=ig_text t='1천' cd=''
-  017 b=[259,184][289,228] clk=0 cls=TextView rid=ig_text t='회' cd=''
-  018 b=[850,110][930,230] clk=1 cls=Button rid= t='' cd='24시간 동안 스레드에 대한 알림을 설정합니다'
-  019 b=[930,110][1050,230] clk=1 cls=ImageView rid= t='' cd='옵션 더 보기'
-  021 b=[0,240][1080,1400] clk=0 cls=View rid=IgLazyColumn t='' cd=''
-  022 b=[0,240][1080,393] clk=0 cls=View rid=FeedPostRow t='' cd=''
-  023 b=[0,263][1080,383] clk=0 cls=View rid=feed_post_header t='' cd=''
-  024 b=[0,263][1080,383] clk=0 cls=View rid= t='' cd='jinah.nomad님이 게시함'
-  025 b=[25,263][145,383] clk=1 cls=ImageView rid= t='' cd='jinah.nomad 프로필 사진'
-  026 b=[170,264][403,384] clk=1 cls=Button rid= t='' cd='jinah.nomad'
-  027 b=[403,264][523,384] clk=1 cls=Button rid= t='' cd='1시간'
-  028 b=[892,263][1040,383] clk=1 cls=Button rid= t='' cd='팔로우'
-  029 b=[0,393][1080,829] clk=0 cls=View rid=FeedPostRow t='' cd=''
-  030 b=[0,393][1080,829] clk=0 cls=View rid=feed_post_text t='' cd=''
-  032 b=[30,406][1010,809] clk=0 cls=TextView rid= t='2027년 1월 1일 금요일 블로그 글감 50개 ▪️ 2027 최저임금 월급 계산  ▪️ 대학 미정 신입생 국가장학금  ▪️ 국민연금 보험료 확' cd=''
-  033 b=[0,829][1080,1400] clk=0 cls=View rid=FeedPostRow t='' cd=''
-  035 b=[0,829][1080,1400] clk=0 cls=View rid=IgLazyRow t='' cd=''
-  037 b=[30,829][604,1400] clk=1 cls=View rid= t='' cd=''
-  038 b=[30,829][604,1400] clk=0 cls=View rid= t='' cd='사진 미리 보기'
-  040 b=[624,829][1080,1400] clk=1 cls=View rid= t='' cd=''
-  041 b=[624,829][1080,1400] clk=0 cls=View rid= t='' cd='사진 미리 보기'
-  044 b=[100,1194][894,1238] clk=0 cls=TextView rid=ig_text t='메시지 요청을 보낼 대상: jinah.nomad' cd=''
-  045 b=[914,1156][1040,1276] clk=1 cls=Button rid=ig_text t='채팅 보기' cd=''
-  047 b=[50,1258][860,1378] clk=1 cls=EditText rid= t='참여완료! 깨알뉴스 응원합니다.' cd=''
-  049 b=[925,1260][1045,1380] clk=1 cls=View rid=messaging_send_button t='' cd=''
-  051 b=[969,1300][1009,1340] clk=0 cls=View rid= t='' cd='Threads 채팅에 보내기'
-  052 b=[0,2280][1080,2400] clk=0 cls=View rid=android:id/navigationBarBackground t='' cd=''
-=== FAIL ===
-time=2027-01-01 09:28:05
-kind=insta | title=한국수자원공사 - 2027 새해 소원 댓글 이벤트 (방울이 캘린더 10명) | url=https://www.instagram.com/reel/DhkK1wYiMIS/
-req=follow,comment
-result=follow=ok(post_tap(540,1938)) comment=miss(comment_input_not_found(cn=11))
-focus=mCurrentFocus=Window{c0219f6 u0 com.instagram.android/instagram.features.clips.urlhandlers.clips.Cli
-nodes_total=11 nodes_kept=9
-  002 b=[40,1469][1040,2240] clk=0 cls=FrameLayout rid=android:id/content t='' cd=''
-  003 b=[40,1469][1040,2240] clk=0 cls=ViewGroup rid=com.instagram.android:id/dialog_container t='' cd=''
-  004 b=[40,1469][1040,2240] clk=0 cls=ViewGroup rid=com.instagram.android:id/igds_promo_dialog_headline t='' cd=''
-  005 b=[120,1529][960,1717] clk=0 cls=TextView rid=com.instagram.android:id/igds_headline_headline t='kwater__official님의 릴스를 리포스트했습니다' cd=''
-  006 b=[120,1737][960,1890] clk=0 cls=TextView rid=com.instagram.android:id/igds_headline_body t='이 콘텐츠가 팔로워의 피드에 표시될 수 있으며, 회원님의 프로필에서 별도 탭에 표시됩니다. 아이콘을 다시 누르면 리포스트가 삭제됩니다. 더 알아' cd=''
-  007 b=[120,1950][960,2060] clk=1 cls=FrameLayout rid=com.instagram.android:id/igds_headline_primary_action_button t='' cd='닫기'
-  008 b=[508,1979][572,2031] clk=0 cls=TextView rid= t='닫기' cd=''
-  009 b=[120,2070][960,2180] clk=1 cls=FrameLayout rid=com.instagram.android:id/igds_headline_secondary_action_text_button t='' cd='취소'
-  010 b=[508,2099][572,2151] clk=0 cls=TextView rid= t='취소' cd=''
+time=2027-01-01 10:00:30
+kind=youtube | title=숙취의정석 - 유튜브 구독 이벤트 (회식 끝난 뒤 후회하지 않는 법) | url=https://www.youtube.com/watch?v=kqzNkToDQ1o
+req=sub,like,comment
+result=sub=miss(sub_not_found(n=26)) like=miss(like_not_found(n=26)) comment=ok(posted(유익한 영상 잘 보고 갑니다! 회식 ))
+focus=mCurrentFocus=Window{9ee8d2d u0 com.instagram.android/com.instagram.mainactivity.InstagramMainActivi
+nodes_total=28 nodes_kept=18
+  003 b=[0,0][1080,2280] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/action_bar_root t='' cd=''
+  004 b=[0,0][1080,2280] clk=0 cls=FrameLayout rid=android:id/content t='' cd=''
+  005 b=[0,0][1080,2280] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/container t='' cd=''
+  006 b=[0,100][1080,1400] clk=0 cls=ViewGroup rid=com.google.android.youtube:id/coordinator t='' cd=''
+  007 b=[0,100][1080,1400] clk=1 cls=View rid=com.google.android.youtube:id/touch_outside t='' cd=''
+  008 b=[0,983][1080,1400] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/design_bottom_sheet t='' cd=''
+  009 b=[0,983][1080,1400] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/interstitials_container t='' cd=''
+  014 b=[153,1024][896,1152] clk=1 cls=EditText rid= t='유익한 영상 잘 보고 갑니다! 회식 후에 꼭 챙겨 봐야겠어요. 새해 복 많이 받으시고 앞으로도 좋은 콘텐츠 기대할게요!' cd='유익한 영상 잘 보고 갑니다! 회식 후에 꼭 챙겨 봐야겠어요. 새해 복 많이 받으시고 앞으로도 좋은 콘텐츠 기대할게요!'
+  016 b=[821,1172][911,1262] clk=1 cls=ViewGroup rid= t='' cd='GIF 추가'
+  018 b=[959,1174][1050,1265] clk=1 cls=ViewGroup rid= t='' cd='댓글 올리기'
+  020 b=[0,1280][154,1400] clk=1 cls=ViewGroup rid= t='' cd='❤'
+  021 b=[154,1280][309,1400] clk=1 cls=ViewGroup rid= t='' cd='😂'
+  022 b=[309,1280][463,1400] clk=1 cls=ViewGroup rid= t='' cd='🎉'
+  023 b=[463,1280][617,1400] clk=1 cls=ViewGroup rid= t='' cd='😢'
+  024 b=[617,1280][771,1400] clk=1 cls=ViewGroup rid= t='' cd='😮'
+  025 b=[771,1280][926,1400] clk=1 cls=ViewGroup rid= t='' cd='😅'
+  026 b=[926,1280][1080,1400] clk=1 cls=ViewGroup rid= t='' cd='😊'
+  027 b=[0,2280][1080,2400] clk=0 cls=View rid=android:id/navigationBarBackground t='' cd=''
