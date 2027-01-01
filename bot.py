@@ -431,9 +431,16 @@ def run_insta_event(url, actions, comment_text=""):
     if not nodes:
         if "ClipsUrlHandler" in foc or "UrlHandler" in foc:
             log(f"insta_handler_wait focus={foc[:60]}")
-            time.sleep(4.0)
-            nodes = dump_nodes(retries=4, delay=2.0)
+            time.sleep(3.0)
+            nodes = dump_nodes(retries=3, delay=1.8)
             foc = get_focus()
+        if not nodes and is_reel:
+            p_url = re.sub(r"/reels?/", "/p/", url)
+            if p_url != url:
+                log(f"insta_reel_handler_stuck -> reopen as /p/: {p_url}")
+                open_url(p_url, "com.instagram.android", wait=7)
+                nodes = dump_nodes(retries=4, delay=2.0)
+                foc = get_focus()
         if not nodes:
             return {"dump": ("miss", f"0_nodes focus={foc}")}
     nodes, foc = _escape_inapp_browser_to_insta(nodes)
@@ -472,6 +479,15 @@ def run_threads_event(url, actions, comment_text=""):
     if "com.instagram.barcelona" not in foc:
         return {"dump": ("miss", f"wrong_focus focus={foc[:60]}")}
     nodes = dump_nodes(retries=4, delay=2.0)
+    mh = re.search(r"/@([^/?#]+)", url)
+    if nodes and mh:
+        exp_h = mh.group(1).lower()
+        blob = " ".join(((n.get("text") or "") + " " + (n.get("content-desc") or "")).lower() for n in nodes)
+        if exp_h not in blob and "메시지 보내기" in blob:
+            log(f"threads_wrong_post_retry expect={exp_h}")
+            shell(f"am start -S -W -a android.intent.action.VIEW -p com.instagram.barcelona -d '{url}'")
+            time.sleep(7)
+            nodes = dump_nodes(retries=4, delay=2.0)
     if not nodes:
         return {"dump": ("miss", f"0_nodes focus={get_focus()}")}
 
