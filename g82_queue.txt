@@ -1,16 +1,15 @@
 # G82 Termux 앱전용 이벤트 큐 (개인정보 없음, 공개 이벤트 링크만)
 # 형식: insta|URL|마감|제목|actions|comment_text  또는  naver|URL|마감|제목||
-# 최종 갱신: 2027-01-01 14:00 (09:25 성공 3건 제거, 실패 2건 최상단 재시도, 신규 인스타 10건 추가)
+# 최종 갱신: 2027-01-01 18:00 (14:25 성공 6건 제거, 실패 4건 최상단 재시도, 신규 인스타 5건 추가)
 insta|https://www.instagram.com/reel/DhkK1wYiMIS/|01/01|한국수자원공사 - 2027 새해 소원 댓글 이벤트 (방울이 캘린더 10명)|follow,comment|2027년 새해에는 가족 모두 건강하고 웃을 일 가득한 한 해가 되길 소망합니다!
 threads|https://www.threads.com/@kkaeal.news/post/DhbiXbUE0MN|1/15|깨알뉴스 - 메가MGC커피 아메리카노 5명 추첨 이벤트 2탄|follow,like,comment|참여완료! 깨알뉴스 응원합니다.
-insta|https://www.instagram.com/p/DhMqcmEkUqr/|01/04|CU편의점택배 - 퀵서비스 댓글 이벤트 (CU 5천원권 50명)|follow,comment|급하게 챙겨야 할 서류나 깜빡한 집 열쇠를 퀵서비스로 보내면 정말 편할 것 같아요!
 insta|https://www.instagram.com/reel/DhUg1lwCngt/|01/03|KT - 모두의 AI 이음큐브 퀴즈 이벤트 (상품권 30명)|follow,like,comment|정답은 이음큐브입니다! 모두의 AI 기대할게요.
-insta|https://www.instagram.com/reel/DhfBvCxBH4W/|01/03|쟈뎅 - 레브 캡슐커피 댓글 이벤트 (캡슐 20명)|follow,comment|상큼한 청사과 산미가 매력적인 모닝 선샤인 마셔보고 싶어요!
 insta|https://www.instagram.com/reel/DhhYhsuoNqP/|01/04|BMW 코리아 미래재단 - 교통안전 댓글 이벤트 (투썸 20명)|follow,like,comment|안전한 보행자 횡단과 스쿨존 서행 교통안전 주제가 가장 기억에 남아요! 올해도 안전운전 하겠습니다.
-insta|https://www.instagram.com/p/DhPBtOUlqS-/|01/04|맘스커리어 - 새해 소망 댓글 이벤트 (메가커피 15명)|follow,like,comment|2026년 한 해도 고생 많았어! 2027년에는 가족 모두 건강하고 원하는 일 다 이루길 바랍니다.
-insta|https://www.instagram.com/p/DhngF4QTdMe/|01/08|우리금융그룹 - TV CF 새해편 응원 댓글 (아이유 포토카드 50명)|follow,comment|2027년에도 할 수 있어! 우리금융그룹과 함께 힘차게 새해 시작해 보겠습니다. 응원합니다!
-insta|https://www.instagram.com/p/Dhnf86jOQVy/|01/08|매일유업 - 2027 새해 소원 댓글 이벤트 (랜덤 1박스 14명)|follow,comment|2027년에는 꾸준히 운동하고 매일유업으로 건강 챙기는 한 해가 되길 소망합니다!
-insta|https://www.instagram.com/p/Dhnf9LMqNME/|01/08|GS25 - 정미년 무무씨 새해 인사 댓글 (GS25 3천원권 10명)|follow,comment|무무씨와 GS25 새해 복 많이 받으세요! 2027년도 건강하고 행복한 일만 가득하길 바랍니다.
+insta|https://www.instagram.com/p/Dhm9mNbBgsG/|01/10|CU - 2026 미미의 PICK TOP3 맞히기 댓글 (CU 5천원권 27명)|follow,comment|1번, 2번, 3번이 제일 기대되고 인기 많을 것 같아요! 새해에도 CU 자주 갈게요.
+insta|https://www.instagram.com/p/Dhmv3X2kYY7/|01/06|IBK기업은행 - 글로벌 어워드 11관왕 나에게 주는 상 댓글 (메가커피 5명)|follow,comment|2026년 한 해 동안 지치지 않고 꾸준히 버텨낸 나에게 성실상을 주고 싶어요!
+insta|https://www.instagram.com/p/Dhm6QZevJzE/|01/06|하나금융그룹 - 2026 HANA MOMENTS 댓글 (스초생+아메리카노 5명)|follow,comment|2026년 가족들과 함께한 소중한 순간들이 가장 기억에 남아요! 새해에도 하나금융그룹 응원합니다.
+insta|https://www.instagram.com/p/Dhmv4uvMiuZ/|01/07|CU - 2027 새해 소망 댓글 이벤트 비타500에너지 (CU 5천원권 10명)|follow,comment|2027년에는 가족 모두 건강하고 꾸준히 운동하는 한 해를 꼭 만들어 보고 싶어요!
+insta|https://www.instagram.com/p/Dhm2u7Bklbg/|01/06|올리브영 - 2027년 1월 이모지 댓글 이벤트 (기프트카드 1만원권 20명)|follow,like,comment|🍀✨🎉
 insta|https://www.instagram.com/p/DhnI5IhpH1h/|01/06|고메스퀘어 - 2027 NEW 마케팅 기대 댓글 (외식이용권 10명)|follow,comment|2027년 고메스퀘어의 새로운 메뉴와 다양한 이벤트가 정말 기대됩니다! 응원할게요.
 insta|https://www.instagram.com/p/DhnBCBExLqo/|01/07|현대농산 - 2027 새해 소원 댓글 이벤트 (신세계 5천원권 10명)|comment|2027년 새해에는 가족 모두 건강하고 맛있고 건강한 식탁 가득한 한 해가 되길 소망합니다!
 insta|https://www.instagram.com/p/DheYhtwMdLN/|01/04|우지커피 - 700호점 달성 기념 축하 댓글 이벤트 (5천원권 10명)|follow,like,comment|우지커피 700호점 달성 진심으로 축하드립니다! 1000호점까지 쭉 응원할게요.
