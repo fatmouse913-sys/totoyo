@@ -278,6 +278,24 @@ def do_comment(nodes, comment_text):
     cnodes = []
     for attempt in range(3):
         cnodes = dump_nodes()
+        if any("igds_promo_dialog_headline" in (nd.get("resource-id") or "") or "리포스트했습니다" in (nd.get("text") or "") for nd in cnodes):
+            dbtn, dbc = find_by_rid(cnodes, ["com.instagram.android:id/igds_headline_primary_action_button", "igds_headline_primary_action_button"])
+            if not dbtn:
+                dbtn, dbc = find_exact_label(cnodes, ["닫기", "확인", "나중에", "Close", "OK"])
+            if dbtn and dbc:
+                log(f"insta_dismiss_promo_dialog at {dbc}")
+                tap(dbc[0], dbc[1], 1.5)
+                nodes2 = dump_nodes(retries=2, delay=1.2)
+                cn2, cc2 = find_by_rid(nodes2, [
+                    "com.instagram.android:id/row_feed_button_comment",
+                    "clips_comment_button",
+                    "comment_button",
+                ])
+                if not cn2:
+                    cn2, cc2 = find_exact_label(nodes2, ["댓글 달기", "댓글", "comment"])
+                if cn2 and cc2:
+                    tap(cc2[0], cc2[1], 2.5)
+                continue
         box, bc, how = _find_comment_box(cnodes)
         if box and bc:
             break
@@ -584,7 +602,18 @@ def run_threads_event(url, actions, comment_text=""):
                     res["comment"] = ("miss", f"reply_input_not_found(cn={len(cnodes)})")
                 else:
                     tap(bc[0], bc[1], 1.0)
-                    if not ime_input_text(comment_text):
+                    # Guard again right before typing: never type reply text into a DM message-request box
+                    pre_nodes = dump_nodes(retries=1, delay=0.5)
+                    if any(
+                        "messaging_send_button" in (n.get("resource-id") or "")
+                        or "Threads 채팅에 보내기" in (n.get("content-desc") or "")
+                        or "메시지 요청을 보낼 대상" in (n.get("text") or "")
+                        for n in pre_nodes
+                    ):
+                        log("threads_abort_before_input_dm_box")
+                        key(4, 1.0)
+                        res["comment"] = ("miss", "dm_box_guard")
+                    elif not ime_input_text(comment_text):
                         key(4, 1.0); key(4, 1.0)
                         res["comment"] = ("miss", "adb_ime_input_failed")
                     else:
