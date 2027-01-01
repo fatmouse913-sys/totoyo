@@ -893,6 +893,27 @@ def run_naver_event(url, actions, comment_text=""):
                         log(f"naver_follow_confirm tap({ok_c[0]},{ok_c[1]})")
                         res["follow"] = ("ok", f"tap_confirm({fc[0]},{fc[1]}->{ok_c[0]},{ok_c[1]})")
                         nodes = dump_nodes(retries=3, delay=1.5)
+                        # Close Naver's "이웃추가 완료" confirmation page to return to the blog post
+                        if any(
+                            "이웃추가 완료" in (nd.get("text") or "")
+                            or "이웃으로 추가하였습니다" in (nd.get("text") or "")
+                            or "이웃으로 추가하였습니다" in (nd.get("desc") or "")
+                            for nd in nodes
+                        ):
+                            close_c = None
+                            for nd in nodes:
+                                if nd.get("clickable") and (nd.get("desc") or "") == "닫기":
+                                    bc = center(nd.get("bounds"))
+                                    if bc and bc[0] <= 220 and bc[1] <= 300:
+                                        close_c = bc
+                                        break
+                            if close_c:
+                                log(f"naver_buddy_done_close tap({close_c[0]},{close_c[1]})")
+                                tap(close_c[0], close_c[1], 1.8)
+                            else:
+                                log("naver_buddy_done_close key_back")
+                                key(4, 1.8)
+                            nodes = dump_nodes(retries=3, delay=1.5)
                     else:
                         key(4, 1.5)
                         res["follow"] = ("miss", "buddy_confirm_not_found")
