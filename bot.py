@@ -997,16 +997,21 @@ def run_naver_event(url, actions, comment_text=""):
                             for nd in nodes
                         )
                         if home_hit or (lx < 185 and ly >= 2130):
-                            # Scroll down once to collapse the bottom toolbar and retry finding 공감/sympathy
+                            # Scroll up to 2 times to lift inline 공감 button above bottom toolbar (y<2100)
                             log(f"naver_like_overlap_scroll_retry ({lx},{ly})")
-                            shell("input swipe 540 1850 540 1000 350")
-                            time.sleep(1.2)
-                            nodes = dump_nodes(retries=2, delay=1.0)
-                            ln2, lc2 = find_partial_label(nodes, ["공감", "sympathy"], exclude_terms=["취소"], clickable_only=True)
-                            if ln2 and lc2:
-                                tap(lc2[0], lc2[1], 1.2)
-                                res["like"] = ("ok", f"tap_after_overlap_scroll({lc2[0]},{lc2[1]})")
-                            else:
+                            liked_retry = False
+                            for sw_idx, (y1, y2) in enumerate([(1850, 900), (1900, 500)]):
+                                shell(f"input swipe 540 {y1} 540 {y2} 320")
+                                time.sleep(1.2)
+                                nodes = dump_nodes(retries=2, delay=1.0)
+                                ln2, lc2 = find_partial_label(nodes, ["공감", "sympathy"], exclude_terms=["취소"], clickable_only=True)
+                                if not (ln2 and lc2):
+                                    ln2, lc2 = find_partial_label(nodes, ["공감", "sympathy"], exclude_terms=["취소"], clickable_only=False)
+                                if ln2 and lc2 and lc2[1] < 2100:
+                                    tap(lc2[0], lc2[1], 1.2)
+                                    res["like"] = ("ok", f"tap_after_overlap_scroll{sw_idx+1}({lc2[0]},{lc2[1]})")
+                                    liked_retry = True
+                                    break
                                 cn2, cc2 = _find_visible_cmt_btn(nodes)
                                 m2 = re.match(r"\[(\d+),(\d+)\]\[(\d+),(\d+)\]", (cn2.get("bounds") or "")) if cn2 else None
                                 if cn2 and cc2 and m2:
@@ -1014,11 +1019,11 @@ def run_naver_event(url, actions, comment_text=""):
                                     ly2 = cc2[1]
                                     if not (lx2 < 185 and ly2 >= 2130):
                                         tap(lx2, ly2, 1.2)
-                                        res["like"] = ("ok", f"bar_left_after_scroll({lx2},{ly2})")
-                                    else:
-                                        res["like"] = ("miss", f"like_btn_overlaps_home({lx2},{ly2})")
-                                else:
-                                    res["like"] = ("miss", f"like_btn_overlaps_home({lx},{ly})")
+                                        res["like"] = ("ok", f"bar_left_after_scroll{sw_idx+1}({lx2},{ly2})")
+                                        liked_retry = True
+                                        break
+                            if not liked_retry:
+                                res["like"] = ("miss", f"like_btn_overlaps_home({lx},{ly})")
                         else:
                             tap(lx, ly, 1.2)
                             res["like"] = ("ok", f"bar_left_of_cmt({lx},{ly})")
