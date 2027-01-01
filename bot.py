@@ -864,6 +864,15 @@ def run_naver_event(url, actions, comment_text=""):
     if not open_url(url, "com.nhn.android.search", wait=8):
         return {a: ("miss", "open_failed") for a in actions}
     nodes = dump_nodes(retries=3, delay=1.8)
+    # Guard against another app (e.g. YouTube) staying in the foreground
+    def _is_naver_fg(nds):
+        return any("com.nhn.android.search" in (nd.get("rid") or "") for nd in nds)
+    if not _is_naver_fg(nodes):
+        log("naver_fg_guard: reopening url in com.nhn.android.search")
+        open_url(url, "com.nhn.android.search", wait=10)
+        nodes = dump_nodes(retries=3, delay=1.8)
+        if not _is_naver_fg(nodes):
+            return {a: ("miss", "naver_not_foreground") for a in actions}
     if len(nodes) < 80:
         time.sleep(3.5)
         shell("input swipe 540 1600 540 1100 300")
