@@ -1,5 +1,5 @@
 # G82 네이버 블로그 이벤트 큐 (회차당 최대 10건 · 실행 11:00 / 16:00 / 19:00)
 # 형식: naver|URL|마감|제목|actions|comment_text
-# 최종 갱신: 2026-12-31 10:58 (12/30 마감 2건 제거, 유효 2건 재시도 유지)
-naver|https://m.blog.naver.com/cuckoo_official/224525405018|12/31|쿠쿠 12월 월간 쿠레이션 댓글 이벤트|follow,like,comment|따뜻한 연말 홈파티 메뉴로 스테이크랑 파스타 함께 나누고 싶어요!
+# 최종 갱신: 2027-01-01 10:52 (12/31 마감 쿠쿠 제거, 신규 파파존스 추가, 이수그룹 후순위 재시도)
+naver|https://m.blog.naver.com/papa_mania/224537807197|01/31|파파존스 1월 블로그 이웃추가 이벤트|follow,like,comment|파파존스 1월 이웃추가 완료했습니다! 새해에도 맛있는 피자 소식과 이벤트 기대할게요!
 naver|https://m.blog.naver.com/isugroup/224123342153|01/01|이수그룹 블로그 출석 댓글 이벤트|follow,like,comment|좋은 소식 잘 보고 갑니다! 새해에도 응원할게요.
