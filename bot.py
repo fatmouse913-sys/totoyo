@@ -973,7 +973,15 @@ def run_naver_event(url, actions, comment_text=""):
             if fn and fc:
                 tap(fc[0], fc[1], 2.0)
                 fnodes = dump_nodes(retries=3, delay=1.2)
-                if any(nd.get("rid") == "buddyAddForm" or "이웃으로 추가합니다" in (nd.get("text") or "") or (nd.get("text") or "") == "이웃추가" for nd in fnodes):
+                has_buddy_form = any(
+                    nd.get("rid") == "buddyAddForm"
+                    or "이웃으로 추가합니다" in (nd.get("text") or "")
+                    or "이웃으로 추가합니다" in (nd.get("desc") or "")
+                    or "이웃을 선택해 주세요" in (nd.get("text") or "")
+                    or "서로이웃 신청" in (nd.get("text") or "")
+                    for nd in fnodes
+                )
+                if has_buddy_form:
                     ok_btn, ok_c = find_exact_label(fnodes, ["확인"])
                     if ok_btn and ok_c:
                         tap(ok_c[0], ok_c[1], 2.0)
@@ -1002,9 +1010,14 @@ def run_naver_event(url, actions, comment_text=""):
                                 key(4, 1.8)
                             nodes = dump_nodes(retries=3, delay=1.5)
                     else:
+                        log("naver_buddy_confirm_not_found -> back with fg guard")
                         key(4, 1.5)
                         res["follow"] = ("miss", "buddy_confirm_not_found")
                         nodes = dump_nodes(retries=3, delay=1.2)
+                        if not _is_naver_fg(nodes):
+                            log("naver_fg_lost_after_back -> reopen url")
+                            open_url(url, "com.nhn.android.search", wait=8)
+                            nodes = dump_nodes(retries=3, delay=1.8)
                 else:
                     res["follow"] = ("ok", f"tap({fc[0]},{fc[1]})")
                     nodes = fnodes or nodes
@@ -1013,14 +1026,17 @@ def run_naver_event(url, actions, comment_text=""):
                 res["follow"] = ("miss", f"follow_not_found(n={len(nodes)})")
 
     def _find_visible_cmt_btn(nds):
-        best = (None, None)
+        candidates = []
         for nd in nds:
             if not nd.get("clickable"):
+                continue
+            rid = (nd.get("rid") or "").strip()
+            if rid.startswith("SE-"):
                 continue
             txt = f"{nd.get('text') or ''} {nd.get('desc') or ''}".strip()
             if "댓글" not in txt:
                 continue
-            if any(ex in txt for ex in ["댓글이벤트", "#댓글", "남겨주세요", "공감"]):
+            if any(ex in txt for ex in ["댓글이벤트", "댓글 이벤트", "#댓글", "남겨주세요", "공감", "대댓글", "댓글로", "댓글을", "건강상담"]):
                 continue
             m = re.match(r"\[(\d+),(\d+)\]\[(\d+),(\d+)\]", nd.get("bounds") or "")
             if not m:
@@ -1028,12 +1044,32 @@ def run_naver_event(url, actions, comment_text=""):
             x1, y1, x2, y2 = map(int, m.groups())
             if y2 - y1 < 30 or y1 >= 2250:
                 continue
+            # Prefer exact/counter comment buttons and bottom bar position
+            is_clean_cmt = bool(re.match(r"^댓글(\s*쓰기)?(\s*\d+[\d,]*)?$", txt))
+            score = 0
+            if is_clean_cmt:
+                score += 100
+            if "com.nhn.android.search" in rid or "comment" in rid.lower() or "cmt" in rid.lower():
+                score += 50
             if y1 >= 1900:
-                return nd, ((x1 + x2) // 2, (y1 + y2) // 2)
-            if best[0] is None:
-                best = (nd, ((x1 + x2) // 2, (y1 + y2) // 2))
-        return best
+                score += 30
+            if len(txt) <= 10:
+                score += 15
+            candidates.append((score, y1, nd, ((x1 + x2) // 2, (y1 + y2) // 2)))
+        if not candidates:
+            return None, None
+        candidates.sort(key=lambda x: (x[0], x[1]), reverse=True)
+        return candidates[0][2], candidates[0][3]
 
+    def _ensure_naver_fg(cur_nodes, stage=""):
+        if _is_naver_fg(cur_nodes):
+            return cur_nodes
+        log(f"naver_fg_lost_at_{stage} -> reopen url")
+        shell("am force-stop com.google.android.youtube")
+        open_url(url, "com.nhn.android.search", wait=8)
+        return dump_nodes(retries=3, delay=1.8)
+
+    nodes = _ensure_naver_fg(nodes, "before_like")
     if "like" in actions:
         ln, lc = find_partial_label(nodes, ["공감", "sympathy"], exclude_terms=["취소"], clickable_only=True)
         if ln and lc:
@@ -1108,9 +1144,11 @@ def run_naver_event(url, actions, comment_text=""):
         if not comment_text:
             res["comment"] = ("skip", "empty_text")
         else:
+            # Re-dump after like tap so coordinates reflect current toolbar state and verify Naver is in foreground
+            nodes = _ensure_naver_fg(dump_nodes(retries=2, delay=1.0), "before_comment")
             cn, cc = _find_visible_cmt_btn(nodes)
             if not cn or not cc:
-                cn, cc = find_partial_label(nodes, ["댓글"], exclude_terms=["댓글이벤트", "#댓글", "남겨주세요"], clickable_only=True)
+                cn, cc = find_partial_label(nodes, ["댓글"], exclude_terms=["댓글이벤트", "댓글 이벤트", "#댓글", "남겨주세요", "대댓글", "댓글로", "댓글을"], clickable_only=True)
             if not cn or not cc:
                 log(f"naver_cmt_btn_miss n={len(nodes)} hints={summarize_hints(nodes, ['댓글', 'comment'])}")
                 res["comment"] = ("miss", f"cmt_btn_not_found(n={len(nodes)})")
