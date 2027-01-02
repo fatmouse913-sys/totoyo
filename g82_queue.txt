@@ -1,12 +1,12 @@
 # G82 Termux 앱전용 이벤트 큐 (개인정보 없음, 공개 이벤트 링크만)
 # 형식: insta|URL|마감|제목|actions|comment_text  또는  naver|URL|마감|제목||
-# 최종 갱신: 2027-01-02 09:00 (18:25 성공 7건·1/1 마감 2건 제거, 실패 2건 최상단 재시도, 신규 인스타 3건 추가)
+# 최종 갱신: 2027-01-02 14:00 (09:25 성공 4건 제거, 실패 2건 최상단 유지, 신규 인스타 4건 추가)
 threads|https://www.threads.com/@kkaeal.news/post/DhbiXbUE0MN|1/15|깨알뉴스 - 메가MGC커피 아메리카노 5명 추첨 이벤트 2탄|follow,like,comment|참여완료! 깨알뉴스 응원합니다.
 insta|https://www.instagram.com/reel/DhUg1lwCngt/|01/03|KT - 모두의 AI 이음큐브 퀴즈 이벤트 (상품권 30명)|follow,like,comment|정답은 이음큐브입니다! 모두의 AI 기대할게요.
-insta|https://www.instagram.com/p/DhmxdxSmUYZ/|01/05|캠코 키우미 - 2027 새해 댓글 이벤트 (이디야커피 5명)|follow,like,comment|새해 복을 한 보따리 안겨주는 보따 캐릭터에게 가장 안기고 싶어요! 2027년 새해에도 좋은 기운 가득하길 바랍니다.
-insta|https://www.instagram.com/p/DhjiKgHD6U8/|01/12|레이저코리아 - 레클루사 미니 65% 키보드 댓글 이벤트 (1명)|follow,comment|65% 미니 배열에 마그네틱 스위치 반응 속도가 가장 기대됩니다! 책상 공간도 깔끔해질 것 같아요.
-insta|https://www.instagram.com/p/DhkPO8AiQpR/|01/29|화풀이방 - 새해 팔로우 댓글 이벤트 (스타벅스 5명)|follow,like,comment|팔로우와 좋아요 완료! 2027년 새해에도 스트레스 싹 풀리는 한 해 되세요. 응원합니다!
-insta|https://www.instagram.com/p/DhnBCBExLqo/|01/07|현대농산 - 2027 새해 소원 댓글 이벤트 (신세계 5천원권 10명)|comment|2027년 새해에는 가족 모두 건강하고 맛있고 건강한 식탁 가득한 한 해가 되길 소망합니다!
+insta|https://www.instagram.com/p/Dg7G9DWo57b/|01/04|우리금융다문화장학재단 - 새 이름 축하·응원 이벤트 (스타벅스 100명)|follow,comment|우리금융다문화장학재단의 새로운 이름을 진심으로 축하드립니다! 앞으로의 따뜻한 행보도 쭉 응원할게요.
+insta|https://www.instagram.com/p/DgecwppEXlN/|01/04|필리핀관광부 - 2027년 여행 엽서 댓글 이벤트 (상품권·빙수·커피 25명)|follow,like,comment|2027년에는 에메랄드빛 바다가 아름다운 보라카이로 떠나 여유롭게 쉬다 오고 싶어요! 필리핀 여행 꼭 이루어지길 바랍니다.
+insta|https://www.instagram.com/p/DhgwIVAEtkH/|01/04|두산건설 We've - 이율린 프로 생일 축하 이벤트 (투썸 20명)|follow,like,comment|이율린 프로님 생일 진심으로 축하드려요! 2027년 새 시즌에도 멋진 활약 응원하겠습니다.
+insta|https://www.instagram.com/p/Dhpbh88BIyf/|01/07|IBK기업은행 - 〈지원 오늘 뭐함?〉 EP.7 발리편 기대평 댓글 이벤트 (투썸 5명)|follow,comment|발리에서의 〈지원 오늘 뭐함?〉 EP.7 정말 기대돼요! 아름다운 풍경과 재미있는 에피소드 빨리 보고 싶습니다.
 insta|https://www.instagram.com/p/DheYhtwMdLN/|01/04|우지커피 - 700호점 달성 기념 축하 댓글 이벤트 (5천원권 10명)|follow,like,comment|우지커피 700호점 달성 진심으로 축하드립니다! 1000호점까지 쭉 응원할게요.
 insta|https://www.instagram.com/p/Dg9ZxzqNwX7/|01/03|THE GAMRO - 팔로우 새해 소원 댓글 이벤트 (스타벅스 10명)|follow,comment|2027년 새해에는 가족 모두 건강하고 웃을 일 가득한 한 해가 되길 소망합니다!
 insta|https://www.instagram.com/p/DheYSZuCRDv/|1/3|웅진식품 - 2026 초록매실 덕후 정산서 댓글 이벤트|follow,comment|2026 초록매실 덕후 정산서 6개 중 5개 해당돼요! 1.5L 병째 마시기는 아직 도전 중이지만 초록매실 찐 덕후 인정입니다 💚
