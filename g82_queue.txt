@@ -1,16 +1,11 @@
 # G82 Termux 앱전용 이벤트 큐 (개인정보 없음, 공개 이벤트 링크만)
 # 형식: insta|URL|마감|제목|actions|comment_text  또는  naver|URL|마감|제목||
-# 최종 갱신: 2027-01-01 18:00 (14:25 성공 6건 제거, 실패 4건 최상단 재시도, 신규 인스타 5건 추가)
-insta|https://www.instagram.com/reel/DhkK1wYiMIS/|01/01|한국수자원공사 - 2027 새해 소원 댓글 이벤트 (방울이 캘린더 10명)|follow,comment|2027년 새해에는 가족 모두 건강하고 웃을 일 가득한 한 해가 되길 소망합니다!
+# 최종 갱신: 2027-01-02 09:00 (18:25 성공 7건·1/1 마감 2건 제거, 실패 2건 최상단 재시도, 신규 인스타 3건 추가)
 threads|https://www.threads.com/@kkaeal.news/post/DhbiXbUE0MN|1/15|깨알뉴스 - 메가MGC커피 아메리카노 5명 추첨 이벤트 2탄|follow,like,comment|참여완료! 깨알뉴스 응원합니다.
 insta|https://www.instagram.com/reel/DhUg1lwCngt/|01/03|KT - 모두의 AI 이음큐브 퀴즈 이벤트 (상품권 30명)|follow,like,comment|정답은 이음큐브입니다! 모두의 AI 기대할게요.
-insta|https://www.instagram.com/reel/DhhYhsuoNqP/|01/04|BMW 코리아 미래재단 - 교통안전 댓글 이벤트 (투썸 20명)|follow,like,comment|안전한 보행자 횡단과 스쿨존 서행 교통안전 주제가 가장 기억에 남아요! 올해도 안전운전 하겠습니다.
-insta|https://www.instagram.com/p/Dhm9mNbBgsG/|01/10|CU - 2026 미미의 PICK TOP3 맞히기 댓글 (CU 5천원권 27명)|follow,comment|1번, 2번, 3번이 제일 기대되고 인기 많을 것 같아요! 새해에도 CU 자주 갈게요.
-insta|https://www.instagram.com/p/Dhmv3X2kYY7/|01/06|IBK기업은행 - 글로벌 어워드 11관왕 나에게 주는 상 댓글 (메가커피 5명)|follow,comment|2026년 한 해 동안 지치지 않고 꾸준히 버텨낸 나에게 성실상을 주고 싶어요!
-insta|https://www.instagram.com/p/Dhm6QZevJzE/|01/06|하나금융그룹 - 2026 HANA MOMENTS 댓글 (스초생+아메리카노 5명)|follow,comment|2026년 가족들과 함께한 소중한 순간들이 가장 기억에 남아요! 새해에도 하나금융그룹 응원합니다.
-insta|https://www.instagram.com/p/Dhmv4uvMiuZ/|01/07|CU - 2027 새해 소망 댓글 이벤트 비타500에너지 (CU 5천원권 10명)|follow,comment|2027년에는 가족 모두 건강하고 꾸준히 운동하는 한 해를 꼭 만들어 보고 싶어요!
-insta|https://www.instagram.com/p/Dhm2u7Bklbg/|01/06|올리브영 - 2027년 1월 이모지 댓글 이벤트 (기프트카드 1만원권 20명)|follow,like,comment|🍀✨🎉
-insta|https://www.instagram.com/p/DhnI5IhpH1h/|01/06|고메스퀘어 - 2027 NEW 마케팅 기대 댓글 (외식이용권 10명)|follow,comment|2027년 고메스퀘어의 새로운 메뉴와 다양한 이벤트가 정말 기대됩니다! 응원할게요.
+insta|https://www.instagram.com/p/DhmxdxSmUYZ/|01/05|캠코 키우미 - 2027 새해 댓글 이벤트 (이디야커피 5명)|follow,like,comment|새해 복을 한 보따리 안겨주는 보따 캐릭터에게 가장 안기고 싶어요! 2027년 새해에도 좋은 기운 가득하길 바랍니다.
+insta|https://www.instagram.com/p/DhjiKgHD6U8/|01/12|레이저코리아 - 레클루사 미니 65% 키보드 댓글 이벤트 (1명)|follow,comment|65% 미니 배열에 마그네틱 스위치 반응 속도가 가장 기대됩니다! 책상 공간도 깔끔해질 것 같아요.
+insta|https://www.instagram.com/p/DhkPO8AiQpR/|01/29|화풀이방 - 새해 팔로우 댓글 이벤트 (스타벅스 5명)|follow,like,comment|팔로우와 좋아요 완료! 2027년 새해에도 스트레스 싹 풀리는 한 해 되세요. 응원합니다!
 insta|https://www.instagram.com/p/DhnBCBExLqo/|01/07|현대농산 - 2027 새해 소원 댓글 이벤트 (신세계 5천원권 10명)|comment|2027년 새해에는 가족 모두 건강하고 맛있고 건강한 식탁 가득한 한 해가 되길 소망합니다!
 insta|https://www.instagram.com/p/DheYhtwMdLN/|01/04|우지커피 - 700호점 달성 기념 축하 댓글 이벤트 (5천원권 10명)|follow,like,comment|우지커피 700호점 달성 진심으로 축하드립니다! 1000호점까지 쭉 응원할게요.
 insta|https://www.instagram.com/p/Dg9ZxzqNwX7/|01/03|THE GAMRO - 팔로우 새해 소원 댓글 이벤트 (스타벅스 10명)|follow,comment|2027년 새해에는 가족 모두 건강하고 웃을 일 가득한 한 해가 되길 소망합니다!
@@ -19,7 +14,6 @@ insta|https://www.instagram.com/p/DheYS5qtbUE/|1/3|백산수 - 너구링엔 백�
 insta|https://www.instagram.com/p/DhUow0DBWQS/|1/3|지피덤 - 2026 어워즈 최애템 댓글 이벤트|follow,comment|2026년 제 지피덤 최애템은 EGF 스킨 베리어 인텐시브 크림이에요! 건조한 겨울에도 피부 장벽이 촉촉하고 든든하게 유지돼서 가장 좋아합니다.
 insta|https://www.instagram.com/p/DhJ7GtACLT8|1/3|호텔 더 보타닉 - 개관 2주년 팔로우·댓글 이벤트|follow,comment|호텔 더 보타닉 개관 2주년을 진심으로 축하드려요! 앞으로도 특별한 추억을 많이 만들어 주세요.
 insta|https://www.instagram.com/p/DhAH9AFR8om/|1/3|S&B - 해산물 파스타 꿀조합 댓글 이벤트|follow,like,comment|A. 고소하고 매콤한 오카즈라유파요! 해산물 파스타에 매콤한 풍미가 더해져 더 맛있을 것 같아요.
-insta|https://www.instagram.com/p/DhFKxzuifkK/|1/1|한림대학교의료원 - 2027 건강습관 빙고 댓글 이벤트|follow,comment|123, 2027년에는 물 많이 마시고 꾸준히 운동해서 건강해지자!
 insta|https://www.instagram.com/p/DhPmVlzs0xx/|1/5|해태제과 - 고향만두 와샤오롱 댓글 이벤트|comment|퇴근길에 편의점에서 와샤오롱 사 먹으며 스트레스를 풀고 싶어요!
 insta|https://www.instagram.com/p/DhMTqwqEmkM/|1/3|린클 - 환경표지 인증 획득 축하 댓글 이벤트|follow,comment|미생물 음식물처리기 최초 환경표지 인증 획득을 진심으로 축하드립니다! 린클의 친환경 기술이 더 널리 퍼지길 바라요 💚
 insta|https://www.instagram.com/p/DhNGZJyyKEs/|1/3|오방도감 - 새해엔 잘될거양 이벤트|follow,comment|2027년에는 가족 모두 건강하고 하고 싶은 일 다 이루고 싶어요!
