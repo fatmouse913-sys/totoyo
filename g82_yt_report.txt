@@ -1,29 +1,24 @@
-started=2027-01-02 15:00:01
-ended=2027-01-02 15:06:26
-queue_lines=11
-ok=6
-fail=4
+started=2027-01-02 17:00:01
+ended=2027-01-02 17:03:35
+queue_lines=5
+ok=5
+fail=0
 skipped=0
 skip_fail_limit=0
 no_spec=0
 dm_hits=0
-total_done=631
+total_done=636
 error=
-bot_update=updated(sha=ee953406a417 prev_local=324cc61c6161 bytes=59446)
-fail_dumps=3
+bot_update=updated(sha=5247b501731a prev_local=ecd77d41e91b bytes=62241)
+fail_dumps=0
 --- dm_check ---
 (none)
 --- item_results (latest 40) ---
-[PARTIAL/MISS(try=1)] youtube 인천광역시의회 - 제10대 전반기 유튜브 퀴 | https://www.youtube.com/watch?v=L8p1AcM6wzg | req=sub,like,comment | sub=ok(tap(188,940)) like=ok(tap(616,938)) comment=miss(cmt_box_not_found(cn=1))
-[PARTIAL/MISS(try=1)] youtube GQ KOREA × 언더아머 × 보이넥스트도 | https://www.youtube.com/watch?v=wGs5bgQZd8M | req=sub,like,comment | sub=ok(tap(198,940)) like=ok(tap(616,938)) comment=miss(cmt_box_not_found(cn=1))
-[PARTIAL/MISS(try=1)] youtube 강지은 - 단독 제작 블랙 원피스 출시 기념 | https://www.youtube.com/watch?v=dsiKqSUQSDc | req=sub,like,comment | sub=ok(tap(188,940)) like=ok(tap(616,938)) comment=miss(cmt_box_not_found(cn=165))
-[OK] youtube 경기도 광주시청 - 아이 낳고 키우기 좋은  | https://youtu.be/waL0RaBR2Vs | req=sub,like,comment | sub=ok(tap(188,938)) like=ok(tap(616,938)) comment=ok(posted(아이와 함께 키우기 좋은 광주의 따뜻))
-[PARTIAL/MISS(try=1)] youtube 울주군 - 2027 간절곶 일출 보기 & 새 | https://www.youtube.com/watch?v=TPtTwC2wjWI | req=sub,like,comment | sub=ok(tap(188,1852)) like=ok(tap(616,1852)) comment=miss(cmt_box_not_found(cn=138))
-[OK] youtube 우리금융그룹 - 2027 TV CF 새해편  | https://www.youtube.com/watch?v=cZJpgM1RCNw | req=sub,like,comment | sub=ok(tap(188,938)) like=ok(tap(616,938)) comment=ok(posted(할 수 있어! 2027년 새해에도 힘))
-[OK] youtube 우리금융그룹 - 2027 우리는 해! 감상평 | https://www.youtube.com/watch?v=Tq0T7iadFJ8 | req=sub,like,comment | sub=ok(tap(188,938)) like=ok(tap(616,938)) comment=ok(posted(영상 분위기가 밝고 힘이 나서 새해 ))
-[OK] youtube 워크맨 X 워크돌 - 2027 알바 추천 댓 | https://www.youtube.com/watch?v=-KoRyKF0fsQ | req=sub,like,comment | sub=ok(tap(188,938)) like=ok(tap(616,938)) comment=ok(posted(2027년에도 이 조합 케미 기대돼요))
-[OK] youtube NH농협카드 × 숏박스 - zgm 시리즈 댓 | https://www.youtube.com/watch?v=Copn3-nXAzY | req=sub,like,comment | sub=ok(tap(188,940)) like=ok(tap(616,938)) comment=ok(posted(숏박스 영상 너무 재밌게 봤어요! 일))
-[OK] youtube 마작일번가 × 리코리스 리코일 - 콜라보 P | https://www.youtube.com/watch?v=Ve3eFIW_Mps | req=sub,like,comment | sub=ok(tap(188,938)) like=ok(tap(616,938)) comment=ok(posted(콜라보 PV 퀄리티가 정말 멋지네요!))
+[OK] youtube 수협중앙회 - 2027 새해 인사 댓글 이벤 | https://www.youtube.com/watch?v=pD8YA--LjXA | req=sub,like,comment | sub=ok(tap(188,1854)) like=ok(tap(616,1852)) comment=ok(posted(2027년 새해 복 많이 받으세요! ))
+[OK] youtube 인천광역시의회 - 제10대 전반기 유튜브 퀴 | https://www.youtube.com/watch?v=L8p1AcM6wzg | req=sub,like,comment | sub=ok(tap(188,938)) like=ok(tap(616,938)) comment=ok(posted(정답은 7개입니다! 제10대 전반기 ))
+[OK] youtube GQ KOREA × 언더아머 × 보이넥스트도 | https://www.youtube.com/watch?v=wGs5bgQZd8M | req=sub,like,comment | sub=ok(tap(198,940)) like=ok(tap(616,938)) comment=ok(posted(보이넥스트도어 멤버들과 언더아머 조합))
+[OK] youtube 강지은 - 단독 제작 블랙 원피스 출시 기념 | https://www.youtube.com/watch?v=dsiKqSUQSDc | req=sub,like,comment | sub=ok(tap(188,938)) like=ok(tap(616,938)) comment=ok(posted(실루엣이랑 디테일이 깔끔하고 고급스러))
+[OK] youtube 울주군 - 2027 간절곶 일출 보기 & 새 | https://www.youtube.com/watch?v=TPtTwC2wjWI | req=sub,like,comment | sub=ok(tap(188,1852)) like=ok(tap(616,1852)) comment=ok(posted(간절곶 첫 일출 정말 장관이네요! 2))
 --- log_tail (latest 30) ---
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
 [2027-01-02 14:28:41] [OK] insta 우리금융다문화장학재단 - 새 이름 축하·응원 | https://www.instagram.com/p/Dg7G9DWo57b/ | req=follow,comment | follow=ok(post_tap(555,2127)) comment=ok(posted(우리금융다문화장학재단의 새로운 이름을))
