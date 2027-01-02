@@ -453,11 +453,6 @@ def run_insta_event(url, actions, comment_text=""):
     if "follow" in actions:
         res["follow"] = do_follow(nodes)
         nodes = dump_nodes(retries=3, delay=1.5)
-    if nodes and exp_h and not _threads_matches_author(nodes):
-        log(f"threads_drifted_before_like expect={exp_h}")
-        res["like"] = ("miss", f"threads_wrong_post expect={exp_h}")
-        res["comment"] = ("miss", f"threads_wrong_post expect={exp_h}")
-        return res
     if "like" in actions:
         res["like"] = do_like(nodes)
         foc = get_focus()
@@ -548,6 +543,12 @@ def run_threads_event(url, actions, comment_text=""):
                 else:
                     log(f"threads_follow_miss n={len(nodes)} hints={summarize_hints(nodes, ['follow', '팔로우', 'profile', 'avatar'])}")
                     res["follow"] = ("miss", f"follow_not_found(n={len(nodes)})")
+
+    if nodes and exp_h and not _threads_matches_author(nodes):
+        log(f"threads_drifted_before_like expect={exp_h}")
+        res["like"] = ("miss", f"threads_wrong_post expect={exp_h}")
+        res["comment"] = ("miss", f"threads_wrong_post expect={exp_h}")
+        return res
 
     if "like" in actions:
         ln, lc = find_by_rid(nodes, ["feed_post_ufi_like_button", "like_button"])
