@@ -1,5 +1,5 @@
-started=2027-01-02 16:00:01
-ended=2027-01-02 16:01:59
+started=2027-01-02 19:00:01
+ended=2027-01-02 19:02:44
 queue_lines=2
 ok=0
 fail=2
@@ -7,33 +7,16 @@ skipped=0
 skip_fail_limit=0
 no_spec=0
 dm_hits=0
-total_done=631
+total_done=636
 error=
-bot_update=updated(sha=b439e8cb0c06 prev_local=ff3537ab9708 bytes=60321)
+bot_update=updated(sha=3f1a6e693b6a prev_local=9274bf7d5163 bytes=62242)
 fail_dumps=2
 --- dm_check ---
 (none)
 --- item_results (latest 40) ---
-[PARTIAL/MISS(try=1)] naver DB손해보험 2027 나의 새해 약속 블로그 | https://m.blog.naver.com/dbins_promy/224538641939 | req=follow,like,comment | follow=miss(buddy_confirm_not_found) like=miss(like_not_found(n=98)) comment=miss(cmt_box_not_found(cn=99))
-[PARTIAL/MISS(try=1)] naver 정식품 베지밀 × 생기한의원 1월 육아건강상 | https://m.blog.naver.com/vegemilstory/224537768005 | req=follow,like,comment | follow=ok(already_neighbor) like=ok(bar_left_of_cmt(72,1958)) comment=miss(cmt_box_not_found(cn=318))
+[PARTIAL/MISS(try=1)] naver DB손해보험 2027 나의 새해 약속 블로그 | https://m.blog.naver.com/dbins_promy/224538641939 | req=follow,like,comment | follow=ok(tap(875,100)) like=miss(like_btn_overlaps_home(157,2218)) comment=ok(posted(2027년 새해에는 매일 30분씩 꾸))
+[PARTIAL/MISS(try=1)] naver 정식품 베지밀 × 생기한의원 1월 육아건강상 | https://m.blog.naver.com/vegemilstory/224537768005 | req=follow,like,comment | follow=ok(already_neighbor) like=miss(like_btn_overlaps_home(170,2218)) comment=ok(posted(겨울철 실내 난방을 자주 하다 보니 ))
 --- log_tail (latest 30) ---
-[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2027-01-02 14:28:41] [OK] insta 우리금융다문화장학재단 - 새 이름 축하·응원 | https://www.instagram.com/p/Dg7G9DWo57b/ | req=follow,comment | follow=ok(post_tap(555,2127)) comment=ok(posted(우리금융다문화장학재단의 새로운 이름을))
-[bot] awake pwr=
-[bot] open https://www.instagram.com/p/DgecwppEXlN/ (pkg=com.instagram.android)
-[bot] insta_landed_on_profile_before_comment -> reopen post
-[bot] awake pwr=
-[bot] open https://www.instagram.com/p/DgecwppEXlN/ (pkg=com.instagram.android)
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
-[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2027-01-02 14:29:33] [OK] insta 필리핀관광부 - 2027년 여행 엽서 댓글  | https://www.instagram.com/p/DgecwppEXlN/ | req=follow,like,comment | follow=ok(post_tap(555,2082)) like=ok(tap(60,1827)) comment=ok(posted(2027년에는 에메랄드빛 바다가 아름))
-[bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhgwIVAEtkH/ (pkg=com.instagram.android)
-[bot] insta_landed_on_profile_before_comment -> reopen post
-[bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhgwIVAEtkH/ (pkg=com.instagram.android)
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(542, 2225)
-[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
 [2027-01-02 14:30:29] [OK] insta 두산건설 We've - 이율린 프로 생일 축 | https://www.instagram.com/p/DhgwIVAEtkH/ | req=follow,like,comment | follow=ok(post_tap(555,2082)) like=ok(tap(60,1827)) comment=ok(posted(이율린 프로님 생일 진심으로 축하드려))
 [bot] awake pwr=
 [bot] open https://www.instagram.com/p/Dhpbh88BIyf/ (pkg=com.instagram.android)
@@ -47,3 +30,20 @@ fail_dumps=2
 [2027-01-02 14:31:36] end ok=4 fail=2 skip=25 skip_fail_limit=0 no_spec=0 dm_hits=0 total_done=625
 [2027-01-02 14:31:38] [report] uploaded g82_fail_dumps.txt HTTP 200
 [2027-01-02 14:31:39] [report] uploaded g82_report.txt HTTP 200
+[2027-01-02 18:25:01] [self-update] bot.py up to date (sha=5247b501731a)
+[2027-01-02 18:25:01] bot_update=same(sha=5247b501731a)
+[bot] awake pwr=
+[2027-01-02 18:25:03] start queue=31 done=636 fails_tracked=0 limit=10
+[bot] awake pwr=
+[bot] open https://www.threads.com/@kkaeal.news/post/DhbiXbUE0MN (pkg=com.instagram.barcelona)
+[bot] threads_follow_miss n=93 hints=['View:barcelona_tab_profile::']
+[bot] threads_abort_before_input_dm_box
+[2027-01-02 18:25:33] [PARTIAL/MISS(try=1)] threads 깨알뉴스 - 메가MGC커피 아메리카노 5명  | https://www.threads.com/@kkaeal.news/post/DhbiXbUE0MN | req=follow,like,comment | follow=miss(follow_not_found(n=93)) like=ok(tap(175,1569)) comment=miss(dm_box_guard)
+[2027-01-02 18:25:33] [fail_dump] captured threads https://www.threads.com/@kkaeal.news/post/DhbiXbUE0MN (1/3)
+[bot] awake pwr=
+[bot] open https://www.instagram.com/reel/DhUg1lwCngt/ (pkg=com.instagram.android)
+[bot] insta_reel_handler_stuck -> reset & reopen as /p/: https://www.instagram.com/p/DhUg1lwCngt/
+[2027-01-02 18:27:03] fatal error: name 'exp_h' is not defined
+[2027-01-02 18:27:03] end ok=0 fail=1 skip=0 skip_fail_limit=0 no_spec=0 dm_hits=0 total_done=636
+[2027-01-02 18:27:04] [report] uploaded g82_fail_dumps.txt HTTP 200
+[2027-01-02 18:27:06] [report] uploaded g82_report.txt HTTP 200
