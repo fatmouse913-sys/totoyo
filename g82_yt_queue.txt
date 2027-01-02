@@ -1,3 +1,11 @@
 # G82 YouTube 이벤트 큐 (회차당 최대 10건 · 실행 10:00 / 15:00 / 17:00)
 # 형식: youtube|URL|마감|제목|actions|comment_text
-# 최종 갱신: 2027-01-01 16:52 (15:00 숙취의정석 성공 제거 · 대기 없음)
+# 최종 갱신: 2027-01-02 09:52 (신규 8건 추가: 01/01 17:30 수집 4건 + 01/02 08:30 수집 4건)
+youtube|https://youtu.be/waL0RaBR2Vs|2027-01-02|경기도 광주시청 - 아이 낳고 키우기 좋은 광주 감상평 이벤트|sub,like,comment|아이와 함께 키우기 좋은 광주의 따뜻한 정책과 변화가 한눈에 와닿네요! 앞으로도 응원하겠습니다.
+youtube|https://www.youtube.com/watch?v=TPtTwC2wjWI|2027-01-03|울주군 - 2027 간절곶 일출 보기 & 새해 다짐 댓글 이벤트|sub,like,comment|간절곶 첫 일출 정말 장관이네요! 2027년 새해에는 가족 모두 건강하고 계획한 일들 꾸준히 이루는 한 해로 만들겠습니다!
+youtube|https://www.youtube.com/watch?v=cZJpgM1RCNw|2027-01-08|우리금융그룹 - 2027 TV CF 새해편 응원 댓글 이벤트|sub,like,comment|할 수 있어! 2027년 새해에도 힘차게 도전하고 응원합니다. 우리금융그룹도 좋은 한 해 되세요!
+youtube|https://www.youtube.com/watch?v=Tq0T7iadFJ8|2027-01-08|우리금융그룹 - 2027 우리는 해! 감상평 댓글 이벤트|sub,like,comment|영상 분위기가 밝고 힘이 나서 새해 시작부터 기분 좋게 봤어요! 2027년 우리는 해 응원합니다!
+youtube|https://www.youtube.com/watch?v=-KoRyKF0fsQ|2027-01-10|워크맨 X 워크돌 - 2027 알바 추천 댓글 이벤트|sub,like,comment|2027년에도 이 조합 케미 기대돼요! 새해 첫 알바로 겨울 간식이나 베이커리 알바도 꼭 보고 싶습니다!
+youtube|https://www.youtube.com/watch?v=Copn3-nXAzY|2027-01-25|NH농협카드 × 숏박스 - zgm 시리즈 댓글 이벤트|sub,like,comment|숏박스 영상 너무 재밌게 봤어요! 일상에서 두루 쓰기 좋은 zgm.the pay가 저의 원픽 카드예요!
+youtube|https://www.youtube.com/watch?v=Ve3eFIW_Mps|2027-01-31|마작일번가 × 리코리스 리코일 - 콜라보 PV 댓글 이벤트|sub,like,comment|콜라보 PV 퀄리티가 정말 멋지네요! 두 작품의 조합 너무 기대되고 앞으로도 응원합니다!
+youtube|https://www.youtube.com/watch?v=pD8YA--LjXA|2027-01-31|수협중앙회 - 2027 새해 인사 댓글 이벤트|sub,like,comment|2027년 새해 복 많이 받으세요! 올해도 우리 수산물과 함께 건강하고 풍성한 한 해 되시길 응원합니다!
