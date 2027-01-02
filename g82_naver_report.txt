@@ -1,5 +1,5 @@
-started=2027-01-01 19:00:01
-ended=2027-01-01 19:02:12
+started=2027-01-02 11:00:01
+ended=2027-01-02 11:03:10
 queue_lines=3
 ok=0
 fail=3
@@ -7,44 +7,44 @@ skipped=0
 skip_fail_limit=0
 no_spec=0
 dm_hits=0
-total_done=617
+total_done=621
 error=
-bot_update=updated(sha=712682eac5dd prev_local=563540dbdec8 bytes=56160)
+bot_update=updated(sha=c1d0f48f5aea prev_local=2eb2a1c031e9 bytes=57101)
 fail_dumps=3
 --- dm_check ---
 (none)
 --- item_results (latest 40) ---
-[PARTIAL/MISS(try=1)] naver DB손해보험 2027 나의 새해 약속 블로그 | https://m.blog.naver.com/dbins_promy/224538641939 | req=follow,like,comment | follow=miss(naver_not_foreground) like=miss(naver_not_foreground) comment=miss(naver_not_foreground)
-[PARTIAL/MISS(try=1)] naver 파파존스 1월 블로그 이웃추가 이벤트 | https://m.blog.naver.com/papa_mania/224537807197 | req=follow,like,comment | follow=miss(naver_not_foreground) like=miss(naver_not_foreground) comment=miss(naver_not_foreground)
-[PARTIAL/MISS(try=1)] naver 이수그룹 블로그 출석 댓글 이벤트 | https://m.blog.naver.com/isugroup/224123342153 | req=follow,like,comment | follow=miss(naver_not_foreground) like=miss(naver_not_foreground) comment=miss(naver_not_foreground)
+[PARTIAL/MISS(try=1)] naver DB손해보험 2027 나의 새해 약속 블로그 | https://m.blog.naver.com/dbins_promy/224538641939 | req=follow,like,comment | follow=miss(buddy_confirm_not_found) like=ok(bar_left_of_cmt(64,280)) comment=miss(cmt_box_not_found(cn=112))
+[PARTIAL/MISS(try=1)] naver 파파존스 1월 블로그 이웃추가 이벤트 | https://m.blog.naver.com/papa_mania/224537807197 | req=follow,like,comment | follow=ok(already_neighbor) like=miss(like_btn_overlaps_home(157,2218)) comment=ok(posted(파파존스 1월 이웃추가 완료했습니다!))
+[PARTIAL/MISS(try=1)] naver 정식품 베지밀 × 생기한의원 1월 육아건강상 | https://m.blog.naver.com/vegemilstory/224537768005 | req=follow,like,comment | follow=ok(tap_confirm(875,117->995,170)) like=ok(bar_left_of_cmt(72,1971)) comment=miss(cmt_box_not_found(cn=340))
 --- log_tail (latest 30) ---
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(542, 2225)
-[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2027-01-01 18:33:51] [OK] insta IBK기업은행 - 글로벌 어워드 11관왕 나 | https://www.instagram.com/p/Dhmv3X2kYY7/ | req=follow,comment | follow=skip(already_following_profile) comment=ok(posted(2026년 한 해 동안 지치지 않고 ))
+[bot] insta_comment_btn_miss n=0 hints=[]
+[2027-01-02 09:27:51] [PARTIAL/MISS(try=1)] insta KT - 모두의 AI 이음큐브 퀴즈 이벤트  | https://www.instagram.com/reel/DhUg1lwCngt/ | req=follow,like,comment | follow=ok(post_tap(555,1686)) like=ok(tap(60,1035)) comment=miss(comment_btn_not_found(n=0))
+[2027-01-02 09:28:02] [fail_dump] captured insta https://www.instagram.com/reel/DhUg1lwCngt/ (2/3)
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/Dhm6QZevJzE/ (pkg=com.instagram.android)
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(542, 2225)
+[bot] open https://www.instagram.com/p/DhmxdxSmUYZ/ (pkg=com.instagram.android)
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 1345)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2027-01-01 18:34:32] [OK] insta 하나금융그룹 - 2026 HANA MOMEN | https://www.instagram.com/p/Dhm6QZevJzE/ | req=follow,comment | follow=ok(post_tap(555,1686)) comment=ok(posted(2026년 가족들과 함께한 소중한 순))
+[2027-01-02 09:28:50] [OK] insta 캠코 키우미 - 2027 새해 댓글 이벤트  | https://www.instagram.com/p/DhmxdxSmUYZ/ | req=follow,like,comment | follow=ok(post_tap(555,2082)) like=ok(tap(60,1827)) comment=ok(posted(새해 복을 한 보따리 안겨주는 보따 ))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/Dhmv4uvMiuZ/ (pkg=com.instagram.android)
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(530, 1345)
+[bot] open https://www.instagram.com/p/DhjiKgHD6U8/ (pkg=com.instagram.android)
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2027-01-01 18:35:09] [OK] insta CU - 2027 새해 소망 댓글 이벤트 비 | https://www.instagram.com/p/Dhmv4uvMiuZ/ | req=follow,comment | follow=ok(post_tap(555,2057)) comment=ok(posted(2027년에는 가족 모두 건강하고 꾸))
+[2027-01-02 09:29:27] [OK] insta 레이저코리아 - 레클루사 미니 65% 키보드 | https://www.instagram.com/p/DhjiKgHD6U8/ | req=follow,comment | follow=ok(post_tap(555,2102)) comment=ok(posted(65% 미니 배열에 마그네틱 스위치 ))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/Dhm2u7Bklbg/ (pkg=com.instagram.android)
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(542, 2225)
+[bot] open https://www.instagram.com/p/DhkPO8AiQpR/ (pkg=com.instagram.android)
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2027-01-01 18:36:00] [OK] insta 올리브영 - 2027년 1월 이모지 댓글 이 | https://www.instagram.com/p/Dhm2u7Bklbg/ | req=follow,like,comment | follow=ok(profile_tap(257,959)) like=ok(tap(60,1827)) comment=ok(posted(🍀✨🎉))
+[2027-01-02 09:30:12] [OK] insta 화풀이방 - 새해 팔로우 댓글 이벤트 (스타 | https://www.instagram.com/p/DhkPO8AiQpR/ | req=follow,like,comment | follow=ok(post_tap(0,0)) like=ok(tap(60,1827)) comment=ok(posted(팔로우와 좋아요 완료! 2027년 새))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhnI5IhpH1h/ (pkg=com.instagram.android)
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(530, 1345)
+[bot] open https://www.instagram.com/p/DhnBCBExLqo/ (pkg=com.instagram.android)
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2027-01-01 18:36:37] [OK] insta 고메스퀘어 - 2027 NEW 마케팅 기대  | https://www.instagram.com/p/DhnI5IhpH1h/ | req=follow,comment | follow=ok(post_tap(555,2057)) comment=ok(posted(2027년 고메스퀘어의 새로운 메뉴와))
-[2027-01-01 18:36:45] checking dm inbox for win keywords...
+[2027-01-02 09:30:49] [OK] insta 현대농산 - 2027 새해 소원 댓글 이벤트 | https://www.instagram.com/p/DhnBCBExLqo/ | req=comment | comment=ok(posted(2027년 새해에는 가족 모두 건강하))
+[2027-01-02 09:30:58] checking dm inbox for win keywords...
 [bot] awake pwr=
 [bot] open https://www.instagram.com/direct/inbox/ (pkg=com.instagram.android)
-[2027-01-01 18:36:55] dm_hits=0
-[2027-01-01 18:36:55] end ok=7 fail=3 skip=0 skip_fail_limit=0 no_spec=0 dm_hits=0 total_done=617
-[2027-01-01 18:36:57] [report] uploaded g82_fail_dumps.txt HTTP 200
-[2027-01-01 18:36:58] [report] uploaded g82_report.txt HTTP 200
+[2027-01-02 09:31:08] dm_hits=0
+[2027-01-02 09:31:08] end ok=4 fail=2 skip=25 skip_fail_limit=0 no_spec=0 dm_hits=0 total_done=621
+[2027-01-02 09:31:09] [report] uploaded g82_fail_dumps.txt HTTP 200
+[2027-01-02 09:31:11] [report] uploaded g82_report.txt HTTP 200
