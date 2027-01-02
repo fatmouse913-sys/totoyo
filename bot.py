@@ -886,7 +886,8 @@ def run_naver_event(url, actions, comment_text=""):
             return f"wrong_blog({','.join(sorted(splugin_blogs))[:25]}|{wv_title[:25]})"
         return ""
 
-    # Close stale Naver InAppBrowser tabs/pages before opening the target post
+    # Close stale Naver InAppBrowser tabs/pages (and leftover YouTube miniplayer) before opening the target post
+    shell("am force-stop com.google.android.youtube")
     shell("am force-stop com.nhn.android.search")
     time.sleep(1.0)
     if not open_url(url, "com.nhn.android.search", wait=8):
@@ -1098,6 +1099,29 @@ def run_naver_event(url, actions, comment_text=""):
                     cnodes = dump_nodes(retries=3, delay=1.5)
                     for nd in cnodes:
                         if "EditText" in (nd.get("class") or "") and (nd.get("rid") or "") != "groupAddText":
+                            bc = center(nd.get("bounds"))
+                            if bc:
+                                box = nd
+                                break
+                    if not box:
+                        box, bc = find_partial_label(cnodes, ["댓글을 입력", "댓글 작성", "댓글 남기기", "댓글 입력", "댓글을 남", "쓰기", "입력해"])
+                if not box and any((nd.get("rid") or "") == "_post_area" for nd in cnodes):
+                    # First tap likely hit an in-body "댓글" link or missed the bottom bar; retry bottom toolbar button
+                    log(f"naver_cmt_still_on_post cn={len(cnodes)}, retrying bottom toolbar")
+                    retry_cn, retry_cc = _find_visible_cmt_btn(cnodes)
+                    if retry_cn and retry_cc and (retry_cc[0], retry_cc[1]) != (cc[0], cc[1]):
+                        tap(retry_cc[0], retry_cc[1], 2.8)
+                    else:
+                        shell("input swipe 540 1600 540 900 300")
+                        time.sleep(1.2)
+                        snodes = dump_nodes(retries=2, delay=1.0)
+                        retry_cn, retry_cc = _find_visible_cmt_btn(snodes)
+                        if retry_cn and retry_cc:
+                            tap(retry_cc[0], retry_cc[1], 2.8)
+                    cnodes = dump_nodes(retries=3, delay=1.5)
+                    for nd in cnodes:
+                        rid = (nd.get("rid") or "").lower()
+                        if "EditText" in (nd.get("class") or "") and rid != "groupaddtext" and "search" not in rid and "query" not in rid:
                             bc = center(nd.get("bounds"))
                             if bc:
                                 box = nd
