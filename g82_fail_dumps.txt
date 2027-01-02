@@ -1,64 +1,105 @@
-# g82 failure UI dumps 2027-01-02 14:31:36
-queue=g82_queue.txt report=g82_report.txt
-bot_update=updated(sha=4b4a873d23aa prev_local=8566ead96fe0 bytes=58730)
-run_fail=2 dumped=2 (max 3)
+# g82 failure UI dumps 2027-01-02 15:06:26
+queue=g82_yt_queue.txt report=g82_yt_report.txt
+bot_update=updated(sha=ee953406a417 prev_local=324cc61c6161 bytes=59446)
+run_fail=4 dumped=3 (max 3)
 === FAIL ===
-time=2027-01-02 14:25:34
-kind=threads | title=깨알뉴스 - 메가MGC커피 아메리카노 5명 추첨 이벤트 2탄 | url=https://www.threads.com/@kkaeal.news/post/DhbiXbUE0MN
-req=follow,like,comment
-result=follow=miss(follow_not_found(n=93)) like=ok(tap(175,1264)) comment=miss(dm_box_guard)
-focus=mCurrentFocus=Window{66150b4 u0 com.instagram.barcelona/com.instagram.barcelona.mainactivity.Barcelo
-nodes_total=63 nodes_kept=46
-  003 b=[0,0][1080,2400] clk=0 cls=LinearLayout rid=com.instagram.barcelona:id/action_bar_root t='' cd=''
+time=2027-01-02 15:00:30
+kind=youtube | title=인천광역시의회 - 제10대 전반기 유튜브 퀴즈 댓글 이벤트 | url=https://www.youtube.com/watch?v=L8p1AcM6wzg
+req=sub,like,comment
+result=sub=ok(tap(188,940)) like=ok(tap(616,938)) comment=miss(cmt_box_not_found(cn=1))
+focus=mCurrentFocus=Window{6a6956d u0 com.google.android.youtube/com.google.android.apps.youtube.app.watch
+nodes_total=1 nodes_kept=0
+=== FAIL ===
+time=2027-01-02 15:01:03
+kind=youtube | title=GQ KOREA × 언더아머 × 보이넥스트도어 EP.3 감상평 댓글 이벤트 | url=https://www.youtube.com/watch?v=wGs5bgQZd8M
+req=sub,like,comment
+result=sub=ok(tap(198,940)) like=ok(tap(616,938)) comment=miss(cmt_box_not_found(cn=1))
+focus=mCurrentFocus=Window{6a6956d u0 com.google.android.youtube/com.google.android.apps.youtube.app.watch
+nodes_total=1 nodes_kept=0
+=== FAIL ===
+time=2027-01-02 15:01:32
+kind=youtube | title=강지은 - 단독 제작 블랙 원피스 출시 기념 댓글 이벤트 | url=https://www.youtube.com/watch?v=dsiKqSUQSDc
+req=sub,like,comment
+result=sub=ok(tap(188,940)) like=ok(tap(616,938)) comment=miss(cmt_box_not_found(cn=165))
+focus=mCurrentFocus=Window{7f09fb u0 com.instagram.android/com.instagram.mainactivity.InstagramMainActivit
+nodes_total=165 nodes_kept=80
+  003 b=[0,0][1080,2400] clk=0 cls=LinearLayout rid=com.google.android.youtube:id/action_bar_root t='' cd=''
   004 b=[0,0][1080,2400] clk=0 cls=FrameLayout rid=android:id/content t='' cd=''
-  005 b=[0,0][1080,2400] clk=0 cls=FrameLayout rid=com.instagram.barcelona:id/layout_container_main t='' cd=''
-  006 b=[0,0][1080,2400] clk=0 cls=ComposeView rid=com.instagram.barcelona:id/compose_view t='' cd=''
-  011 b=[0,100][1080,1400] clk=0 cls=View rid=PermalinkScreen t='' cd=''
-  012 b=[0,110][150,230] clk=1 cls=Button rid=navigation_bar_back_button t='' cd='돌아가기'
-  013 b=[150,112][840,228] clk=0 cls=View rid=navigation_bar_title t='' cd=''
-  014 b=[150,112][288,184] clk=0 cls=TextView rid=ig_text t='스레드' cd=''
-  015 b=[150,184][218,228] clk=0 cls=TextView rid=ig_text t='조회' cd=''
-  016 b=[218,188][278,225] clk=0 cls=TextView rid=ig_text t='648' cd=''
-  017 b=[278,184][308,228] clk=0 cls=TextView rid=ig_text t='회' cd=''
-  018 b=[850,110][930,230] clk=1 cls=Button rid= t='' cd='24시간 동안 스레드에 대한 알림을 설정합니다'
-  019 b=[930,110][1050,230] clk=1 cls=ImageView rid= t='' cd='옵션 더 보기'
-  021 b=[0,240][1080,1400] clk=0 cls=View rid=IgLazyColumn t='' cd=''
-  022 b=[0,240][1080,393] clk=0 cls=View rid=FeedPostRow t='' cd=''
-  023 b=[0,263][1080,383] clk=0 cls=View rid=feed_post_header t='' cd=''
-  024 b=[0,263][1080,383] clk=0 cls=View rid= t='' cd='day_29_day님이 게시함'
-  025 b=[25,263][145,383] clk=1 cls=ImageView rid= t='' cd='day_29_day 프로필 사진'
-  026 b=[403,296][438,351] clk=0 cls=TextView rid= t='day_29_day �공공기관설문조사 2시간' cd=''
-  027 b=[356,267][476,387] clk=1 cls=Button rid= t='' cd=''
-  028 b=[170,264][403,384] clk=1 cls=Button rid= t='' cd='day_29_day'
-  029 b=[438,264][721,384] clk=1 cls=Button rid= t='' cd='공공기관설문조사'
-  030 b=[721,264][841,384] clk=1 cls=Button rid= t='' cd='2시간'
-  031 b=[892,263][1040,383] clk=1 cls=Button rid= t='' cd='팔로우'
-  032 b=[0,393][1080,935] clk=0 cls=View rid=FeedPostRow t='' cd=''
-  033 b=[0,393][1080,935] clk=0 cls=View rid=feed_post_text t='' cd=''
-  035 b=[30,406][1010,915] clk=0 cls=TextView rid= t='## ☕ 1월 2일 공공기관 기프티콘 설문## - **1. 한전KDN 「[KD&U] AI 톡톡 Ep. 6」**  1만 원 상당 커피 기프티콘 1' cd=''
-  036 b=[40,617][445,737] clk=1 cls=Button rid= t='' cd='form.naver.com/respo…'
-  037 b=[40,829][445,935] clk=1 cls=Button rid= t='' cd='form.naver.com/respo…'
-  038 b=[0,935][1080,1115] clk=0 cls=View rid=FeedPostRow t='' cd=''
-  039 b=[30,935][1050,1115] clk=1 cls=View rid= t='' cd=''
-  042 b=[205,982][1025,1019] clk=0 cls=TextView rid=ig_text t='form.naver.com' cd=''
-  043 b=[205,1024][1025,1069] clk=0 cls=TextView rid=ig_text t='form.naver.com' cd=''
-  045 b=[0,1115][1080,1236] clk=0 cls=View rid=FeedPostRow t='' cd=''
-  046 b=[0,1115][118,1236] clk=1 cls=Button rid=feed_post_ufi_unlike_button t='' cd='좋아요 취소 2'
-  047 b=[118,1115][213,1194] clk=1 cls=Button rid=feed_post_ufi_reply_button t='' cd='답글 달기'
-  048 b=[213,1115][320,1194] clk=1 cls=Button rid=feed_post_ufi_repost_button t='' cd='리포스트'
-  049 b=[320,1115][437,1194] clk=1 cls=Button rid=feed_post_ufi_share_button t='' cd='공유하기 11'
-  050 b=[437,1115][557,1194] clk=1 cls=Button rid= t='' cd='저장'
-  051 b=[0,1236][1080,1356] clk=0 cls=View rid=FeedPostRow t='' cd=''
-  052 b=[856,1236][1040,1356] clk=1 cls=View rid= t='' cd=''
-  056 b=[100,1194][894,1238] clk=0 cls=TextView rid=ig_text t='메시지 요청을 보낼 대상: day_29_day' cd=''
-  057 b=[914,1156][1040,1276] clk=1 cls=Button rid=ig_text t='채팅 보기' cd=''
-  059 b=[50,1258][1030,1378] clk=1 cls=EditText rid= t='' cd=''
-  060 b=[50,1291][613,1345] clk=0 cls=TextView rid=ig_text t='day_29_day님에게 메시지 보내기...' cd=''
-  062 b=[0,2280][1080,2400] clk=0 cls=View rid=android:id/navigationBarBackground t='' cd=''
-=== FAIL ===
-time=2027-01-02 14:28:00
-kind=insta | title=KT - 모두의 AI 이음큐브 퀴즈 이벤트 (상품권 30명) | url=https://www.instagram.com/reel/DhUg1lwCngt/
-req=follow,like,comment
-result=follow=ok(post_tap(555,1686)) like=ok(tap(60,1035)) comment=miss(comment_btn_not_found(n=0))
-focus=mCurrentFocus=Window{dce8ef1 u0 com.instagram.android/instagram.features.clips.urlhandlers.clips.Cli
-nodes_total=0 (dump empty - screen off/locked or app not rendered)
+  005 b=[0,0][1080,2400] clk=0 cls=DrawerLayout rid=com.google.android.youtube:id/more_drawer_container t='' cd=''
+  006 b=[0,0][1080,2400] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/slim_status_bar_player_container t='' cd=''
+  007 b=[0,0][1080,2280] clk=0 cls=ViewGroup rid=com.google.android.youtube:id/navigation_bar_divider_frame t='' cd=''
+  008 b=[0,0][1080,2280] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/global_slim_status_bar_container t='' cd=''
+  009 b=[0,0][1080,2280] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/accessibility_layer_container t='' cd=''
+  010 b=[0,0][1080,2280] clk=0 cls=ViewGroup rid=com.google.android.youtube:id/next_gen_watch_container_layout t='' cd=''
+  011 b=[0,0][1080,2280] clk=0 cls=ViewGroup rid=com.google.android.youtube:id/next_gen_watch_layout_no_player_fragment_container t='' cd=''
+  012 b=[0,100][1080,708] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/watch_player t='' cd='동영상 플레이어'
+  013 b=[0,100][1080,708] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/player_fragment_container t='' cd=''
+  014 b=[0,100][1080,708] clk=0 cls=ViewGroup rid=com.google.android.youtube:id/player_view t='' cd=''
+  018 b=[0,100][1080,708] clk=1 cls=ViewGroup rid=com.google.android.youtube:id/player_overlays t='' cd=''
+  021 b=[0,100][1080,708] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/player_overlays_custom_views_container t='' cd=''
+  028 b=[0,100][1080,708] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/youtube_controls_overlay t='' cd=''
+  029 b=[0,100][1080,708] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/inset_controls_overlay_wrapper t='' cd=''
+  030 b=[0,100][1080,708] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/inset_overlay_view_layout t='' cd=''
+  031 b=[0,100][1080,708] clk=0 cls=ViewGroup rid=com.google.android.youtube:id/watch_while_time_bar_view_overlay t='' cd=''
+  032 b=[0,100][1080,708] clk=0 cls=RelativeLayout rid=com.google.android.youtube:id/controls_layout t='' cd=''
+  033 b=[0,100][120,220] clk=1 cls=ImageView rid=com.google.android.youtube:id/player_collapse_button t='' cd='최소화'
+  034 b=[580,105][700,225] clk=1 cls=FrameLayout rid=com.google.android.youtube:id/autonav_toggle t='' cd=''
+  035 b=[590,105][690,225] clk=1 cls=Switch rid=com.google.android.youtube:id/autonav_toggle_button t='' cd='자동재생 사용 안함'
+  036 b=[700,105][960,225] clk=0 cls=LinearLayout rid=com.google.android.youtube:id/player_additional_view_container t='' cd=''
+  037 b=[710,105][830,225] clk=1 cls=Button rid=com.google.android.youtube:id/player_mdx_entry_point_button t='' cd='전송'
+  038 b=[840,105][960,225] clk=1 cls=ImageView rid=com.google.android.youtube:id/player_subtitle_button t='' cd='자막'
+  039 b=[960,105][1080,225] clk=1 cls=ImageView rid=com.google.android.youtube:id/player_overflow_button t='' cd='옵션 더보기'
+  040 b=[0,304][1080,504] clk=0 cls=RelativeLayout rid=com.google.android.youtube:id/controls_button_group_layout t='' cd=''
+  041 b=[260,344][380,464] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/player_control_previous_button_touch_area t='' cd=''
+  042 b=[270,354][370,454] clk=1 cls=ImageView rid=com.google.android.youtube:id/player_control_previous_button t='' cd='이전 동영상'
+  043 b=[440,304][640,504] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/player_control_play_pause_replay_button_touch_area t='' cd=''
+  044 b=[470,334][610,474] clk=1 cls=ImageView rid=com.google.android.youtube:id/player_control_play_pause_replay_button t='' cd='동영상 재생'
+  045 b=[700,344][820,464] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/player_control_next_button_touch_area t='' cd=''
+  046 b=[710,354][810,454] clk=1 cls=ImageView rid=com.google.android.youtube:id/player_control_next_button t='' cd='다음 동영상'
+  047 b=[0,464][1080,708] clk=0 cls=ViewGroup rid=com.google.android.youtube:id/youtube_controls_bottom_ui_container t='' cd=''
+  048 b=[0,538][1080,618] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/big_boards_timestamp_viewstub_holder t='' cd=''
+  049 b=[15,588][204,708] clk=1 cls=LinearLayout rid=com.google.android.youtube:id/timestamps_container t='' cd='0분 5초/7분 30초 경과'
+  050 b=[15,609][204,666] clk=0 cls=LinearLayout rid=com.google.android.youtube:id/timestamps_inner_container t='' cd=''
+  051 b=[35,619][97,656] clk=0 cls=TextView rid=com.google.android.youtube:id/time_bar_current_time t='0:05' cd=''
+  052 b=[97,619][184,656] clk=0 cls=TextView rid=com.google.android.youtube:id/time_bar_total_time t='/ 7:30' cd=''
+  053 b=[184,584][780,708] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/time_bar_chapter_title_container t='' cd=''
+  054 b=[184,584][416,708] clk=1 cls=Button rid=com.google.android.youtube:id/time_bar_entry_point_tap_container t='' cd=''
+  055 b=[219,604][416,668] clk=0 cls=TextView rid=com.google.android.youtube:id/time_bar_chapter_title t='미리보기' cd='미리보기'
+  056 b=[780,558][930,708] clk=1 cls=ImageView rid=com.google.android.youtube:id/mute_toggle_button t='' cd='재생 오디오를 음소거하거나 음소거 해제하려면 탭합니다.'
+  057 b=[930,588][1080,708] clk=1 cls=ImageView rid=com.google.android.youtube:id/fullscreen_button t='' cd='전체화면으로 전환'
+  058 b=[0,100][1080,550] clk=0 cls=ImageView rid=com.google.android.youtube:id/top_gradient_scrim_overlay t='' cd=''
+  067 b=[419,535][661,582] clk=0 cls=View rid=com.google.android.youtube:id/subtitle_window_identifier t='한번 밟아볼래?' cd='한번 밟아볼래?'
+  069 b=[0,100][1080,751] clk=0 cls=ViewGroup rid=com.google.android.youtube:id/watch_while_time_bar_view t='' cd=''
+  070 b=[0,661][1080,751] clk=1 cls=SeekBar rid= t='' cd='7분 30초 중 0분 5초'
+  071 b=[0,100][1080,2280] clk=0 cls=ViewGroup rid=com.google.android.youtube:id/engagement_panel_wrapper t='' cd=''
+  072 b=[0,708][1080,2280] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/video_metadata_layout t='' cd=''
+  073 b=[0,708][1080,2280] clk=0 cls=View rid=com.google.android.youtube:id/watch_panel_scrim t='' cd=''
+  074 b=[0,708][1080,2280] clk=0 cls=ViewGroup rid=com.google.android.youtube:id/watch_panel t='' cd=''
+  076 b=[0,708][1080,2280] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/video_info_loading_layout t='' cd=''
+  077 b=[0,708][1080,2280] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/sticky_header_container t='' cd=''
+  078 b=[0,708][1080,2280] clk=0 cls=RecyclerView rid=com.google.android.youtube:id/watch_list t='' cd=''
+  079 b=[0,708][1080,878] clk=1 cls=ViewGroup rid= t='' cd=''
+  080 b=[30,818][251,858] clk=1 cls=ViewGroup rid= t='' cd=''
+  085 b=[30,878][110,998] clk=1 cls=ViewGroup rid= t='' cd='강지은kangjieun 구독자 1.47천명'
+  088 b=[130,900][270,980] clk=1 cls=ViewGroup rid= t='' cd='현재 설정은 맞춤설정 알림 수신입니다. 강지은kangjieun 채널의 알림 설정을 변경하려면 탭하세요.'
+  089 b=[160,918][205,963] clk=0 cls=ViewGroup rid= t='' cd='현재 설정은 맞춤설정 알림 수신입니다. 강지은kangjieun 채널의 알림 설정을 변경하려면 탭하세요.'
+  095 b=[565,878][668,998] clk=1 cls=ViewGroup rid= t='' cd='다른 사용자 563명과 함께 이 동영상에 좋아요 표시'
+  096 b=[585,907][648,970] clk=1 cls=ViewGroup rid= t='' cd=''
+  101 b=[668,878][771,998] clk=1 cls=ViewGroup rid= t='' cd='동영상에 싫어요 표시'
+  105 b=[771,878][874,998] clk=1 cls=ViewGroup rid= t='' cd='공유'
+  109 b=[874,878][977,998] clk=1 cls=ViewGroup rid= t='' cd='질문하기'
+  113 b=[977,878][1080,998] clk=1 cls=ViewGroup rid= t='' cd='추가 작업'
+  120 b=[30,1018][940,1223] clk=1 cls=ViewGroup rid= t='' cd=''
+  126 b=[960,1018][1080,1223] clk=1 cls=ViewGroup rid= t='' cd=''
+  134 b=[0,1263][1080,2050] clk=1 cls=ViewGroup rid= t='' cd='출발선 위에 선 사람들 | 10km 마라톤 대회 | 직장인 러닝 - 8분 40초 -  - 한국자산관리공사 캠코TV - 조회수 14만회 - 2일 '
+  139 b=[30,1900][120,1990] clk=1 cls=ImageView rid= t='' cd='한국자산관리공사 캠코TV 채널로 이동'
+  145 b=[960,1900][1020,1960] clk=1 cls=ImageView rid= t='' cd='작업 메뉴'
+  151 b=[30,2139][120,2229] clk=1 cls=ImageView rid= t='' cd='부산튜브 - 부산광역시 공식 유튜브 채널'
+  153 b=[150,2130][720,2177] clk=1 cls=ViewGroup rid= t='' cd=''
+  156 b=[1000,2154][1060,2214] clk=1 cls=ImageView rid= t='' cd='작업 메뉴'
+  157 b=[40,2261][1040,2280] clk=1 cls=ViewGroup rid= t='' cd=''
+  158 b=[40,2261][1040,2280] clk=1 cls=ViewGroup rid= t='' cd='💌 2027년 첫 부산튜브 수상한 라이브 안내 !   🌊 북항 돔아레나 최종선정 소식부터 좋은 일이 계속되는 물 만난 부산! 이 기운 그대로 몰'
+  159 b=[0,100][1080,2280] clk=0 cls=View rid=com.google.android.youtube:id/scrim_view t='' cd=''
+  161 b=[0,0][1080,100] clk=0 cls=FrameLayout rid=com.google.android.youtube:id/watch_status_bar_view t='' cd=''
+  162 b=[0,0][1080,100] clk=0 cls=ImageView rid=com.google.android.youtube:id/cinematic_image_background t='' cd=''
+  164 b=[0,2280][1080,2400] clk=0 cls=View rid=android:id/navigationBarBackground t='' cd=''
