@@ -463,8 +463,9 @@ def run_insta_event(url, actions, comment_text=""):
     if "comment" in actions:
         if not nodes:
             re_url = re.sub(r"/reels?/", "/p/", url) if is_reel else url
-            log(f"insta_empty_nodes_before_comment -> reopen {re_url}")
-            open_url(re_url, "com.instagram.android", wait=8)
+            log(f"insta_empty_nodes_before_comment -> reset & reopen {re_url}")
+            shell(f"am start -S -W -a android.intent.action.VIEW -p com.instagram.android -d '{re_url}'")
+            time.sleep(8)
             nodes = dump_nodes(retries=4, delay=2.0)
         if any("profile_header_container" in (nd.get("resource-id") or "") for nd in nodes):
             log("insta_landed_on_profile_before_comment -> reopen post")
@@ -489,14 +490,14 @@ def run_threads_event(url, actions, comment_text=""):
     if nodes and mh:
         exp_h = mh.group(1).lower()
         blob = " ".join(((n.get("text") or "") + " " + (n.get("content-desc") or "")).lower() for n in nodes)
-        if exp_h not in blob and "메시지 보내기" in blob:
+        if exp_h not in blob:
             log(f"threads_wrong_post_retry expect={exp_h}")
             shell(f"am start -S -W -a android.intent.action.VIEW -p com.instagram.barcelona -d '{url}'")
             time.sleep(7)
             nodes = dump_nodes(retries=4, delay=2.0)
             if nodes:
                 blob2 = " ".join(((n.get("text") or "") + " " + (n.get("content-desc") or "")).lower() for n in nodes)
-                if exp_h not in blob2 and "메시지 보내기" in blob2:
+                if exp_h not in blob2:
                     return {"dump": ("miss", f"threads_wrong_post expect={exp_h}")}
     if not nodes:
         return {"dump": ("miss", f"0_nodes focus={get_focus()}")}
