@@ -453,6 +453,11 @@ def run_insta_event(url, actions, comment_text=""):
     if "follow" in actions:
         res["follow"] = do_follow(nodes)
         nodes = dump_nodes(retries=3, delay=1.5)
+    if nodes and exp_h and not _threads_matches_author(nodes):
+        log(f"threads_drifted_before_like expect={exp_h}")
+        res["like"] = ("miss", f"threads_wrong_post expect={exp_h}")
+        res["comment"] = ("miss", f"threads_wrong_post expect={exp_h}")
+        return res
     if "like" in actions:
         res["like"] = do_like(nodes)
         foc = get_focus()
@@ -462,10 +467,19 @@ def run_insta_event(url, actions, comment_text=""):
         nodes = dump_nodes(retries=3, delay=1.2)
     if "comment" in actions:
         if not nodes:
-            re_url = re.sub(r"/reels?/", "/p/", url) if is_reel else url
+            log("insta_empty_nodes_before_comment -> pause & redump")
+            shell("input tap 540 960")
+            time.sleep(1.5)
+            nodes = dump_nodes(retries=3, delay=1.5)
+        if not nodes:
+            re_url = url if is_reel else re.sub(r"/reels?/", "/p/", url)
             log(f"insta_empty_nodes_before_comment -> reset & reopen {re_url}")
             shell(f"am start -S -W -a android.intent.action.VIEW -p com.instagram.android -d '{re_url}'")
-            time.sleep(8)
+            time.sleep(9)
+            for _w in range(3):
+                if "urlhandler" not in get_focus().lower():
+                    break
+                time.sleep(2.5)
             nodes = dump_nodes(retries=4, delay=2.0)
         if any("profile_header_container" in (nd.get("resource-id") or "") for nd in nodes):
             log("insta_landed_on_profile_before_comment -> reopen post")
@@ -487,18 +501,21 @@ def run_threads_event(url, actions, comment_text=""):
         return {"dump": ("miss", f"wrong_focus focus={foc[:60]}")}
     nodes = dump_nodes(retries=4, delay=2.0)
     mh = re.search(r"/@([^/?#]+)", url)
-    if nodes and mh:
-        exp_h = mh.group(1).lower()
-        blob = " ".join(((n.get("text") or "") + " " + (n.get("content-desc") or "")).lower() for n in nodes)
-        if exp_h not in blob:
-            log(f"threads_wrong_post_retry expect={exp_h}")
-            shell(f"am start -S -W -a android.intent.action.VIEW -p com.instagram.barcelona -d '{url}'")
-            time.sleep(7)
-            nodes = dump_nodes(retries=4, delay=2.0)
-            if nodes:
-                blob2 = " ".join(((n.get("text") or "") + " " + (n.get("content-desc") or "")).lower() for n in nodes)
-                if exp_h not in blob2:
-                    return {"dump": ("miss", f"threads_wrong_post expect={exp_h}")}
+    exp_h = mh.group(1).lower() if mh else ""
+    def _threads_matches_author(nds):
+        if not exp_h or not nds:
+            return True
+        bl = " ".join(((n.get("text") or "") + " " + (n.get("content-desc") or "")).lower() for n in nds)
+        return exp_h in bl
+    if nodes and exp_h and not _threads_matches_author(nodes):
+        log(f"threads_wrong_post_retry expect={exp_h}")
+        shell("am force-stop com.instagram.barcelona")
+        time.sleep(1.0)
+        shell(f"am start -S -W -a android.intent.action.VIEW -p com.instagram.barcelona -d '{url}'")
+        time.sleep(8)
+        nodes = dump_nodes(retries=4, delay=2.0)
+        if nodes and not _threads_matches_author(nodes):
+            return {"dump": ("miss", f"threads_wrong_post expect={exp_h}")}
     if not nodes:
         return {"dump": ("miss", f"0_nodes focus={get_focus()}")}
 
