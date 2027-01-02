@@ -644,7 +644,11 @@ def run_threads_event(url, actions, comment_text=""):
                         key(4, 1.0); key(4, 1.0)
                         res["comment"] = ("miss", "adb_ime_input_failed")
                     else:
-                        pnodes = dump_nodes(retries=3, delay=1.2)
+                        pnodes = dump_nodes(retries=4, delay=1.5)
+                        if len(pnodes) <= 2:
+                            log(f"yt_cmt_post_empty_retry pn={len(pnodes)}")
+                            time.sleep(2.0)
+                            pnodes = dump_nodes(retries=4, delay=1.8)
                         pb, pbc = find_exact_label(pnodes, ["게시", "post", "답글 달기", "올리기", "게시하기", "답글"])
                         if not pb:
                             # Do NOT match messaging_send_button (DM chat send button)
@@ -666,6 +670,14 @@ def run_youtube_event(url, actions, comment_text=""):
     res = {}
     if not open_url(url, "com.google.android.youtube", wait=6):
         return {a: ("miss", "open_failed") for a in actions}
+    foc = get_focus()
+    if "com.google.android.youtube" not in foc:
+        log(f"yt_wrong_focus_retry focus={foc[:60]}")
+        shell(f"am start -S -W -a android.intent.action.VIEW -p com.google.android.youtube -d '{url}'")
+        time.sleep(7)
+        foc = get_focus()
+    if "com.google.android.youtube" not in foc:
+        return {"dump": ("miss", f"yt_wrong_focus focus={foc[:60]}")}
     # Pause video so uiautomator dump doesn't block on active playback surface
     shell("input keyevent 127")
     time.sleep(1.5)
@@ -777,8 +789,13 @@ def run_youtube_event(url, actions, comment_text=""):
                 log(f"yt_cmt_open_miss n={len(nodes)} hints={summarize_hints(nodes, ['댓글', 'comment', '공유'])}")
                 res["comment"] = ("miss", f"cmt_section_not_found(n={len(nodes)})")
             else:
-                tap(cc[0], cc[1], 2.0)
-                cnodes = dump_nodes(retries=3, delay=1.2)
+                tap(cc[0], cc[1], 2.5)
+                cnodes = dump_nodes(retries=4, delay=1.5)
+                if len(cnodes) <= 2:
+                    log(f"yt_cmt_sheet_empty_retry cn={len(cnodes)}")
+                    shell("input keyevent 127")
+                    time.sleep(2.0)
+                    cnodes = dump_nodes(retries=4, delay=1.8)
                 box, bc = find_partial_label(cnodes, ["댓글 추가", "add a comment", "댓글 입력"], clickable_only=False)
                 if not box:
                     for nd in cnodes:
