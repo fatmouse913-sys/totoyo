@@ -806,13 +806,15 @@ def run_youtube_event(url, actions, comment_text=""):
                 log(f"yt_cmt_open_miss n={len(nodes)} hints={summarize_hints(nodes, ['댓글', 'comment', '공유'])}")
                 res["comment"] = ("miss", f"cmt_section_not_found(n={len(nodes)})")
             else:
+                shell("input keyevent 127")
+                time.sleep(0.8)
                 tap(cc[0], cc[1], 2.5)
-                cnodes = dump_nodes(retries=4, delay=1.5)
+                cnodes = dump_nodes(retries=4, delay=1.6)
                 if len(cnodes) <= 2:
                     log(f"yt_cmt_sheet_empty_retry cn={len(cnodes)}")
                     shell("input keyevent 127")
-                    time.sleep(2.0)
-                    cnodes = dump_nodes(retries=4, delay=1.8)
+                    time.sleep(2.5)
+                    cnodes = dump_nodes(retries=5, delay=2.0)
                 box, bc = find_partial_label(cnodes, ["댓글 추가", "add a comment", "댓글 입력"], clickable_only=False)
                 if not box:
                     for nd in cnodes:
@@ -821,6 +823,20 @@ def run_youtube_event(url, actions, comment_text=""):
                             if bc:
                                 box = nd
                                 break
+                if not box and any("watch_list" in (nd.get("resource-id") or "") for nd in cnodes):
+                    log(f"yt_cmt_still_watch_retry tap={cc}")
+                    shell("input keyevent 127")
+                    time.sleep(0.8)
+                    tap(cc[0], cc[1], 3.0)
+                    cnodes = dump_nodes(retries=4, delay=1.8)
+                    box, bc = find_partial_label(cnodes, ["댓글 추가", "add a comment", "댓글 입력"], clickable_only=False)
+                    if not box:
+                        for nd in cnodes:
+                            if "EditText" in (nd.get("class") or ""):
+                                bc = center(nd.get("bounds"))
+                                if bc:
+                                    box = nd
+                                    break
                 if not box or not bc:
                     log(f"yt_cmt_box_miss cn={len(cnodes)} hints={summarize_hints(cnodes, ['댓글', 'comment', 'edit'])}")
                     key(4, 1.0)
