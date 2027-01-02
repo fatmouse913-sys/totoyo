@@ -1,55 +1,57 @@
-started=2027-01-02 10:00:01
-ended=2027-01-02 10:05:53
-queue_lines=8
-ok=0
-fail=8
+started=2027-01-02 15:00:01
+ended=2027-01-02 15:06:26
+queue_lines=11
+ok=6
+fail=4
 skipped=0
 skip_fail_limit=0
 no_spec=0
 dm_hits=0
-total_done=621
+total_done=631
 error=
-bot_update=updated(sha=9420d3644e09 prev_local=12280b443ce3 bytes=56218)
+bot_update=updated(sha=ee953406a417 prev_local=324cc61c6161 bytes=59446)
 fail_dumps=3
 --- dm_check ---
 (none)
 --- item_results (latest 40) ---
-[PARTIAL/MISS(try=1)] youtube 경기도 광주시청 - 아이 낳고 키우기 좋은  | https://youtu.be/waL0RaBR2Vs | req=sub,like,comment | sub=ok(tap(188,940)) like=ok(tap(616,938)) comment=miss(cmt_box_not_found(cn=0))
-[PARTIAL/MISS(try=1)] youtube 울주군 - 2027 간절곶 일출 보기 & 새 | https://www.youtube.com/watch?v=TPtTwC2wjWI | req=sub,like,comment | sub=miss(sub_not_found(n=111)) like=miss(like_not_found(n=111)) comment=miss(cmt_section_not_found(n=111))
-[PARTIAL/MISS(try=1)] youtube 우리금융그룹 - 2027 TV CF 새해편  | https://www.youtube.com/watch?v=cZJpgM1RCNw | req=sub,like,comment | sub=ok(tap(188,1854)) like=ok(tap(616,1852)) comment=miss(send_btn_not_found(pn=1))
-[PARTIAL/MISS(try=1)] youtube 우리금융그룹 - 2027 우리는 해! 감상평 | https://www.youtube.com/watch?v=Tq0T7iadFJ8 | req=sub,like,comment | sub=ok(tap(188,940)) like=ok(tap(616,938)) comment=miss(cmt_box_not_found(cn=0))
-[PARTIAL/MISS(try=1)] youtube 워크맨 X 워크돌 - 2027 알바 추천 댓 | https://www.youtube.com/watch?v=-KoRyKF0fsQ | req=sub,like,comment | sub=miss(sub_not_found(n=111)) like=miss(like_not_found(n=111)) comment=miss(cmt_section_not_found(n=111))
-[PARTIAL/MISS(try=1)] youtube NH농협카드 × 숏박스 - zgm 시리즈 댓 | https://www.youtube.com/watch?v=Copn3-nXAzY | req=sub,like,comment | sub=ok(tap(188,940)) like=ok(tap(616,938)) comment=miss(cmt_box_not_found(cn=0))
-[PARTIAL/MISS(try=1)] youtube 마작일번가 × 리코리스 리코일 - 콜라보 P | https://www.youtube.com/watch?v=Ve3eFIW_Mps | req=sub,like,comment | sub=miss(sub_not_found(n=111)) like=miss(like_not_found(n=111)) comment=miss(cmt_section_not_found(n=111))
-[PARTIAL/MISS(try=1)] youtube 수협중앙회 - 2027 새해 인사 댓글 이벤 | https://www.youtube.com/watch?v=pD8YA--LjXA | req=sub,like,comment | sub=ok(tap(188,940)) like=ok(tap(616,938)) comment=miss(send_btn_not_found(pn=1))
+[PARTIAL/MISS(try=1)] youtube 인천광역시의회 - 제10대 전반기 유튜브 퀴 | https://www.youtube.com/watch?v=L8p1AcM6wzg | req=sub,like,comment | sub=ok(tap(188,940)) like=ok(tap(616,938)) comment=miss(cmt_box_not_found(cn=1))
+[PARTIAL/MISS(try=1)] youtube GQ KOREA × 언더아머 × 보이넥스트도 | https://www.youtube.com/watch?v=wGs5bgQZd8M | req=sub,like,comment | sub=ok(tap(198,940)) like=ok(tap(616,938)) comment=miss(cmt_box_not_found(cn=1))
+[PARTIAL/MISS(try=1)] youtube 강지은 - 단독 제작 블랙 원피스 출시 기념 | https://www.youtube.com/watch?v=dsiKqSUQSDc | req=sub,like,comment | sub=ok(tap(188,940)) like=ok(tap(616,938)) comment=miss(cmt_box_not_found(cn=165))
+[OK] youtube 경기도 광주시청 - 아이 낳고 키우기 좋은  | https://youtu.be/waL0RaBR2Vs | req=sub,like,comment | sub=ok(tap(188,938)) like=ok(tap(616,938)) comment=ok(posted(아이와 함께 키우기 좋은 광주의 따뜻))
+[PARTIAL/MISS(try=1)] youtube 울주군 - 2027 간절곶 일출 보기 & 새 | https://www.youtube.com/watch?v=TPtTwC2wjWI | req=sub,like,comment | sub=ok(tap(188,1852)) like=ok(tap(616,1852)) comment=miss(cmt_box_not_found(cn=138))
+[OK] youtube 우리금융그룹 - 2027 TV CF 새해편  | https://www.youtube.com/watch?v=cZJpgM1RCNw | req=sub,like,comment | sub=ok(tap(188,938)) like=ok(tap(616,938)) comment=ok(posted(할 수 있어! 2027년 새해에도 힘))
+[OK] youtube 우리금융그룹 - 2027 우리는 해! 감상평 | https://www.youtube.com/watch?v=Tq0T7iadFJ8 | req=sub,like,comment | sub=ok(tap(188,938)) like=ok(tap(616,938)) comment=ok(posted(영상 분위기가 밝고 힘이 나서 새해 ))
+[OK] youtube 워크맨 X 워크돌 - 2027 알바 추천 댓 | https://www.youtube.com/watch?v=-KoRyKF0fsQ | req=sub,like,comment | sub=ok(tap(188,938)) like=ok(tap(616,938)) comment=ok(posted(2027년에도 이 조합 케미 기대돼요))
+[OK] youtube NH농협카드 × 숏박스 - zgm 시리즈 댓 | https://www.youtube.com/watch?v=Copn3-nXAzY | req=sub,like,comment | sub=ok(tap(188,940)) like=ok(tap(616,938)) comment=ok(posted(숏박스 영상 너무 재밌게 봤어요! 일))
+[OK] youtube 마작일번가 × 리코리스 리코일 - 콜라보 P | https://www.youtube.com/watch?v=Ve3eFIW_Mps | req=sub,like,comment | sub=ok(tap(188,938)) like=ok(tap(616,938)) comment=ok(posted(콜라보 PV 퀄리티가 정말 멋지네요!))
 --- log_tail (latest 30) ---
-[bot] insta_comment_btn_miss n=0 hints=[]
-[2027-01-02 09:27:51] [PARTIAL/MISS(try=1)] insta KT - 모두의 AI 이음큐브 퀴즈 이벤트  | https://www.instagram.com/reel/DhUg1lwCngt/ | req=follow,like,comment | follow=ok(post_tap(555,1686)) like=ok(tap(60,1035)) comment=miss(comment_btn_not_found(n=0))
-[2027-01-02 09:28:02] [fail_dump] captured insta https://www.instagram.com/reel/DhUg1lwCngt/ (2/3)
-[bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhmxdxSmUYZ/ (pkg=com.instagram.android)
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 1345)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2027-01-02 09:28:50] [OK] insta 캠코 키우미 - 2027 새해 댓글 이벤트  | https://www.instagram.com/p/DhmxdxSmUYZ/ | req=follow,like,comment | follow=ok(post_tap(555,2082)) like=ok(tap(60,1827)) comment=ok(posted(새해 복을 한 보따리 안겨주는 보따 ))
+[2027-01-02 14:28:41] [OK] insta 우리금융다문화장학재단 - 새 이름 축하·응원 | https://www.instagram.com/p/Dg7G9DWo57b/ | req=follow,comment | follow=ok(post_tap(555,2127)) comment=ok(posted(우리금융다문화장학재단의 새로운 이름을))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhjiKgHD6U8/ (pkg=com.instagram.android)
+[bot] open https://www.instagram.com/p/DgecwppEXlN/ (pkg=com.instagram.android)
+[bot] insta_landed_on_profile_before_comment -> reopen post
+[bot] awake pwr=
+[bot] open https://www.instagram.com/p/DgecwppEXlN/ (pkg=com.instagram.android)
 [bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2027-01-02 09:29:27] [OK] insta 레이저코리아 - 레클루사 미니 65% 키보드 | https://www.instagram.com/p/DhjiKgHD6U8/ | req=follow,comment | follow=ok(post_tap(555,2102)) comment=ok(posted(65% 미니 배열에 마그네틱 스위치 ))
+[2027-01-02 14:29:33] [OK] insta 필리핀관광부 - 2027년 여행 엽서 댓글  | https://www.instagram.com/p/DgecwppEXlN/ | req=follow,like,comment | follow=ok(post_tap(555,2082)) like=ok(tap(60,1827)) comment=ok(posted(2027년에는 에메랄드빛 바다가 아름))
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhkPO8AiQpR/ (pkg=com.instagram.android)
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
-[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2027-01-02 09:30:12] [OK] insta 화풀이방 - 새해 팔로우 댓글 이벤트 (스타 | https://www.instagram.com/p/DhkPO8AiQpR/ | req=follow,like,comment | follow=ok(post_tap(0,0)) like=ok(tap(60,1827)) comment=ok(posted(팔로우와 좋아요 완료! 2027년 새))
+[bot] open https://www.instagram.com/p/DhgwIVAEtkH/ (pkg=com.instagram.android)
+[bot] insta_landed_on_profile_before_comment -> reopen post
 [bot] awake pwr=
-[bot] open https://www.instagram.com/p/DhnBCBExLqo/ (pkg=com.instagram.android)
-[bot] comment_box_found via=cls(AutoCompleteTextView) at=(492, 2225)
+[bot] open https://www.instagram.com/p/DhgwIVAEtkH/ (pkg=com.instagram.android)
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(542, 2225)
 [bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
-[2027-01-02 09:30:49] [OK] insta 현대농산 - 2027 새해 소원 댓글 이벤트 | https://www.instagram.com/p/DhnBCBExLqo/ | req=comment | comment=ok(posted(2027년 새해에는 가족 모두 건강하))
-[2027-01-02 09:30:58] checking dm inbox for win keywords...
+[2027-01-02 14:30:29] [OK] insta 두산건설 We've - 이율린 프로 생일 축 | https://www.instagram.com/p/DhgwIVAEtkH/ | req=follow,like,comment | follow=ok(post_tap(555,2082)) like=ok(tap(60,1827)) comment=ok(posted(이율린 프로님 생일 진심으로 축하드려))
+[bot] awake pwr=
+[bot] open https://www.instagram.com/p/Dhpbh88BIyf/ (pkg=com.instagram.android)
+[bot] comment_box_found via=cls(AutoCompleteTextView) at=(542, 2225)
+[bot] adb_ime_input ok=True out=Broadcasting: Intent { act=ADB_INPUT_B64 flg=0x400000 (has e
+[2027-01-02 14:31:13] [OK] insta IBK기업은행 - 〈지원 오늘 뭐함?〉 EP | https://www.instagram.com/p/Dhpbh88BIyf/ | req=follow,comment | follow=skip(already_following_profile) comment=ok(posted(발리에서의 〈지원 오늘 뭐함?〉 EP))
+[2027-01-02 14:31:26] checking dm inbox for win keywords...
 [bot] awake pwr=
 [bot] open https://www.instagram.com/direct/inbox/ (pkg=com.instagram.android)
-[2027-01-02 09:31:08] dm_hits=0
-[2027-01-02 09:31:08] end ok=4 fail=2 skip=25 skip_fail_limit=0 no_spec=0 dm_hits=0 total_done=621
-[2027-01-02 09:31:09] [report] uploaded g82_fail_dumps.txt HTTP 200
-[2027-01-02 09:31:11] [report] uploaded g82_report.txt HTTP 200
+[2027-01-02 14:31:36] dm_hits=0
+[2027-01-02 14:31:36] end ok=4 fail=2 skip=25 skip_fail_limit=0 no_spec=0 dm_hits=0 total_done=625
+[2027-01-02 14:31:38] [report] uploaded g82_fail_dumps.txt HTTP 200
+[2027-01-02 14:31:39] [report] uploaded g82_report.txt HTTP 200
